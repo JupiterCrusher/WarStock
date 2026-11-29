@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T17:16:25.097630Z",
+  "timestamp": "2026-11-29T23:27:54.815521Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -15,32 +15,112 @@
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 102
+      "items": 101
     }
   ],
-  "archive_count": 1427,
+  "archive_count": 1453,
   "window_hours": 24,
-  "story_count": 70,
+  "story_count": 58,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 17,
-    "threats_buildup": 6,
-    "reported_fighting": 47
+    "background": 18,
+    "threats_buildup": 5,
+    "reported_fighting": 35
   },
   "class_shares": {
-    "background": 0.2429,
-    "threats_buildup": 0.0857,
-    "reported_fighting": 0.6714
+    "background": 0.3103,
+    "threats_buildup": 0.0862,
+    "reported_fighting": 0.6034
   },
   "articles": [
     {
-      "id": "889e3ee6742b867a58b9d0ef",
-      "title": "Morocco, India Could Overtake France in Defense Technology, Harmattan AI CEO Says - Morocco World News",
-      "source": "Morocco World News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUWg1LUR1akFncDZROW9qZWNERDRCakc3azJMSy1iVmo2ZFJaVmlua0ZnUC1hMTJubU1oWk1McWk4WGtrMkI1Uk1xU1g4MjM2ZUZ3N0g0Y01MT094c1BSNEd0RVZ5azBzZ3pkQWUxSUpEMnlTVlVIcGh2SWJsMktVemtEeU1PVU9zU3ZRYTc3djJxWE5yb0diQ3l0SVNFMFdPZ25MSWxlSWtfSEIzeVExUkptNnVlSzRlNWdwdE9Za1RHdUZCOF9j?oc=5",
-      "published_at": "2026-11-29T16:51:30Z",
+      "id": "8ed0b79e66c922361cbca799",
+      "title": "Drone strikes kill 14 civilians in Sudan’s West Kordofan, monitor says - Sudan Tribune",
+      "source": "Sudan Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFeW9mYmRQTUtEMHZwN2I0X2RSdkpUbEpiU0RsY1RyZ2txemZva0xHWk5PdGZHRVpUTllMQ212dU4zVVZjZURQMzZ6bnJaVWpi?oc=5",
+      "published_at": "2026-11-29T22:39:16Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "c9e3976eba0662dbfd462c4e",
+      "title": "Lavrov: Europe is openly planning an armed conflict with Russia - Apa.az",
+      "source": "Apa.az",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFBkSTNuQVRXdzhDLUt6Z283QVZIVjd6NzJUN1VVT1AxVEJTQjZPVGxvN3NFX1RTVVNDMXJqWDdDNHpSby16M3BRZjFDdkhpcFNGWXJaQWlqcnVsUzZNYjcybUNQWlpPQUdWOWx6TjQyS1ZpN0d2UTFRb1JrV2xrNnVfNXhXci15eVVqSGpKVmpXYjlLazExRWpGNGFTSHdpNnJv?oc=5",
+      "published_at": "2026-11-29T22:28:00Z",
       "label": "background"
+    },
+    {
+      "id": "c457870742f8065accd6016e",
+      "title": "Israeli drone strikes injure five Palestinians in Gaza - Middle East Eye",
+      "source": "Middle East Eye",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN1RibExiOW1XZGRYVDdCZ01vdUUtSlB4R093MEE2N1VveWZZLXo3M29jWHFtbEN4VXdvRzdfZFBLMEd6bGhaS21EV1pLZ3lZU3Q0aHVNcHREaGhDTEt5TzBvMHB1VzVEOHdkd0JyYVhMUUQ4aWdTRXplNnNLNF9JbUhxOE9lTnZOTnhQYU5vTWJnSVh3S3p6TmFqWFktTHJEVGk4N2xSNWxuOUU0dm1yVldmSjJ0aE1yVEE?oc=5",
+      "published_at": "2026-11-29T21:56:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "a7638a3d4d1fa9dad67887be",
+      "title": "Drone attacks surge on Russia and Ukraine: multiple dead - Ticker News",
+      "source": "Ticker News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHkzckZiZjIxbWRsM0tJWWJSMkhPX3lDaWhqdmlNWG5jSUVDQnNmS2hPQmdCSlhMQ2I3RnV2dkNTTzhxM2poMFRiLWNfVjRGX01mN3FKWVc5a19SdDFCVl83dGdvaDJpU2ZyNkhUa3lsY2twVTRvelhwN3hmSW1POGVEcExnc2l5ZGFv?oc=5",
+      "published_at": "2026-11-29T21:36:58Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "4db75bb9c632de24e5f930ba",
+      "title": "Turkey May Deploy S-400 Systems to Saudi Arabia Under Regional Pact, Greek Paper Reports - ssbulten.com.tr",
+      "source": "ssbulten.com.tr",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR1JFM1R0My1pZWRfUDM0b092VkdkcDZ3X1V5UWJEU3JESm9CeXdLUVNxNGhBaTJjWl93Yzd1R2g5RnZhNGN0VjJrZThYVFZmMS1YbjBVRk81WjJ4cldoX2xKZ0F1SkRlbnpjTlhGWEdyWm10UTdZZnI1T2llVEpNZVgxYXRUUzhjV3ZBQU42MkdKWEo5NUd5WTBJcVFyaWQ0UmE1SFdBaDE2WmtOTHhSR0YyRUFYZkI5TzB1cGR1bi01YUVWN2J4Z2RqWVNJdUU?oc=5",
+      "published_at": "2026-11-29T20:30:32Z",
+      "label": "background"
+    },
+    {
+      "id": "002f5da95f51be192a18ffe5",
+      "title": "Second U.S. THAAD Battery Spotted in Northern Israel - Мілітарний",
+      "source": "Мілітарний",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNkdIdWpNQ3cySjk0U0lwSmpYdnpUNW1qU1dZQXB1WnJSN0ltaWpBZUZFOWNIR1NxZ2xuWjdLMWxpTEhycEZ3NFZ2cFQzdldJdFZmUjUwR0tuWU9ZNG9jOTJCSXBOM0dURnFUMzVPbk5tZ1FFRGlNMzJnQVR0anVOWk5WLXF3cVl2UGo0?oc=5",
+      "published_at": "2026-11-29T20:29:38Z",
+      "label": "background"
+    },
+    {
+      "id": "ea6418acd5817dd87013baa0",
+      "title": "Turkey’s hypersonic shield question starts with radar - ssbulten.com.tr",
+      "source": "ssbulten.com.tr",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0VJZVBCOHpWSURVNzNoR2JkQXVuWHJUMlg1eHhGWVdLMmdSNXMxY1pYc1FlVXpTeUJFUDhOVTFEaDZwVUhLdWExaFZDUkxnMXQtM3hwZTJtZFgtb1VQMnZ5R0NuaDZ0VjdKTlhqSGd5ZTdyZTB0bk5sOHhmTzZ5dG9ycXUyUkJnNlo3aGh0Q0wwN3hieW5tbg?oc=5",
+      "published_at": "2026-11-29T19:54:28Z",
+      "label": "background"
+    },
+    {
+      "id": "de1f046a039f0b984f143416",
+      "title": "What Is the LVSR? Logistics Vehicle System Replacement and Capabilities - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBU0c2VkpLbS1CRDNIU1EyUmF2ZmVlbmVtS3RlVURpVk1zQjVrU0lUUVFuYjF0SWp3NlNjb09rU3NTSXVlN0tSS1pjbHdvdGM2YTFxTmVRNzNZQQ?oc=5",
+      "published_at": "2026-11-29T19:37:00Z",
+      "label": "background"
+    },
+    {
+      "id": "724813aba10faf9920a0c710",
+      "title": "Starlink Was Reportedly Used In Iran's Drone Attacks Against The US - AOL.com",
+      "source": "AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQndOcUlZRGF1WXBCM1RoNVlSUlN4MldiOWIyRHEzbE4yWGU4amxERWRlaGtNbU1qdG1leUUwMkwxQWF1Ym5XdEl5YXgtV1pkelp3NWNJRWhlQTgtVTROM05JX0tKTlNqc0FtcmlFUTMyZFlmRU5DM3pfeEM1V2FuemU1RklZNm8?oc=5",
+      "published_at": "2026-11-29T19:24:12Z",
+      "label": "background"
+    },
+    {
+      "id": "d5f31e0043b9099467687c14",
+      "title": "Apparent Ukrainian drone crashes in Turkey, media reports - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOXzA2RHA1WmJBZ1lNSWhxY1ZzT0VjVndhZVI2Y291N3NnX1VuazRFN1FPcm5UTUk1RFBDU3hZU3ZIN3Z0Z01TUVpGelBjaXFDTzNUeWxKM3NzSGRPcnI5WmxZRUJSUkdUUUxISGczTDFycDVrcjVoVVNNd0twUmJodG9QZVprWkZVSUl4WmpR?oc=5",
+      "published_at": "2026-11-29T19:11:24Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "af08a2195eb8d3cc3bd2c55c",
+      "title": "14 Sudanese civilians killed in West Kordofan drone strikes - Dabanga Radio TV Online",
+      "source": "Dabanga Radio TV Online",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUdXdU03eGxxMC1jcFpaT2J2SGJGR0NreERUb0piVUh6dk5HNTBwSHhYVG1vdmo0OGNCQWg4dE9zNmQ4R0FWcXc3T1EwSkZyWlhkSmhsOTVhcXpIQURXRm9FQ0hhWGJVb09jTU01aEYwSEhYX1N3OFA1OXZPVDdETE9abXJCMTQ1Y21nVVBNWHY1Mk9PYWxwY0Zpb215bTl2VGdXNHpyejZZa0tK?oc=5",
+      "published_at": "2026-11-29T18:21:32Z",
+      "label": "reported_fighting"
     },
     {
       "id": "21500d1f2fdb64efd142b7b0",
@@ -67,28 +147,20 @@
       "label": "reported_fighting"
     },
     {
-      "id": "915de57eaef727130ba015d9",
-      "title": "Drone attacks kill 14 civilians in Sudan's West Kordofan - The New Arab",
-      "source": "The New Arab",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXy10c0JSMVFhb1lXQmRVLV9UVUdrQ2xydlc2bkJGTDFFS2R1REt3SXJvUjhHRUdxZTlQSWlLVENWRF9Ib1pvNk5GdWtTWU5RWTExMjFPRVZhejUweGoyX0RwMVB1bVpIYTBVc3JLcnY5OTJZQktGRmhzcThSVmNEUkVBeXA5M0M40gGOAUFVX3lxTE92cUpnQ18wT0h1UzBKbUFQRll5clBzR3BLbnhVSnVCZ1lQOTg2Q3QxNDdhaXUtYU1kbWtTSllZQUpqczExVnNSOHMwRlFqOGZoNFg1SFlSUVVsSFV1REtnWHR1dVlla05ld3IzemdlbW1ITVZVMldNX3BVTGk3YUZ3MjdPRzVvd2dCaElaR1E?oc=5",
-      "published_at": "2026-11-29T16:08:21Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "155050f754d5a908411368c1",
-      "title": "Rafael Posts Record Profit, NIS 83 Billion Order Backlog - JFeed",
-      "source": "JFeed",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOEFfcm1Gb3R6T0YtQTZYWUJNcHgtbklUNnl0a3lTZTdnTDNrUDlxTVVkVVdqUXp1QzhaelJJNExyZ1dPd1NNOXFVTTZwT2hNM1dMTThWWF9DTHFVbl9NV3ZIQ1Y5dUxxRWdoNWNiSzZRcVJrc2xCNEd2OGdORjlfSG1DNA?oc=5",
-      "published_at": "2026-11-29T15:49:46Z",
-      "label": "background"
-    },
-    {
       "id": "39848b37c425cd7e10597587",
       "title": "Iran Used Starlink in Drone Attacks on US Forces, Washington Post Says - DroneXL",
       "source": "DroneXL",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR25zQ2VEdzhyeXZXdHF4YklLb1UzMTN4VGl6Wk1FdFRKcjZjd080WTdLWFZ6ckZvUTFCbTZzdVRKQVlENG1rRXdZRGhwam5VdTVPOEktYV9TT1Qtb19GVkdqTHM1el9laW9OZW9zS3dQLUJvNW5kX25vV3ZyM1FmeFJqVnMyS3paS1hSVEl3?oc=5",
       "published_at": "2026-11-29T15:27:00Z",
       "label": "reported_fighting"
+    },
+    {
+      "id": "91f423ef3dda479ef6e49fe7",
+      "title": "Export permits are not enough: Ukraine needs a wartime defense sales system - Atlantic Council",
+      "source": "Atlantic Council",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHhTMXhzaW1HREFmX182dkRCSFpDTDJQaGhBYUsyNHh2TjdYdTZLMEhuUDZPN2E5cDRPazVTbi1TQWdCSGtieFdtdFFwVk95QzY0TWRwY0MzUGJjOXh3X1FfNEdYVTByY2ZYZ240ZV9sVWdTOUN6a0RpWTdiY1RVZWJ0R2pvNGNpdTZVcGQ5UF94MllFdkJEcTJNb2w3MTVNeGgyanBrUm1NLVA4dG5US21DRUxOeDlEWlJZNmowU3ZhOXpu?oc=5",
+      "published_at": "2026-11-29T15:16:00Z",
+      "label": "threats_buildup"
     },
     {
       "id": "b543772382c090d00b404d4c",
@@ -147,22 +219,6 @@
       "label": "threats_buildup"
     },
     {
-      "id": "bd38b99a90e07c36d5a4716e",
-      "title": "Ukraine Intercepts Russian Attack Drone Using Domestic Laser System - Israel Defense",
-      "source": "Israel Defense",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HNGhHaHZJS25lQlJ0cEluMFBoaHpYSGVMMW52cHhQenVkUGNOZ3dsMndWU3NWeEFhZXE2NEdaTmhOR3h3ZzN6R1ZWcVlGOHQya3FKUFZjUUU?oc=5",
-      "published_at": "2026-11-29T14:00:48Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "cc77d1ff1744a9b8fd9300e4",
-      "title": "Ukraine, Russia escalate drone strikes amid US-mediated peace talks - Telangana Today",
-      "source": "Telangana Today",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEU0dzBzcVhNXzk0WUNrWmRhdUJVNkRNV0ZoN2p4aEpQLWJRcG84N2lfNlN3Y1o3a3gyV3dOUWRtWFp5Z21nc0NJUEFDbnNmUG9qNzA4VjlUdUlFcngtYXBHU21wbVpxazl6aE9NbGN6NldYRWE4akZ2VXlrcjFON3dsczVfTDBTZW13YTJ4Y3pVREZQbDlSVw?oc=5",
-      "published_at": "2026-11-29T13:46:02Z",
-      "label": "reported_fighting"
-    },
-    {
       "id": "d97a7c80431d35fd88d8436e",
       "title": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East — analysts say Washington hesitant on geo-blocking country due to dissident use - Tom's Hardware",
       "source": "Tom's Hardware",
@@ -177,14 +233,6 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UMmc2UDdYTzVpcVJEVkx2bUI4d2NqQ2lFTzJVRVo1bkd2amxwSmp2MTNZNDItMkJNTzBnaFMzNGh6WTlIUWFPcF94MXpWOGRRVXMzTjUwTzZmcmh5Y3RGYWVxWQ?oc=5",
       "published_at": "2026-11-29T13:10:48Z",
       "label": "background"
-    },
-    {
-      "id": "e465e50e503b0f23d2af92c9",
-      "title": "Russian attacks kill at least 4 in Ukraine as Moscow says it downed over 1,000 drones again - WTAE",
-      "source": "WTAE",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWkl6VGxLb1JnXzhDUVY4UWFQZGs0akZPQXpTSjZNeVZEWE1DVlVtNHR3eFJxLWdQM0EzeG1lSXNEUWhCdmJZcjF6ZEpDcVlUaWp6SXpfT0xqdkZPdWs5S1lQTEVxQloySk5KVnJqT0lod09WUldRdW1JRGsybXk5bE1YeVdpUUZiZWJDSXlmck1Pb0k?oc=5",
-      "published_at": "2026-11-29T13:09:00Z",
-      "label": "reported_fighting"
     },
     {
       "id": "617c4d7883dece4490096419",
@@ -203,27 +251,19 @@
       "label": "reported_fighting"
     },
     {
+      "id": "cab23ba2b03a372e759d1a85",
+      "title": "Russian forces strike warehouse in Sumy - Українська правда",
+      "source": "Українська правда",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xTzg4ejZtSC1zZzJZZElHN3JNNFlRQmQ2YU1Rbkl5bmtRaUVRX19EYmdlWlh3bUs4cnFoX2hCVjgyV0ZWajRzRi1nVTNJOWtqQ2h6c2ZNSy0zTEtKNUdzTnlweUjSAXBBVV95cUxQRW5heWR5SHpxVUVqTE5lOHdMWEpZZElFdGpYaVBPd19Wck9pa09TSXA1UEtRX3BzZGI1UkJHMm5QT3c3YmNTcjJmWkhhajFvMDJxd1pvX3JLZk5iMUIyNU9uTlY1MjlNNnVVaWtsa25k?oc=5",
+      "published_at": "2026-11-29T12:13:00Z",
+      "label": "reported_fighting"
+    },
+    {
       "id": "dd8a2d52b72eace788c42545",
       "title": "Did Iran use Musk’s Starlink in attacks against US forces? - Al Jazeera",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWhYVDFRMDUtN1Z1eTJNZzRReHJhdjFwa3BRbE02dkNxM2RMZ0tmNEhmMDFQamJUaS02S2NBRFhHSGY2bmNtaFBaMHRUbzFoT0N5TEF4ODB3NGpEdmt2VGlEQTNsajBHaTVObE9BMWVjTTZIRHd3THdsX1JrdmpNNmdseWtxcjlRZ1NTM010Zmd2REFJOFFLeEFiOUpvN3fSAaQBQVVfeXFMTTh2dmp2UXFHbHNHejlwU3hmME9LcXVlb3V5ZGlkLU0teVEwSnRld1F5OTdoeHFiOXNtWU04LWRWaHhSbkZGN0lmaHhuRXR3b2otTjNtMXdHSnFHWm9ISTJ2eUZEbGFsRDdzRk4yalR1ekwtMlN6OVd0ajR2N1ZtZjJkWkVBY0I4aEZUQmViZDNPQUFWZ1p4OGRhcTUzak5obWduUUQ?oc=5",
       "published_at": "2026-11-29T12:09:53Z",
-      "label": "background"
-    },
-    {
-      "id": "53dbdc4d3e47832aadffb38e",
-      "title": "Hanwha Systems Secures NATO Quality Certification - THE ELEC, Korea Electronics Industry Media",
-      "source": "THE ELEC, Korea Electronics Industry Media",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XYTlSejltSFY4TmNsNG1FSTczdVd3QlRYZFFNUGIyYi1HWkJraEFCUGgzNWdSTkZucmpZd3k0LTN1ZW1TQVZqV3AzM1NzOU0tY3VpcGcxY3VpX2tLY2hTYUZmMVkyeWs?oc=5",
-      "published_at": "2026-11-29T12:04:30Z",
-      "label": "background"
-    },
-    {
-      "id": "c8c71982c41d0a773d84bfe3",
-      "title": "Russia hit a Ukrainian grain warehouse on Holodomor Remembrance Day. The same day, Kyiv moved to limit what the press can say about critical infrastructure damage - Euromaidan Press",
-      "source": "Euromaidan Press",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPNkk0XzBadVJxb216bHBFNkFnYWs2ZE9LSXExbzlzemVrYzlqWlV5Tkc2VVVESXJkQzMzSGdOOUktVndudDNfMFVEOXFDNmEwMEUtU1gzZEhRZkV6WmZncHBjRGtwZGNkSWJuOGNFMWRZSzNIeFlSaGhLT2dhX2NqZU9XS1gyRmdpeF9YYWxhVjR5RnFSWlU2MHMzV2Z5d2ZFWDNkYXBQRVp2SUhtMUsyTXBaVHI4Y0pqMDd4enc1dE5NQnprcDEyOG1nZTRpMVNvN0pTbjRkUDRfSUttSTVMRVFuNGtJOTZYdWJDNzFVRzZHTk12Q0ExTUhqOHphZUdfaUU0WHVhM1A4XzdjVEF1RVc3YlBjV040N3VXVk5uWWc5eTZFRmRB?oc=5",
-      "published_at": "2026-11-29T12:03:59Z",
       "label": "background"
     },
     {
@@ -233,46 +273,6 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94TmVuV3VvNmxPdXZVcTFMMVlFTGhTdnBRU3VXWjlBdGNsT2E1MzVXdnpRcWk1aEphbVNxMUJ1ZHI2dnVfcTNuTjdNbw?oc=5",
       "published_at": "2026-11-29T11:55:22Z",
       "label": "reported_fighting"
-    },
-    {
-      "id": "6615884ea688c3aff18e52bd",
-      "title": "Ukraine’s Military Intelligence Strikes KuibyshevAzot Chemical Plant in Tolyatti - Kyiv Post",
-      "source": "Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DakRBTmNpWGM4Mmt0RVpOQ1M3SkdqdlV1VUdhX1R1aFVEMjlzTVNOekVsbS1RVlFEVGpiRjd1d3FCSGZiYzJlWHVTVQ?oc=5",
-      "published_at": "2026-11-29T11:50:58Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "87693689d89ed96c3048e2a3",
-      "title": "Ukrainian intelligence strikes Russian explosives component maker with long-range drones - Українська правда",
-      "source": "Українська правда",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wR0dMcTE2VlpaV2NDeDNvT1hMcTFBTTY2QnVoVmR0alJDUnZCMVdmZi1ad0xzbDF5bWhRbWd2dGJ0S1ZSTkd2ZjBEUW5RcnFyRklSUHlvWmpTSXNhZC03MjJCdGXSAXBBVV95cUxObEVNMmNNM2tWRzFPX1RxUlBoUTVBNG04OGc5MVdtZWs1VmNzX3dfOW5fbFIwaElGbFBmVkdiTU41WXBEZFQzUTB5cmZweXVWLURaN2hxVWlPVW9sUEVicklIci1SZnY0WGpGZnJSNGE5?oc=5",
-      "published_at": "2026-11-29T11:50:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "b6e5876cc50ad02d07e8c18e",
-      "title": "Turkey’s S-400 Saudi gambit - eKathimerini.com",
-      "source": "eKathimerini.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdDVOWUxIdE9CQkdILWdoNTdvLVNnd1hfVFp6Vk8yX2dkaW5UbVNyc09yb25DMW9CQ3dXZUVjOWpuUGhmZkpuY044UkNmdkVBSC1tQ1pjbGRZVUJIR3VzU3V1TjRkRHVTb2c0OG9UNlZpaXNBUWktLUNvVWRhLVl2V3RJWVZSLXlmMmZfTkJaZW40Zw?oc=5",
-      "published_at": "2026-11-29T11:32:36Z",
-      "label": "background"
-    },
-    {
-      "id": "850d93a61f390b6e2cf9fa91",
-      "title": "Iran Used SpaceX’s Starlink in Attacks on US Forces, WP Reports - Kyiv Post",
-      "source": "Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tTU95NnZlOXo2U1hTd3VLRTdPVzBLOHZ2RXhGMmtWQUpxLThyV29CT2Y5MVU1ZnFsa0tRVkc0OVlGSXNka2ZpOGF3cw?oc=5",
-      "published_at": "2026-11-29T11:28:58Z",
-      "label": "background"
-    },
-    {
-      "id": "3c0434955a3e5aa77335cc17",
-      "title": "Saab to supply Ukraine with Giraffe 1X radars in $493M deal - The Defence Blog",
-      "source": "The Defence Blog",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRlE3b0Z3RTctU3dCejZISFdsc1hCVndCdWVwYXBYRWk0YjU0SklxSWNjZVB1ZmVFclZqN0JYZWY0b0F2NHRveGx4NEFrSjBXU1NHdUpreWdiemVjT0JJSmhGZm1RRWRXalo5OGprUnQwRDEwMVpRWkM0QW04TmdvTXdFYmFvSkNxekhBStIB4AJBVV95cUxPei1nUU5MUlRZTWgwcHVJc1JjeGxUUHFXVkVTaU1sR09DNlVIVnZGbkJDTlR6NVRJc2JxWS1sbm9ySG1YYzBGYklmejFDYTU4RkZkY24yWk1hWjgxS3p2cjdxMUFhcFNZN2tqZU1rMUFIYjZQdnZWQnZuZzAxZUdlR0FqYW1ZSmpJMzlhZThtcC1XRG0wci00NHdmQ1B2cTA2NEJiZEVuQzQzbTBOb0lnYTR3NHB0bzRVdm00UFgyQlduaU1aOGVEcHdzMlNRYXRBdlR5d0V1NTFRVmgxZVN4ZkJnR0xGWGhfd21LakVOTkNKSF8zaXJFMU1JZ1FWQXVTNjZRdmZaQkRaMTdCSjNqQWdMWTZPWkM0emZvS2txSlAyTWY4eWZUSFNiLTd4UE1RV2htUERhTmtnZHhvT0VYbk9VcUVtN0xjbUpUU29zejlxaFpuejFBVGpVMWN0TDYx?oc=5",
-      "published_at": "2026-11-29T11:25:58Z",
-      "label": "background"
     }
   ],
   "test_macro_f1": 0.6219205630970337

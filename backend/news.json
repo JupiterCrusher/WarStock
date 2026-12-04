@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T15:29:33.853210Z",
+  "timestamp": "2026-12-04T22:51:44.775096Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -15,25 +15,193 @@
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 102
+      "items": 101
     }
   ],
-  "archive_count": 1991,
+  "archive_count": 2025,
   "window_hours": 24,
-  "story_count": 88,
+  "story_count": 73,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 25,
-    "threats_buildup": 23,
-    "reported_fighting": 40
+    "background": 20,
+    "threats_buildup": 22,
+    "reported_fighting": 31
   },
   "class_shares": {
-    "background": 0.2841,
-    "threats_buildup": 0.2614,
-    "reported_fighting": 0.4545
+    "background": 0.274,
+    "threats_buildup": 0.3014,
+    "reported_fighting": 0.4247
   },
   "articles": [
+    {
+      "id": "4a01ad4beec4b92c8f03f739",
+      "title": "World Vision staff survive drone strike on Sudan compound - Premier Christian News",
+      "source": "Premier Christian News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc016aFhlQTA5YVpwSDUySzlpbnVHM0tXdE9aQUE1S0l0dkphZ2JsNnc0b0s5b3h1b1BFUE5RQmtzcndUaVN1MkFjWkNmUV9henFPc1NlY1NDcXBkbzUzXzc4OVdWcXYza3hwZHp4QTdQRXduX2tmSHJlcGw3S0lub2g0dmRuUEppdWNTdjdlZ1NFYzczSkNISDFUeXBsYS1UaW9BT3dn?oc=5",
+      "published_at": "2026-12-04T22:19:12Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "f1ff3ead22c0b8dac8363f07",
+      "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say - The Olympian",
+      "source": "The Olympian",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5weGhQZkYxQjlGT0N5V0NlRVp4dVlxMDJ5ekR3OGRHRERkcEN5QTNPWG9nZU44Snd4ZG8wdS1faldGVWpxS01MX2s1bk5Da2QwWWV1TndZY0U0bTZmZnB4UUVWa3cyUVF3Mm91WHY2R0Y1SmtvYi1qbGxVbnBRdw?oc=5",
+      "published_at": "2026-12-04T22:15:08Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "99e7136ae18eaf58b0c65885",
+      "title": "2 Killed, 12 Wounded in Russian Ballistic Attack on Kyiv - Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHTDBQcUZncmUwaDVBem1oRi05Umpwbkd6S0EtOU5wY3R2em5CSHEzMFpURjZkaU1JZ2Vxbmd1V1lIY0hpbXUzYWVVaw?oc=5",
+      "published_at": "2026-12-04T21:48:10Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "3112fcbbfddc5e03771b2c76",
+      "title": "Morocco expands defense cooperation with three Israeli companies - Muslim Network TV",
+      "source": "Muslim Network TV",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUF9qYTluZE05LWE3SWI0NUJpNnVlZUtQZ1FpUVJOUVdpdEFPOUhzUVNMTzBFVWVRSWt1RVFVVjh5N1BGMkM3R2ktdTN0VElnQXpRYTJRVHFoV3V5bnJ5SWJ0MVdHNGVqdFdYUWh0NWZlR3lZa21rREpIenRVR0RFQzUycGRpcmdzYjhyVjdpakxLLUNkOUpOX1pB?oc=5",
+      "published_at": "2026-12-04T21:36:57Z",
+      "label": "background"
+    },
+    {
+      "id": "7ad6004cbc099f2bcd1bf176",
+      "title": "Russian Missile and Drone Attack on Kyiv Kills One, Injures 12, Including Teenagers - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkIwamtla2JxVmFJZ1hOZEVFZjNXcUlabm9TZ1IxeWFreFViLU1veEM4bUhnaWlOOUwya2NwRUp0YVBwNWRrR2pCMFVKVjVMak00Wk1IMFpGTi1uMnVaUHg3ODZvbElDOUNMWUdKSE5VWkcxWks2SktFY2ZQY3BLRFgzOTJVZmtwd2pfcHZHMHB2MFJYMFVCZWI2ZVBYSERfbGdlWUpQLWxwbHZleGxQUWlUdklzQzFtdGZMQUhURXhPMlp0SjdV?oc=5",
+      "published_at": "2026-12-04T20:50:43Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "3944011aca71b42207f7f45b",
+      "title": "Terrifying ‘ghost’ drone strikes changing the face of war in Africa - Fox News",
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHQ1aFVwQkUyWWVWR1l5ZmRfNXYyRlJONE5tT3RRVXBLN0xXTmhYUEJqMEUxT2FqeHNPLXUxX2piQzZXc2c1ZHk3QldEUERHUGNZZE9XTG9SNGZjTFl0aDZ6Q25wTlBzNlkyWnZHX1FEZnEtX1NkQ01pYkRwTTB1Z21oY21SLXd2d2hJMlBR0gGTAUFVX3lxTE5xdjJOS2hpSEt6NXFDcjI5bm9wbVZ5TDZLVVNLa05HRFd0ZVZDdmgyM2RsdG5MYWFKTl9zOEdOcmFDempULVY3M21PT2Jac09TT1g1Y01kS0ZkNWlhWjNRdUxhRnhXN0dld2d4RHRycDZ1QWFIUy15VWtVM2JGMVp3SFlVRHFhY0FReGlta29RVXpJYw?oc=5",
+      "published_at": "2026-12-04T20:46:28Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "cae2d18e590609e4aa2cebb9",
+      "title": "European Commission disburses €1.79 billion to Ukraine for military needs - سانا",
+      "source": "سانا",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OUmNJbEptTk51ZDNEQmFMM05iSk5VVU8wenZubk5aeTRwanJoVzlqSWRORFlDd2FxWnd0WHBfRlhkdmtxM0hQQk9TMXNvMmdhaFdZ?oc=5",
+      "published_at": "2026-12-04T20:38:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "06596683092d1c6f07703bbd",
+      "title": "New Russian attack on capital by ballistic missiles, Kyiv mayor says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEZ3QzkzZ1oyYUd3RExjUnJFYkk3RFR1WkR5M1IyclJRbUR2OHZRdFBTYUEyUFg0b3hTZkZfYndjTVFPbDhxZ2xvTGhDeTJud1Rmb0VnVlF1TTNZa2NESEJJQXBvODg1OHR4ZWVBeklhcnNkRUU1T0tibDNiR1hqME9wYWhIYWk4MEh0QU9IenQyR1dJT2lsMmJidzFkb3dZVi11U1ZfeE40TTlwSTAxXzhxNA?oc=5",
+      "published_at": "2026-12-04T20:06:09Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "4e498563e050b8cea5cb9b41",
+      "title": "​Juicing Patriot, THAAD output still leaves big US air defense gaps - Asia Times",
+      "source": "Asia Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWERFT3hkMVJpMzEwd3JfTUFDbDVlV2N4TGxkUzZiZF96enVIZVRqRzB1MWRLTkVfR2xLSmxlWkN1Rllra1NDay1Jc3B3WG5rancxYUJYY1Z6aE1wV3RYcUhxeGRPdUU1ZUFEVmV4ZG1HNlNIWE54bV9tLU5OZVNOZnF1dGxFdUt2QmtSb2hEa2xSSmgwMUZQeTg3ZDA?oc=5",
+      "published_at": "2026-12-04T19:45:11Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "8f73c3ea998dbb9388620ef9",
+      "title": "US forces strike Iranian sea drone laying mines in Hormuz - Arab News",
+      "source": "Arab News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVhJU0k1WHZyeThJRy15MHN2TWVkZERXT2ptQW5EWERIa0RSV1VtT3dpZ2JiZXlEMlhRajk0dEhkaUhqYmhvNlhnRTJ2Qnk1X1V6Z01HMjF3dlh2X2MwUVVfQjdGYmRWWGxRZXIzT183YU54dWFxWVBBb1BsaGktZGVESWJYejl0bHZBcXN5dURBXzhVekVtMVNLdlZXbTJrbUdHag?oc=5",
+      "published_at": "2026-12-04T18:53:38Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "9dae8991717cd09f65aac35d",
+      "title": "Private Space Companies, Self-Defense, and Weapons, Part I: Law, Regulation, and Policy - Lieber Institute West Point",
+      "source": "Lieber Institute West Point",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQS1OcjFaY1ZLcUp5VGNqb0NfQTF0NkF1MHJfWDdnMlBPT3dmYlV0ZE1UNEtJSW1yMlNHTmlnWnBlNTcxN2NONHNnSXRhZHZpa0xtRFBiTUxzSzB5VzdydkRIOG5GRlgxSklaSW1yTjMwSjR2WTFLdC1nUUx1cGtCalQ1cndaVlMtTjluTEgxVVFwdVI0SExUQm4xdFkzcTF3dVJCUmNR?oc=5",
+      "published_at": "2026-12-04T18:51:06Z",
+      "label": "background"
+    },
+    {
+      "id": "e0b8a5eaf4205b35c0ec6e8b",
+      "title": "Russian drone hits central Kyiv, injuring 4 - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcG5oYVVIbTdjUktRZlpOX2o5ejJFd1J6cDROZVVzaFpYVEs0dlJPaV9pYkJjNnNZRkZ2Z29NNmJ3V0w0ZmxrcnBucFRwbUlFWjZFejA5UXQ5NjBseGJpVktXMmJqV3FCU2RrYjBCT25yNFhURXVqVkY4eVZJTlJUNTJnZkNzX00?oc=5",
+      "published_at": "2026-12-04T18:44:15Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "cf2f523046881d17854acf3a",
+      "title": "Soskin: Zelensky Exposed Rutte’s Lie About Air Defense - Военное дело",
+      "source": "Военное дело",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWnJQOWxsdThpQV9aSnkteGQ2TWhjSmh5YjQ5LVhIejhSMjBDRTFVc1RUZHFNVWtRRUV2cUlQWUdwcVppWkJaSTl0OXRaQUFJbi0zMUQwdXdURnBTcUtrSW5SdFk1NzhCcmtBQUttek50WUNEekthUHNVNkZqUl9iSWI5TWY2bkFCaDltY2RBbHk5RGsyWWp0Ymtn?oc=5",
+      "published_at": "2026-12-04T17:59:02Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "7426e76ae5243feb42d7b309",
+      "title": "European Commission Transfers €1.79 Billion to Ukraine for Drones, Ammunition, Air Defense: how 10 outlets framed it - NewsCord",
+      "source": "NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUTRtaXF2RmZIRFU3ZFFWYUhJdE1FUU5JdENtQ0wyRUNENnRHalU5c1ppZVFiVUpxUEZMS0ZSNnBkUkh1b0V4X2xJWHB6THV3YlFiSmY1ZVRRVlcxdG1aLThZNXBSUHJIRi1lNXAxNU1wOS1iMjBlcUEzeThfdnJ4dHFKRGdLYW94cGZxbmlrai1GOFJzVTllelNkRkZqbm5GS0RleXQ2Nm56ek1rTXJJRUpidjVuRW1qZHcwVHlHYVFyZ1pqdjh5a0xaZjRTV214NkxFWHRReTBWcUJCLUtweXlBd0VfU1g1Z2c?oc=5",
+      "published_at": "2026-12-04T17:28:46Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "5bcdab915cc3ba464707866e",
+      "title": "Shooting Down Tomorrow: The Future of Air Defense Systems - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb0tTTEtNdzhXaTRKRDgzY2ZXcGN4OF8xaXZONkZXVlF4LWJTeEZsQnNqbXlHejRGdGRydEVJZWQ5VmVHUlk4azhIR0s2bDJ4NW1qRE5uZm1yOUFqallMdERfeG8xZkZqWlphOVA5OHdjZTdva1hBZnlXV3dTR0dQUk5BM2tMSlNHLXZjbVAyNzNPU19D?oc=5",
+      "published_at": "2026-12-04T17:22:00Z",
+      "label": "background"
+    },
+    {
+      "id": "ce435552e473e854d9531ee0",
+      "title": "At Least 33 Killed in 3 Days: UN Says Russia’s Daytime Strikes on Kyiv Among Heaviest Since 2022 - Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DbWpuT1puVUJSYXZCZERvQzhFLVV5UjBfeFpOeWNSSmJ0a3d4QTRlY01XVC1TNkJSaE1KY2FzYXJVYnZ6N0xjMmNtQQ?oc=5",
+      "published_at": "2026-12-04T16:51:15Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "ca4810fc2aac179adbc8ee34",
+      "title": "Defense Contractor Machina to Open Three Factories in 2027 - Manufacturing.net",
+      "source": "Manufacturing.net",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTZQeWQ4eE9XNGpJNjRRQUZCSVpVRkRiWE5WYWVCOUc3MjJiZEQwWDA4NVRaenBlcGd2cTU2Wjg5YjJWb3JxMWJReXN5QWE5NlRjQmVUYUhkU3EycW04UmlrR1Vwdmx6TmRiNzdPVTAxWGdzMmIxeWhreWNsUEJYUDIzR1NTajJYZXBQOUJfMHo0ZDhRU19zVDhCdG9hZnlXNzY4bFVLaGlXZEtsUU80cE1EMA?oc=5",
+      "published_at": "2026-12-04T16:13:23Z",
+      "label": "background"
+    },
+    {
+      "id": "3d08be58ffc13c9d3bf4b738",
+      "title": "MACH-HAMMER: Huntsville selected for next-generation robotic defense manufacturing facility - 256 Today",
+      "source": "256 Today",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZzN0SjFkTXFpNFV1Nm5USjRDd1IwYTBROEVOZWpNZDA0V3ZCbVRhLTFZV2tZUUhVVnVJWWRRWkphTmpLMnJNNmUxc1ExMFhuR1hDZDVHMnE2aFlNbGFFRVZ4S0NwYkRyTkxZeXdnTWQzM1N6bl85LVFZc3lIMUZtOXFUZEtLQmFQbGVBdVRCZDFWalVYWWkzeTdFSGM0aFdTcHpEZW1iX19qSWlpVy1tZzFn?oc=5",
+      "published_at": "2026-12-04T16:00:42Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "80c9a59d1f5aefd9eb209b4f",
+      "title": "Lithuania and the Netherlands to buy Polish Piorun air-defense systems under EU program - TVP World",
+      "source": "TVP World",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcVUyWVZGR2M2eXp4ZEh6bjh3Qzd5Mk1ZaHZpaWJXbHdTMmdXamYxMXl6RUY4VkJxTGJHT0NBWHFFdHAwVWUtWkR5a05GaUhfblhNUjgzRXBOcEJuVTcwZjFjNFVCRm9WMmhBaFgzblFqclgwWk0xeUx1LWxkbmVVN0Z4d2lVczJP?oc=5",
+      "published_at": "2026-12-04T15:34:00Z",
+      "label": "background"
+    },
+    {
+      "id": "8feb97a11dfb62cc02d26092",
+      "title": "Machina plans to open Huntsville defense manufacturing facility in 2027 - rocketcitynow.com",
+      "source": "rocketcitynow.com",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZWptTlN3WkZZTnhLS3RfdTBNemZrSUlKRlhqU2tsbk1yZEZuOWlkZ2JTUlVhQy04VTc1VWZmUkdpUUoybUtBVndDM3p0QnRGRTl3TlpNNDVWc1FUMVVkcFJDeks3MzE0SDlzQVVDejJCTDlMVk1iTDNnYUV6Tkh3dk1jTkZRZTJzWFFVVGU3TndISGt3SVBERVRvUHpSbHIzYklSdVpmcFMyUi1VNlU5V1FQOEFlQzRDcm91NTV6VVNmbkd2NTV6ZG53by1MblU0UkFBUk14aVg5NzA5SnBEUnNraw?oc=5",
+      "published_at": "2026-12-04T15:33:27Z",
+      "label": "background"
+    },
+    {
+      "id": "87efd159a64a47a06c75c5c5",
+      "title": "Russian drone attack on Kremenchuk kills one person, sets cars ablaze - Головне в Україні",
+      "source": "Головне в Україні",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1RDb2pNRjVDVHd0TGJ2V3VfU0ZucFB0d3BPbTdxZHF5YTd4TFZ5RFBTUlA4T2xhMzZSMDlqODkwbTN0UTBUN2Q3SS1SUUJwbjJfUW1IOFFHMWZZbGpya0dmMDl2YzdVdWVYOE5FbmNXaFRSNWRXUjFGZkVkRWMwbWpsbFJjZXZYbUNMTWxYS2JEanZNOTkyLTVDZ0dJSUFGWHVF0gGoAUFVX3lxTE54T0ItZlNvTks0MnViTklTTnhuZ2U4OVVpMEdYMGhrWkN5S1RCak5NV2pYNUZQY3dhYUNieFNWOGJUOGZwb0h4b2Z0NUE1dmZ4ZkJadGNOU282NWlqTC1rUXlMTzE4SDR6UUl1Q3dlb24xbnMxRGo0RDc3dW5TQzJWY0dQdWpOWnNWVThHVDB4OUFpWFlTY1RfRWFHalJJLXJENndKT0VuYg?oc=5",
+      "published_at": "2026-12-04T15:20:00Z",
+      "label": "reported_fighting"
+    },
     {
       "id": "b45ac9ba9daeca68a7e02c1b",
       "title": "Poland signs agreements on Piorun portable missile systems for Lithuania and the Netherlands — RMF24 - UA.NEWS",
@@ -41,6 +209,14 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSEo1b0RSbFJWUmpYTEc5RFJZQ1JKQUZFbmRFVDM5TUJ5OXFvZTFfeHE0S0RuQ19jZkwyXzNlMGx2NEd1c2tfU3dxdEVROGFYbElkbDh0d0FESnhSNUlhaWxPRUdsOF9TdHAybENFclBveDZjN0lDU0hJTUFiTUxfNzNVVGtDeGVzeU04SWVIMVVqcHFFTW9CYmJkdHdVb2pDbU5WMWFQaFF5MVZTcEVrUjczS1FHQk82eUJrVU5ZVVY5QQ?oc=5",
       "published_at": "2026-12-04T15:10:27Z",
       "label": "threats_buildup"
+    },
+    {
+      "id": "06aa48e5d87c4d2e32df47ac",
+      "title": "Russian drone attacks Kremenchuk, striking road: one killed, children among those injured - Українська правда",
+      "source": "Українська правда",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzTG50WE9hSTVpeUtJa3IyYnVaQnZNeW1QSkUwSDZiaTRCLTg3UjdDWXN0Ml9tbjN3dk5kalZRTHN5OG54NF9SQXVuZ1JhVDJnQ1czYmRkeFlyNE1Sc3FHY2JRTTnSAXBBVV95cUxQNHBkWlNfUF9nOE1NZHRGSG83N3RYZmFRc0EtUzQ4RXBQSDl5YTc3NF9PSWZzNy04Nk96bDFlRnpxSklpNGlQZUxCc3FhdHNLQXpSOTRzVFIteXNfc3dSOGI0bG03RTJ6LXBBeS01OHpz?oc=5",
+      "published_at": "2026-12-04T15:06:00Z",
+      "label": "reported_fighting"
     },
     {
       "id": "17c508807d4fcb0ae3c05151",
@@ -59,20 +235,20 @@
       "label": "background"
     },
     {
-      "id": "8b10705c1ca51c41488170a3",
-      "title": "European Commission provides Ukraine with €1.79 billion for military support - AzerNews",
-      "source": "AzerNews",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uY3JvMklrYlEzWFhSWWhieVhULVFPdW5iOEV3RjBPTktNNzlXTG14UXpic2lQZjF4bllaUzJvZHNwekdRSXhhZl9PZXFVTTBDdGs2cQ?oc=5",
-      "published_at": "2026-12-04T14:26:00Z",
-      "label": "background"
-    },
-    {
       "id": "95b93d9ebf0cc3871b7dba69",
       "title": "Machina brings next-generation defense manufacturing to Huntsville - Axios",
       "source": "Axios",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYmp3eW8zRHdHOC1VR2g3ano2TWpwT0FGMW5sQVJjYVFOdl93aTM2dGRFejZKNmlWd0QxTzdTZWZROUpZdk9PaE02cExDWko1TmNjS1FwMng2WTBEWklpU0lELUhGWjB3bG5vWG5MX3lLaVJ4Y1lHUy1YWFliSkkzUHQ3R0pJN3cta19RLUloQTV6LXo2?oc=5",
       "published_at": "2026-12-04T14:25:50Z",
       "label": "background"
+    },
+    {
+      "id": "01dd21d6eb47504db3fe1cd1",
+      "title": "Putin Orders Russia’s Arctic Regions To Prepare for Wartime - Newsweek",
+      "source": "Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGp3eWlCU0ktSTNXd3BleG1Wai1BdUJzcUlkOHZHNTBKTll5d1lHcS1zMjBVakJ6ZTI1WW90RzY2Rmp6TUFxWGJ3czBmOFhUcTRWMExHNHc0UnVDbnJJemh3ZFdmSk9oYTBfN0U1aHlaaGpUVUtTZUlsMEZxOG5LZ1NRc2tOdEExMGNOM2pYaENRTlZD?oc=5",
+      "published_at": "2026-12-04T14:16:00Z",
+      "label": "threats_buildup"
     },
     {
       "id": "9e8d415058fda910d7e8fff2",
@@ -97,182 +273,6 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jbWtOWUVzS0QtdGZWYm8xemNsUUFkdnFsWnVHVEhudjFuWXJrSVlwbVRfUEdMdXFZNERnbXpHeDFkR3lOa3lTd3dQZUF3cWxtenctMDlVbGszd0NxTXluMWVrZlFfM2J1UHdNZGdvV3k0d1lD?oc=5",
       "published_at": "2026-12-04T13:56:43Z",
       "label": "threats_buildup"
-    },
-    {
-      "id": "67b3f8bedb6ca8104dbd5511",
-      "title": "The EU is seeking air defense systems for Ukraine outside the Union — what is known about the negotiations - Українські Національні Новини (УНН)",
-      "source": "Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSnpOWk9MektpbDRKX3JNbGY1aXgyeUkyamRrb3o3NjRvMVhUMFJmbDZ4YzhKQV9QaUtBREVBZFJ4WGVlNWNBTTliYmE5OHBRcVgteUFaaEVJU1hPTUVkejNHdkl6b09MYXVSaUxNOEVROGNhM0VIcmcxMlo5V3g0enBkVkh5SWhpbTdaUDNjZkJ2SDZwY01ULVozZm41VHRXY1pGa1ZTTkZPRzJSWUNtaUJoOGhLd1hlSHg3VU16YWZVdGlNZ0HSAcQBQVVfeXFMTUlheV8wUTdZM2FCTzNhQWRwYUU3dWFjQUx2RnZJOW1FOEFVUzgxOURBWm1zeVNrXzd1UVN5TjlVSWVPYWQtSmtjbXpEQmpONWRYc1IwY1R4VmZialJqOHg1aG1pUU1YLUN0LUNLNjcwQ00wdk1EWlhmeEhfVFowMFU3Mzg5RkFwcFhTcDU0WFVXNkJtcHpUWjNGeFVBVTAydm9KaGJQbEhjdFBETS1XTEJ1OXlBOW9iWmc3azNrOGhNdDEwTg?oc=5",
-      "published_at": "2026-12-04T13:47:19Z",
-      "label": "background"
-    },
-    {
-      "id": "9b3523d59d8d028b17916bfc",
-      "title": "Iran exposes limits of US air defenses, drives West Asia 'missile race': Report - thecradle.co",
-      "source": "thecradle.co",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84aWdxajJXSG1nNFZnYXRCNFV6V0ZTMkZvZ0EtQmRrTF84YTBhTURobHZUOWJCVVR2d2ZGdWE2ZnB0WFB1TVBnMm83LXFkS00?oc=5",
-      "published_at": "2026-12-04T13:43:26Z",
-      "label": "background"
-    },
-    {
-      "id": "f7b57c1d66acaae35335869f",
-      "title": "Norway and Britain agree to develop air defense for 13 frigates — Defence24 - UA.NEWS",
-      "source": "UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLS1FZnhqZXNSeFFwY244TXBtUFJQOHBfamRQcjc2SWRLcFNZU0NoZ01XRHZLMXFjVlIydHFsSjlJcm5zbFNjU3BZVWdZZGpzOHl1UmlzTm1IS0p6MGtNZm1GYUstR2JDc2RFMGRNdHhyNUttMDRzWmltNGJwYWtrVTZVbXQ5a1o2Tlhfc0lFMnZEM2FjNjllMGkzdFd0YjhqbkRyeHpR?oc=5",
-      "published_at": "2026-12-04T13:42:13Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "59d8de58e299277da5dc7e29",
-      "title": "China Shows New Air Defence Vehicle Carrying Two Missile Sizes Ahead of Zhuhai Airshow - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOai1wd284LXdtTjlkc3hYRHViT2o2MjQ2ejA2MS1RS2t2R0toNmM4VHRqQkM2c25VYTdSdFNtbjFCLXMzMWV6emhtaEJOeDBNaGxGdmJZb1hGRlVPQVE1TnljbmEzQm14bV9MaGNrYjRiRV8wenJUTjF4NVo4SlFxek9Lbi1ycmRqc1BZZlRHTkVoVUk3aldXel9n?oc=5",
-      "published_at": "2026-12-04T13:40:19Z",
-      "label": "background"
-    },
-    {
-      "id": "9dae22c4963be3f6fb4b2325",
-      "title": "EU pays out €1.79 billion to help Ukraine buy drones, ammunition and air defence systems - Defence Industry Europe",
-      "source": "Defence Industry Europe",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN1BmeHNuT0xxY1pTN3YwZXFGc0htUmgwRkQ0Vml0TmY0bzRTb05FLUdrLXhySmZabXVJMl9IczFNUXgwRmFiUjZhaWlVNlZzdDA2WUtNQkMwYkptYnM0d1E5VFpSVUNkZm52aE5wYXhLdzNEa3Z0VnhoT19hWXdLd2QtMDhEN1F0Z3YxdUxwYUpGUTdjZmpRY0E3aWF3bU1Jem1ORlFqLWJ3bUtBNXBxbnZfck03Nzg?oc=5",
-      "published_at": "2026-12-04T13:40:05Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "ea7e8896f425528cdb9cbd01",
-      "title": "EU Releases €1.8B More for Ukraine’s Air Defenses, Drones, Ammunition as Russian Attacks Continue - Kyiv Post",
-      "source": "Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OWmYwSkxSZFdqbVNXV2tIdUJiRFpuSEU3b1dKWklXbllxLVlnN2MwM05YdUVBbE9HTGszNUg5ZW9YTG1BUHdkbE5kcw?oc=5",
-      "published_at": "2026-12-04T13:05:46Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "2d1c13a10d48549b785f6a01",
-      "title": "Drone strikes kill seven displaced civilians in Blue Nile and damage UN aid workers’ guest house in South Darfur - Dabanga Radio TV Online",
-      "source": "Dabanga Radio TV Online",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaWYyalZLZEhCTW41VkI4VklwUjFlZ0E2WHM4MHplaVhFbHg5NUdKR2x6SmRnNE5hQ21nN3Zoa3dlVDlWM3FxbHg4XzJfV3V2akFzT2YxN3dNS21UdkZZeXdMZkVGVTZCRHhnUDBkaWZvWkNJNkl4UjRZTEhSOFM3TldkbTAxTEsxeWpxY0VNbDQ0UHJXam05RXhWZnJLTWQ0RmJPZ1JXMDhOcWxPajNaTEJVTzRmempYQk9ON2cwbU5WMmNUTlVvc0JvVWZlNTdObXhTaEVtajVfWkR1Qi1ycnJ5aGxKSTNhTklyRmk2OUk3QQ?oc=5",
-      "published_at": "2026-12-04T13:01:46Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "79c484470542187438a4e2dd",
-      "title": "European Commission disburses €1.79B to Ukraine for drones, ammunition, air defense systems - Report.az",
-      "source": "Report.az",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFpkaTU2VWYzUS1sY2JjVFoycENVa0xueGRsNFJwQ290b3dVS04zY1Y4Y2gwcXFJWWhjOEdwOGhGR2x2NlNIYmdxTS1LVjVwbmJqSmdRNzlFdVJubmkzWk5iNy0yREJrSW5UcEZoQzFOZkRXaXM0VVRXQXRrR3BvS3V4UDRYbm9fc1RrQVIxYVhtN2VYRGJDWE1YWVd3Q0VrR1lSR2VzQkh6d2dIOXlEYjNOb21sNE5ZcDAzejhUUmNFLWM?oc=5",
-      "published_at": "2026-12-04T12:57:06Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "12bf962d09cb3578807214fa",
-      "title": "At least 11 killed, 77 injured in Russian attacks across Ukraine over past day, as Moscow ramps up strikes on Ukrainian energy infrastructure - The Kyiv Independent",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPS1FtbjZRU0EtWXE5QmhicS1LWlhzblBiVWxPekp2WXg1ZVJXakloTGQ2aWFMWXFNQWw1VHhHVnJxSkp6UURQYkc3Y2xvdDYtWGFyVGRTbmk0M1lVdDVURjkxdmp5UTlsbTRfT1VnYlZyWUJXbDU4TzMyYVU5cFA5ZlVIRW9CWGlGWFJGN1ZZcnBQQmFpQnk3d3dGOXdLN0lWbHBaRDUxU3l5MG1pNzNETDhTQ29uYmY5amFDZGpYMFZCWldnMkVoeURoMjh3UV93X2hFZVpwQm9aUWhIcUZpQ2RBaHZSaTYtSUxOVHhSTjBVWlFIT1I0TmtWcks?oc=5",
-      "published_at": "2026-12-04T12:55:05Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "994e65b9c9a531d000f41120",
-      "title": "What Does ASFAT Produce? Ships, Vehicles, Aircraft - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JQkFTTkl4ekdQRk1Vbmh1VWNqZU54eHlxVTJVV2x6SmlFYW9PT1JKbWNHbXNoMzVQcHRQell6bEZ2ejR6Mm1uX3ZXX0xtdk1jSzlSUG04VnBNczdPZllUNW1ydw?oc=5",
-      "published_at": "2026-12-04T12:52:00Z",
-      "label": "background"
-    },
-    {
-      "id": "202084cc74f988a05167f938",
-      "title": "Foreign made UAVs in eastern DRC - Centre for Information Resilience",
-      "source": "Centre for Information Resilience",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mc3VoVWFfOU5JTWwxVC1qYnVxcEhoZlZpWDd5dWF3WmpzLVdHSmNESENoSlkxbHpvVzEweTVjZUJNY2pNNzFJdnBHci0tVGRTOVV6emhpQ2xfS1phaWI4R3JLdkZnbzcwSEl2TEU2dnZMb0JyMlJFQ2Q2OWw?oc=5",
-      "published_at": "2026-12-04T12:32:39Z",
-      "label": "background"
-    },
-    {
-      "id": "5a3a5e65172590baa67fd831",
-      "title": "Germany plans 6.7B euro space defense package - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWndDN1EyQ2dlX1JKUlFqdk9EUHdFMGtJTjl5Y0JycjhRTFZTQkJOeVUzb2pNUHlwY190blE3S3pwek1tS0p2c09NVVBtZEhwdkhfRzhmZnN4T0x4YzhVNDc2Si1HLW9aNXF1QmVRbG1ZTl93SksyZ3dpN2hjTEl0R1JoYw?oc=5",
-      "published_at": "2026-12-04T12:28:00Z",
-      "label": "background"
-    },
-    {
-      "id": "8acf4dd0cb3b8036a3ea0069",
-      "title": "Poland Asks NATO to Strengthen Alliance’s Eastern Flank - Мілітарний",
-      "source": "Мілітарний",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRHlZcXEzbzNSdFNVYldwa2ZvaFlpZkRBaGxsY2QyM19XakV4TzVRX0VJTmhsRUJRd1l3X2stTkF5WVd3bXktZDFrdjF1dGRoSmZ6RHMyQ3l1MmctLUlVMWUxdGpWR0t1eWc3dDNocjFmSC10aTNfUVNKbVpsSmNienkybU00bnNVZVNrbWtyQjA?oc=5",
-      "published_at": "2026-12-04T12:12:22Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "f8da6127f6b822c4fd72fc96",
-      "title": "Defense Dividend Stocks: Payouts, Growth and Safety (10-K Data) - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSXRmMHBjLWV0eC1OWWhtOWtvajlrWnFBV1B2S2dxQzVwcTJwZ0xmakRNbWdGWmc3UXJpaDk0WjZNYWY1S2s5OFh5OFhXQ0g4LU5Ra3ljM2JFdU04MWxEQmw5TDZnckpuV3hMbW13UEhxZDFFRURRRnZrRmFTdlVNSHBFX1o?oc=5",
-      "published_at": "2026-12-04T12:07:00Z",
-      "label": "background"
-    },
-    {
-      "id": "b79a18d2d2c9234a0dda7577",
-      "title": "UN calls for aid worker protection after drone strike hits Sudan guesthouse - Channel Africa",
-      "source": "Channel Africa",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMmJ3VWczTHhNWnREa3BIckNBQVU5bXo3TXdXcFJQZ0JZYzFOb2ctT0oyenhyMU9KeUszbnZIN2pNSGRmNW5qZHVPVVRXeG1TWVB2NzF2MTRxLVBEbmx2WGFPUUpSYU1yQTRlTUJoM1dMOURoNjZqZEczQkkxY2JzRXBwb1pwZ3A3SE1sX3RQUEtEbmNCZ2RmSGRGWHZnZnBOWWpsckxtRzI2QURpYkFONzJTcVlzM19OZ1RsakcxTWk2Yi1lZ0E?oc=5",
-      "published_at": "2026-12-04T12:05:38Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "e1f5fbfd60fa6478b2e6350c",
-      "title": "EU disburses nearly $1.9B to Ukraine for drones, ammunition, air defense - Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNEpTZFhNSXRTUnNVc1NyMmVvdGlnNzQxWlNUTEN1M2MydHZoc2xfTTVieFhZLWVlT29QV2lyazIxX1lTQ19FS0RSdDNMQnVudU5SUHlLRE9LM2JPaFh0NlBlTTZhMlVQRld1WmNQUWlOV3duUkpFYVp5cTAzRVpDN2FiTXJHZndPTXU1djVpYUhvM2VQekdoN1lLZ2w4eTBaTldLNFlwYnZiUVdR?oc=5",
-      "published_at": "2026-12-04T11:57:53Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "a63e241a0ef414b2df8daf71",
-      "title": "EU sends €1.8B in defense aid to Ukraine - Breakingthenews.net",
-      "source": "Breakingthenews.net",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRW9WNEcwWlZHUlRfRnQyUUpzV3hFR3RHbDZTUFFIVUVMUXZoX0lJa0FzSUQ4TldwZjFEenFzN3diMnJJMjJOWGV3czZsUjhkMWR1bUk4LVZtTHBxdlVCUHZ3S0FnM0hUSHd4UDNPSkNQNWctbTJjTk9HWWowZExWVTZrMy1idl8xbjR2RE9XUHAzdw?oc=5",
-      "published_at": "2026-12-04T11:41:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "3732d063564122837ac1c868",
-      "title": "Russian Drone Strike Damages German Embassy in Kyiv, Germany Summons Russia’s Ambassador - NewsCord",
-      "source": "NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTXZCMkJXRmlNS05MWGk5VDhJdzZ0STVkTGFtY01sVW9qWklRMGF1X29jeFFQNzBGcHo3Vk9EOUJ5Zy1lbEtRZkRRNWVUZXlTTk54b3Qzb2YxT0V6eW9NellOWU01UjVaVG4wX1ptdlhuUktMQ2F6TDVqU0U4MUloRmVaSDJUMFBkTmgwZEtTWWxkb2h1YXUyNXNFWXJvTU1DS3BRdFhKektYREZsY2xELWFPcDFTM2ZfUDBSRmpzVmNVNDVXREx3Zm1laHZPaWVmblJhTDFZU2tCS1NXekxfSmR0ZjlCSFBxNXc?oc=5",
-      "published_at": "2026-12-04T11:28:06Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "3107f02efe7ed4e6e4eb759b",
-      "title": "EU disburses €1.79B to Ukraine for drones, SAMP/T NG, and Piorun air defenses - MLQ.ai",
-      "source": "MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN2lXUGtTY1FmaHpweVJ1NkhZMlo0b1ZkVmlEUnlxb1NJVVp0SEg1Zzh6VFczZGYzUnFON1ZZeTJ6X2RmdzNXU1IxWU1WSGpHTXozZjFPdkRBbkJEVDlsa1lmMlZ1LW92S01CYy1IMm93aHc4eHN6MGFXclNOVXRsaUs5cFZmQjJKWVh2bHc1eHVwQkMtbFpXbQ?oc=5",
-      "published_at": "2026-12-04T11:26:15Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "58ea87a60643a246f6a91bb3",
-      "title": "Russian officials say fire at nuclear research facility kills 5, media blame accidental gunpowder detonation - CBS News",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUmFSVlRKQlhqOXVXcFBFRzVPM25CU3pKU1hwa3JITmlTQ3pmcWliTkxFX3dpc2lPWGM5LXpza2UyN0RZa2d0Si1HdC1keDZfamdWYU1pSU1hdmpDMjhkdEprR0haOU9YMGp6U0l1VXBkNXEtcWFWcUFoTFFUNXVVSGxR?oc=5",
-      "published_at": "2026-12-04T11:24:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "f59c73a23f9d400ac22227f1",
-      "title": "Sudanese Army Drones Strike International Organization Headquarters , Guest House - Yemen Online",
-      "source": "Yemen Online",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RelZJQ05uNGphNzcxTi1GeERObUVmVEVTdU5OXzJ1N3E0SnNNMlZjaDhpTlk4REhvaEJmZ2NCNFFuWnJxT0FOV0c2TmJJVXJvVGFz?oc=5",
-      "published_at": "2026-12-04T11:20:59Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "913820fd7cb56d62aded12e0",
-      "title": "China to Showcase Stealth Jets, Submarine Weapons, Drone Defenses, and Robot Soldiers at Largest Air Show - Ratopati",
-      "source": "Ratopati",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNnpBSG41cnZtamRDdVFzVnoxTnp3SXdHcWc4THJ0YTAxRFN3Wm9jOW4xU1dJOEV1N3hmNUZVOUFmMGIycU9IQUN5VzdWSlRZcVU2UjBsd0l5RWUwaDhYaVdVQmZuYWJFZFhIWmRtcE51SVV0Q3hrU2hVNVU0U2syQWZwYU5fNm5mRnZqdXZ4RUZRVjY2RWh5VndB?oc=5",
-      "published_at": "2026-12-04T10:45:01Z",
-      "label": "background"
     }
   ],
   "test_macro_f1": 0.6219205630970337

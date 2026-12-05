@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T22:51:44.775096Z",
+  "timestamp": "2026-12-05T03:57:27.151993Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -15,25 +15,65 @@
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 101
+      "items": 102
     }
   ],
-  "archive_count": 2025,
+  "archive_count": 2039,
   "window_hours": 24,
-  "story_count": 73,
+  "story_count": 68,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
     "background": 20,
-    "threats_buildup": 22,
-    "reported_fighting": 31
+    "threats_buildup": 19,
+    "reported_fighting": 29
   },
   "class_shares": {
-    "background": 0.274,
-    "threats_buildup": 0.3014,
-    "reported_fighting": 0.4247
+    "background": 0.2941,
+    "threats_buildup": 0.2794,
+    "reported_fighting": 0.4265
   },
   "articles": [
+    {
+      "id": "be78b8f716becfd80e9d8810",
+      "title": "Ukrainian Drones Strike Rare Russian Armored Vehicle Dating Back to Chechen Wars - Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoZXNzVmdQT016Q042ODFlbWVOR29FWHlEdzVhMkNIZGRCWFlnWjE1bnVHMk1XZ3RUMDhrOGduX1ZJTnp6TmhsUkctcw?oc=5",
+      "published_at": "2026-12-05T02:17:52Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "6c937b906ecf6250e8828bba",
+      "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz - The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA?oc=5",
+      "published_at": "2026-12-05T01:37:26Z",
+      "label": "background"
+    },
+    {
+      "id": "c1da94bc32220a31b25902d6",
+      "title": "Russia warns Europe of the consequences of nuclear conflict. - Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR0w5S3p2OXhkT0l5SGN5ZWFMM0w5ZU53SnJfQWpWWHNDTFFJNXhVVnFlSDc3bmF2SGRVeUFodWxuRmM2Vm1pZmZsRXNIdG5ONXkxY2lsZDhzM2VqbFpfSlVDTDdXcG03bFczUTFhV3hFWkpBQnlGSTVNZjlUR200WGNrXzFGdw?oc=5",
+      "published_at": "2026-12-05T00:35:17Z",
+      "label": "background"
+    },
+    {
+      "id": "f8eeca9f9a75959476aaf67c",
+      "title": "Loud explosion heard in Riyadh as Saudi-led coalition intercepts Houthi missile - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS2VtQTdpMEdkM2FWY2ptODh3emlsNUZpN2pQXzJ5eVFPZ1ZQVThnYWtVWGpDVmozYXgzcnZKOXlGTWRRRThMcFNTbFJTQUUtQVZlbjlpYk1GWUV1czhiNkpXeUJvNW9wNnR3bmExb1JiSWZsQm03b3lCcFVIMHBDRm5DSG4yMmdfYXM0X3p5SUMwUFFUQWVtU2pQZ3ZPQUFOQUpCa2JnMUdnWU5uY1B5UTRac0ZfazdPRUFNVQ?oc=5",
+      "published_at": "2026-12-04T23:32:47Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "5277a9c7d1ce329d7102b8d9",
+      "title": "17 russian air defense systems, radar stations, and electronic warfare systems destroyed: Defense Ministry summarizes results of \"middle strike\" in November - Ukranews",
+      "source": "Ukranews",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ1I0V0FpMVA1OUYtWTl0TGVHaHQ4QWpkMUJnM2dZazg2bHJEWWZEcWkwSnM1NC1ubEFuXzVXNFBNV2FrU28wODFhYm1STm5renVhTm4yRzg5TnBUX3FuRE1vN2lkQ1B2TUZyNFJjQmFaMFZZaEt5UV8zVW03cXRya2djUVp4azBzRmtRTjFPUUFDbXJyMElkSUJBdW9wU3h0UkstU3RYX0czWGZZQUtOTzEzWGRyTm5rcnk4c2xOS1FJakU5N3hjWHp5T0xabWs3ZkHSAdcBQVVfeXFMTXVyRkh6di1jMHRXQmVDZHNubGUyYkthaWIxYWJ4R3Z0RGFoRnZSVGdFNkprRXRiQWhBUHRVNVFRZzVVOUNnN1RkZFhuRkFWNDh4QWVuRU9kMWZhUVJnMUpvWjF4V01nQWh1ZFNtY2ZKY2lqTDd1RjU4ZUJBYXNmMjhtNWdmSENlVWJWMXVTTm01YjlhUjYyaHVsNmNUZUVZZnhVaVhacE1hNTc1dE1ZdWZvZUh0SjhIVDRuQVVpSU9nUFhjZjU2YVcyVTA5aE5namJYY3lWZDA?oc=5",
+      "published_at": "2026-12-04T23:30:01Z",
+      "label": "reported_fighting"
+    },
     {
       "id": "4a01ad4beec4b92c8f03f739",
       "title": "World Vision staff survive drone strike on Sudan compound - Premier Christian News",
@@ -107,6 +147,14 @@
       "label": "threats_buildup"
     },
     {
+      "id": "28a2986da7cedd7f51a61fba",
+      "title": "Hegseth is behind delays in sending critical weaponry to Ukraine, sources say - NBC News",
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONm52c0dhSl9LdFItMmxsMG96Y050a29LVFRfQmFwRGhoWFA0U3BkR2FFbzREMnZmNkhid0xIc19WSXNlQVQ5cnQzeEFKbDQ1VGJtTDNLYzNNZmk0XzVVRTFGZ294MzBoUTQ1TEFhc09jdFhYNko2TzZhMHRqQUtzTnRqWVhaRGRPX1N3bFJWR1poYWFPRTJEUnlQbzZaMEdYT3c5T1JwdjlpRjNRVndvUmxKeDhnSFdpbjQ1cEJhZw?oc=5",
+      "published_at": "2026-12-04T19:05:06Z",
+      "label": "background"
+    },
+    {
       "id": "8f73c3ea998dbb9388620ef9",
       "title": "US forces strike Iranian sea drone laying mines in Hormuz - Arab News",
       "source": "Arab News",
@@ -163,6 +211,14 @@
       "label": "reported_fighting"
     },
     {
+      "id": "3524bbbd400aa98d394b926a",
+      "title": "Russian drone strikes roadway in Kremenchuk, killing one, injuring three - Ukrinform",
+      "source": "Ukrinform",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWlpMX04taW9zUXU0YnRCc3MyQXNXa2MxUVpGanlKR1lVRDh5VkwwMDhMb2t2NDk0X1hTTVhlT2pBS2FkNHNOT2VqV0FGbjk0ZzZORGt1WkptNEdRaGl4b2pfaVpLUFhYREs4NUNwaFlZWFJoR2xONDRtZXhCODItSm5mdVdQNDFjNHYxdzhwUlo1R2VYSHF1d2hlTWMzcV95a0F1bjA4ZDVYblI1WEhHRWpmMHZuMVFrYkpYR9IBwgFBVV95cUxOeVRkLWN1Y0lnVUx2a1hPM1lXTnhkWWVQbENNYXA5M1JNMW5TemEwQ2pmcEhFUmhydUpiZXhpNXhEZ3NRR1N0MV9OZ3pyaHJtbGxHUF9ma0tvUjRhbkp5cENLMGlrTWRPbWpTZUc4dllJTTNCQklkd053MjJwamZkOUhrWjZibnYyMVJCSm84Nl9FaUU3Z2plX1FGQVJET190MzZiTVpSb1pOekNCTzVES2NDMy13RS1BVlJWdjlrdU1YUQ?oc=5",
+      "published_at": "2026-12-04T16:37:00Z",
+      "label": "reported_fighting"
+    },
+    {
       "id": "ca4810fc2aac179adbc8ee34",
       "title": "Defense Contractor Machina to Open Three Factories in 2027 - Manufacturing.net",
       "source": "Manufacturing.net",
@@ -177,6 +233,14 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZzN0SjFkTXFpNFV1Nm5USjRDd1IwYTBROEVOZWpNZDA0V3ZCbVRhLTFZV2tZUUhVVnVJWWRRWkphTmpLMnJNNmUxc1ExMFhuR1hDZDVHMnE2aFlNbGFFRVZ4S0NwYkRyTkxZeXdnTWQzM1N6bl85LVFZc3lIMUZtOXFUZEtLQmFQbGVBdVRCZDFWalVYWWkzeTdFSGM0aFdTcHpEZW1iX19qSWlpVy1tZzFn?oc=5",
       "published_at": "2026-12-04T16:00:42Z",
       "label": "threats_buildup"
+    },
+    {
+      "id": "c3f691a0020935da47d601a4",
+      "title": "Russian drone strikes municipal workers' vehicle in Sloviansk, killing one, injuring another - Ukrinform",
+      "source": "Ukrinform",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY3VRWkd6azZwSy12cy1LMlpxWFIwSmY2WVM0cFQ1d3hBbXkxcXdiNm4wd2huT05LYUczbG9uUlBYT2ZCQlc3OG1uOE4xNVJTc0hZeC01TG9JUFhxaEZ3UXVkMkxEYU5DRmxZRnJwU1F1UVdUdmlZODFMbHMxd1BmRVhLWFF0QnBOSF83RUN1WTBXRGIwRWNGbjlKXzN6Qjc3YnJ1RDRMaTBBNThMSkNTZEc0MXUwY0FkUkVpVWNBNElpNG5rNzhOQ1N4TjVSeVlHd2hibE130gHbAUFVX3lxTE93NEx1Tmc4ekUxbkdjM3pHdENHRktTTFZPS3RyOWtUOHBJa1ljRXpDXzh6WmJjNmVmbHJJd2Z5Y2R0RjB2SEgtSlpBbHJISUlRQl9QUURSUTY5QUNyOERhcDZJN19sVF9XYWx4bnlvZjlCeU5pNEZ2T25IVzY4YTROZWtGY2F2NHhDYjVUai1wUWFyOENMMldLYnp2OEZtWElCQmZNaEYzenlTSlVucVR1Q1EwOEJJWGFhVklhTTNCaHViYU5IUTJTaGJ3YnRLYzR2LUxZWkhRUkdxMA?oc=5",
+      "published_at": "2026-12-04T15:50:00Z",
+      "label": "reported_fighting"
     },
     {
       "id": "80c9a59d1f5aefd9eb209b4f",
@@ -203,76 +267,12 @@
       "label": "reported_fighting"
     },
     {
-      "id": "b45ac9ba9daeca68a7e02c1b",
-      "title": "Poland signs agreements on Piorun portable missile systems for Lithuania and the Netherlands — RMF24 - UA.NEWS",
-      "source": "UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSEo1b0RSbFJWUmpYTEc5RFJZQ1JKQUZFbmRFVDM5TUJ5OXFvZTFfeHE0S0RuQ19jZkwyXzNlMGx2NEd1c2tfU3dxdEVROGFYbElkbDh0d0FESnhSNUlhaWxPRUdsOF9TdHAybENFclBveDZjN0lDU0hJTUFiTUxfNzNVVGtDeGVzeU04SWVIMVVqcHFFTW9CYmJkdHdVb2pDbU5WMWFQaFF5MVZTcEVrUjczS1FHQk82eUJrVU5ZVVY5QQ?oc=5",
-      "published_at": "2026-12-04T15:10:27Z",
-      "label": "threats_buildup"
-    },
-    {
       "id": "06aa48e5d87c4d2e32df47ac",
       "title": "Russian drone attacks Kremenchuk, striking road: one killed, children among those injured - Українська правда",
       "source": "Українська правда",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzTG50WE9hSTVpeUtJa3IyYnVaQnZNeW1QSkUwSDZiaTRCLTg3UjdDWXN0Ml9tbjN3dk5kalZRTHN5OG54NF9SQXVuZ1JhVDJnQ1czYmRkeFlyNE1Sc3FHY2JRTTnSAXBBVV95cUxQNHBkWlNfUF9nOE1NZHRGSG83N3RYZmFRc0EtUzQ4RXBQSDl5YTc3NF9PSWZzNy04Nk96bDFlRnpxSklpNGlQZUxCc3FhdHNLQXpSOTRzVFIteXNfc3dSOGI0bG03RTJ6LXBBeS01OHpz?oc=5",
       "published_at": "2026-12-04T15:06:00Z",
       "label": "reported_fighting"
-    },
-    {
-      "id": "17c508807d4fcb0ae3c05151",
-      "title": "EU Releases €1.79B to Arm Ukraine With Drones, Ammunition and SAMP/T NG Air Defense - UNITED24 Media",
-      "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNC1nUGF5OEd2c0dLN3ZnOFFMSU10TU9pbGpJaEhvM2dyLVc1RGpZdHFzeVRsalhMVEIycGh2NGh0cGlfSWVWTUxQWjdIQ0hobk5pWDVaYXFKNEt5YlR2SzZTS19kb2R0dFNoSk1wUDk5Zlk1Tk1obmdGRFU0SlRwbU9VdHA4dnN2NkZFNWRIdjhibU5TQTNNeUYzcHgtVEFJYktKbVZqN3lzRUxnVDMtY2hOc3Y0amJZdVBEVDZfb0wzVTBMTTExaQ?oc=5",
-      "published_at": "2026-12-04T14:55:52Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "0faf2295c8ce36e668977a62",
-      "title": "Germany Enters the Anti-Satellite Laser Weapon Race - Laser Wars | Jared Keller",
-      "source": "Laser Wars | Jared Keller",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93RHBtbXR2VTRkWDk4WExPNlNvbXJrRVRXX0F4SHNqeFdpcngtMWg0dGgydkxyamY4dzkzTjhtc3BNTVltYWtTS0R6OTFtMGFob1N2OU04UUdVMXB1QXp6N3NYY1JEQXRnUWZxREtCcDNPZzFDSEE?oc=5",
-      "published_at": "2026-12-04T14:31:32Z",
-      "label": "background"
-    },
-    {
-      "id": "95b93d9ebf0cc3871b7dba69",
-      "title": "Machina brings next-generation defense manufacturing to Huntsville - Axios",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYmp3eW8zRHdHOC1VR2g3ano2TWpwT0FGMW5sQVJjYVFOdl93aTM2dGRFejZKNmlWd0QxTzdTZWZROUpZdk9PaE02cExDWko1TmNjS1FwMng2WTBEWklpU0lELUhGWjB3bG5vWG5MX3lLaVJ4Y1lHUy1YWFliSkkzUHQ3R0pJN3cta19RLUloQTV6LXo2?oc=5",
-      "published_at": "2026-12-04T14:25:50Z",
-      "label": "background"
-    },
-    {
-      "id": "01dd21d6eb47504db3fe1cd1",
-      "title": "Putin Orders Russia’s Arctic Regions To Prepare for Wartime - Newsweek",
-      "source": "Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGp3eWlCU0ktSTNXd3BleG1Wai1BdUJzcUlkOHZHNTBKTll5d1lHcS1zMjBVakJ6ZTI1WW90RzY2Rmp6TUFxWGJ3czBmOFhUcTRWMExHNHc0UnVDbnJJemh3ZFdmSk9oYTBfN0U1aHlaaGpUVUtTZUlsMEZxOG5LZ1NRc2tOdEExMGNOM2pYaENRTlZD?oc=5",
-      "published_at": "2026-12-04T14:16:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "9e8d415058fda910d7e8fff2",
-      "title": "Machina Bellator To Launch Huntsville Plant To Expand Defense Manufacturing - Huntsville Business Journal",
-      "source": "Huntsville Business Journal",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTk1LNEtjcE5ucmJNeTJuc3UyWVJoY3Zja2c3X2ozQ1ZMLUtfNTV6Um9VQ05ZVE92djUwejQ0OHJnTDlpOVg1VzNzYV82WjNKQ1ZCZUJLZllfNnlMVUdiSnpRenY0YnN0MlJJVkFjLUM5aDNReThyQzRNQzllT0JIcUVEcktaRUpzbGRObFZMbFBSNUI0aUpPM3o4ck1ScFFrWklPQjN5MkNKYXg0RWRpNE1pUi1zZkFWWHp5QVFoQkdTamN1TlZkVUp3?oc=5",
-      "published_at": "2026-12-04T14:00:26Z",
-      "label": "background"
-    },
-    {
-      "id": "e922b5f45c99166cfbbe8ed1",
-      "title": "California firm building 200,000-square-foot defense tech factory in Huntsville - AL.com",
-      "source": "AL.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORWd5d0gybFlEZGhEVlhJRm1OYzhVN0w0dkpYRW9vUWM0b0R2QnF6MmRNTUYzdXNTODNHajFXSEpBSFFVYU42enZMR0VpUndHS0ZPREs0NHVad2EzeGZ3ejVBS3BnaXdZRTJoRkFWTTlvcjdjejAtY3d1VF9wOHJBd25iRWtPaVVYd1BJSmJRRlN0NWpIV1B2V29xWWpCNDlOUENQU0tXOGlaZkdNdGM0c0xFWQ?oc=5",
-      "published_at": "2026-12-04T14:00:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "1c8984844ae53583c500f18a",
-      "title": "Spain Begins Receiving NASAMS III+ Air Defense System - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jbWtOWUVzS0QtdGZWYm8xemNsUUFkdnFsWnVHVEhudjFuWXJrSVlwbVRfUEdMdXFZNERnbXpHeDFkR3lOa3lTd3dQZUF3cWxtenctMDlVbGszd0NxTXluMWVrZlFfM2J1UHdNZGdvV3k0d1lD?oc=5",
-      "published_at": "2026-12-04T13:56:43Z",
-      "label": "threats_buildup"
     }
   ],
   "test_macro_f1": 0.6219205630970337

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T02:08:02.442924Z",
+  "timestamp": "2026-12-06T11:06:39.480424Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -15,25 +15,137 @@
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 98
+      "items": 100
     }
   ],
-  "archive_count": 2159,
+  "archive_count": 2182,
   "window_hours": 24,
-  "story_count": 71,
+  "story_count": 61,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
     "background": 21,
-    "threats_buildup": 22,
-    "reported_fighting": 28
+    "threats_buildup": 16,
+    "reported_fighting": 24
   },
   "class_shares": {
-    "background": 0.2958,
-    "threats_buildup": 0.3099,
-    "reported_fighting": 0.3944
+    "background": 0.3443,
+    "threats_buildup": 0.2623,
+    "reported_fighting": 0.3934
   },
   "articles": [
+    {
+      "id": "bbb06fcdd9619e000b0b4855",
+      "title": "Drones hit Russian plant producing cruise missile fuel components in Tver Oblast - The New Voice of Ukraine",
+      "source": "The New Voice of Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2tHa2RHdVdoRVB0TVR5X1dYZXhNU1NmYnl4QUtlR0dyQnhPMXB4YnBnMFRTTXowc3d6cFc5OE1NckFMNUQxcHNqN0dBcWdJbW5zcmMyTGlnd19iWk1DQWd6SWN2ODJfX21NbWhXQmlqRUU5dkswWGl5VjcxMDh2ZnhyZHRkbjNQRThDclJPUFJkQ0NocDhBTHVpaGtLRjY4aTUtVDhRVVRXTEp4YVR4THZuTHhWTDI4N1U2SE81VHlySkdRcl9v0gG8AUFVX3lxTFBydl9GWTA1eHVvWmtvZ1RDRS1JalRkOWhidXpRSG5CeXhuSE93MmZPZmh1NU9HRHk4VGVfM0IzM0doeFNMVlhWRG1RR3REaGxRWEx6cGV1NXhiTVJ6MUJ1WHBoNkNXQ29FU3dSckdmV1lnRW5PT3lyY1YwaDZfcW1EcXN1UzlYMTNub2hlWTdkTjMwb3pfamlIMHJkNU1BdzFjQXctWVZvTndUdkZPMDU2ZmlpSXJDMjg5MEVu?oc=5",
+      "published_at": "2026-12-06T10:30:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "91988f946096d5392edcc421",
+      "title": "Ukrainian drones strike Russian factory as cross-border attacks intensify - Investing.com",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZG9fRGRoQ21CdmhTa25jMGxSUDlBbzhtRF9FdnhNU3RLajJyQ2taeEhBS2pHLXhPQlZvdnJlXzFlZWlIUTZNNGpZT0FoZTFxamdqbEZvNUlibF9SZkMtYk1OYWhKaHpOcTBQWFpmNnpxZEk3MzJGRUFSTmRJYWo2dm5IZXowNzQ3Yi1lWUczTWJpUzNDZExmWHNsZjNnRjhKUXBvWmhZOHRTZ2pPeWlzaDI0LXFTWl9DUWFUR0FMajhIQQ?oc=5",
+      "published_at": "2026-12-06T10:23:24Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "d00032f945078cdb22cf07e4",
+      "title": "Portugal Weighs Purchase of Nasams Air Defense System - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOTBsTmFpbTdLVTNRY0ZrU1ItT2IyQmUtaGt4RlRrRERHVWQ4ckVkN2tXQ3FiZzJ0akdVQmNod2REeXRmeDlfcHdXTEdQVV9famt5WlBQZXFod0U0ZXVIX2ZfU3dNMWFHWTFvMFBVSzFZemFsdzZ3N1FoTmtDTkV6bjNiRWxRbWE5aFp3?oc=5",
+      "published_at": "2026-12-06T09:59:44Z",
+      "label": "background"
+    },
+    {
+      "id": "5049ca70923b2cd0f08b4ef6",
+      "title": "US diaspora groups urge Congress to block F-35 sale to Turkey - eKathimerini.com",
+      "source": "eKathimerini.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXF5YjdVZjlTMFpBenB1RFlQTjZuTU9fT05oVmhjdWZVRG5uZ1lGSzJWa09QZFlfcS03bVZqV3cwVlBXY3FRLXFhWDdIUkkzTUw2WHNzNDlLM1lCNjliZmJEUlMwTnFuVFdPemhaZzQ5UUE2ZGo0am50RFUzTkU1VTZhcllMT01jbktncy1YTFdxNnhtRmRjWmdQODBGekxpOW5ILXNxenpnclZzd2dDU0RWNWxtbjN0Z0ozZ29ZSF8?oc=5",
+      "published_at": "2026-12-06T09:21:42Z",
+      "label": "background"
+    },
+    {
+      "id": "96a0d875234f0035fb8e7eaa",
+      "title": "From Iron Dome to a $4 billion startup, the Israeli engineer helping reshape Western missile production - CTech",
+      "source": "CTech",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XV3Z2NEY3ckh5dDZrcDhfMTNjcUJHa3QyVHJ2VERvRlNubDJaWXctcDlGblBFVzViUzc3ZENlWURpRGNTcnpRQ0xzQUJXalZCRkVCdkExbExTWEtwTllkUFNkQU9aNE0?oc=5",
+      "published_at": "2026-12-06T09:03:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "6b15394bb590b4af175148d6",
+      "title": "Ukraine Targets the Industry Behind Russia’s Kh-55 and Kh-101 Cruise Missiles in Overnight Drone Attack - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWE1OeHdsUFJjOFpYbDM4QnR0RjFXVXM4WUs1UmhaQ2NRTk9DUWRGbVBBQ3ZWa1pxdFpmWDEyNUlvdGJVSmxWUWVOY3ZnY1ExUmJ0ZXBhYWh2LWUzOUI3V3V3ZHRwR0hMQlpWWW00UUotUjlxQVlkLWFpYV9kZ2k1c0d3VEtfRjNFb01OeVA2YVNwUGR4SkxaNHNhcl9nV3FybVlKZWVDLVlqOWJqNURVNkFQdmtLdmxsckoxajNnMUtaNjBjNGhRUlE0dFBTVjBUWjVYV0J4TDNiWktCZTRTV0RSRQ?oc=5",
+      "published_at": "2026-12-06T08:56:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "6f87574f2dc7cb30ffa58496",
+      "title": "Daily Update: Russia Loses 2,293 Troops, 34 Artillery Systems and 5 MLRS in One Day - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd3JRNjdHNzhkdE9LX05CbDVoRktjQWVPT1Q2a1ZRc2tQNmx2MEFSZW5DYzFyODNtUTg4c2tsdXNNZUZaME40V2xyaDcwMEFYcTY4S1hheENyTVpyekdmSXpmeVh5S1hNdGs2UHVHTld5eHVqdGt0UUN5RzRWQ2twMzV3ckhXajFmcEhuTlk5S1FzR1BUYmp0NEM0MEI5Sm15TnV0azEwNG9rUl80Qm1RM0d5Um9KN1Y0N05jVDYzNmQ2c2ItRHc?oc=5",
+      "published_at": "2026-12-06T08:21:34Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "ad79409ad285857b7677d8c5",
+      "title": "T3 Defense Launch Platform Featured in Elbit Systems Demo - Israel Defense",
+      "source": "Israel Defense",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFY3RxcmtlRmZhZjF5d1kyX1lnTG1DWnhXWWxjMWU4S2xvYlUxV3Y5ODVrMEJBX25OQlBLNW9PREk1TE1OcDA2UVZLM2l5X3Y1R2hwbzY3VU4?oc=5",
+      "published_at": "2026-12-06T08:03:01Z",
+      "label": "background"
+    },
+    {
+      "id": "5011b3ce6f64165fbc883d32",
+      "title": "Children in war zones cannot wait for another anniversary - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV1lmc2N1YkE4SnBEN1g0N2JYaVo5OE05eVhrOEptdTF1dHpmRUE1U1hrel9pakV2ZG0xSC1vY0ZKU0ROOEFuUTVvOWU2bzhjTXZkQWpWTVdoQVdvbG5TMmpmOUs5REZnSU1jM290QnM4R2ZrYlhhTURQVENrZGVIbHlOay0zYkVUcUtfXzh3U2JpQTA0enVJckZ2ZWYwZGRhTWVvdNIBqgFBVV95cUxNVDZNQlJObUxzQm56UEQ0NktOdlh5aW5XdjhsYjk2U05seDFFU2ViWTBpb3o0Tkhuc1U0RHhoUlAteXpEM1pIaVdIN3RpZXZxMy10RnlkVmt1TUx0Rkt6RFlEU3hMRjJDdlBESEwzekhHUm5Za2RrMlVrMmdMcWlNaklxUG1DWV85QWpLUFBFR09PN0JGQVFrOWxBSHFVbjJWVm9jdXNqeVlYZw?oc=5",
+      "published_at": "2026-12-06T07:07:10Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "58bd6161b866a82ef89ce1b1",
+      "title": "Israeli Defense Companies Return to Chile's Exponaval Exhibition - Israel Defense",
+      "source": "Israel Defense",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92cjFDbVV2Ty13bTFGU1Nhc05GVy16RC1vanhsamo5eEZhV1Y4c2JJWFZRVHlYRW1GeTlaNXFjQzdpdnpmVlVpSTVsWEVoWWExTUNDWS1zNGs?oc=5",
+      "published_at": "2026-12-06T07:01:25Z",
+      "label": "background"
+    },
+    {
+      "id": "cece0dba6e5725faad17d52b",
+      "title": "UAE's EDGE Unveils SHAHEEN Autonomous Drone Interceptor - Israel Defense",
+      "source": "Israel Defense",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ueHNPZTNRS2JrVG5saWRtYjJvTTFhYjJKLVl6UUlJMEUteWFGeC01UDdLN0NDVTZucFRMMjNxSWpzQ25CVjk0QUFHb0hjeENBN3YtVjBreHI?oc=5",
+      "published_at": "2026-12-06T05:53:46Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "07970a54a5acac823746d71e",
+      "title": "Vietnam showcases domestically developed defense systems at int'l defense expo's full rehearsal - Tuoi Tre News | The News Gateway to Vietnam",
+      "source": "Tuoi Tre News | The News Gateway to Vietnam",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ0p3QnpyTG5TRF9pY05EaUVBNVlNZEs2MTJ4Z0swOG56QnFyMWhOUTR1aG9sZFNsTUVWbHllc0hxbzFGd3pWX2FJXzVDZ2FLVk93dXM2MmJHUGg4M1lxTmQ0VkkwSXFXamtVcFhFWDVQRllRNXcteGd3eUNzRmpFU0d0Q09xUXc4Wk1FeGNvLU9UMGlqUzVGODZmQnp3S0w5U25IQkxNZjhuSVZMT3drQWEwcVVKUVJ5eUNYRHpQWjRydlBLMTM1MjYteXBockU0dFNJeUlFdw?oc=5",
+      "published_at": "2026-12-06T02:02:00Z",
+      "label": "background"
+    },
+    {
+      "id": "39cab5b273fdb0033851c440",
+      "title": "Nigeria and Foreign Military Bases in Africa: Dangers of Extension of Iran-U.S. Conflict to Africa - THISDAYLIVE",
+      "source": "THISDAYLIVE",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcDI1YU56TXV1ZkdPWVlOemFyLWZJenZJY2hMTmt3Skk1czBoZFdUVU9TMUREWUQzTzZCWDB3aXgwNmI4OXRXOGd5U1p3TDBpWGN6aVZWYmhlalRLWkVSY3FQcWFBaThGSmtyVlYwU1pkZDZZMFpZbXZkN1k5X2VLWWhlOGwxalMyQUROOUx5VDE3T05tVmF2Vm00QkEzUHUxZmtIS1NfZWZIdkR2eTRJTXNpVVJUM19uVVRvamhhZG91TmRFZlZHXzRpcXViaGl0ZWc?oc=5",
+      "published_at": "2026-12-06T00:54:49Z",
+      "label": "background"
+    },
+    {
+      "id": "78737cb7ad17b441560a6383",
+      "title": "Ukrainian missiles, drones reportedly target Russian chemical plant in Tver Oblast - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0Nhajl4dDYtR1BRdXhZTWVDdnlyNXZwb3ctcUZzX2Ftei1Fdnd3ODg3RFhKXzhEdkZrMUdrRjZPQW1Mak1yaUFuTzNsQkVRdHVxV0F2bFdsSU5MZWJaa2lTVWZTSzJoaDdlTllBa29oVjZDMGh1SDhsNmFGR0FwY1gtYVRhanFsdkxCblgxSW5DWVNreVZPLWIzQ0RIZlRM?oc=5",
+      "published_at": "2026-12-06T00:41:10Z",
+      "label": "reported_fighting"
+    },
     {
       "id": "e3bd1d068d432d03dd26c244",
       "title": "Faster, cheaper, home-grown: India’s blueprint for future drone wars - South China Morning Post",
@@ -43,20 +155,28 @@
       "label": "threats_buildup"
     },
     {
+      "id": "892ae4ac60523482688ee7ef",
+      "title": "Military personnel to earn points for hitting and destroying jet-powered drones – Defense Ministry - Ukrinform",
+      "source": "Ukrinform",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQa3A0eHM0dnVGandWb1VnMUlLS1M4SWZLVXFtMmFRelAxYVZDbTNUVkUyM211Ynh0N29QUGk3aTlzdDM4QXhhdTRqVXVscUVqaFFQNFk0SHUteVh3cWxnQzhOODBCQ3hVN2RfUGJwS09PZG56bzJSR3N2WG5oVktMdjRRQmw0QXJMVnZmNV9EMzUwcGVaRVNsS2tKRjlGYmRvUEFJMlRhTzlCMVFRVkl5V1FUNUJvQmFxVG5Sdks5NnBJT3BWVHpQWTJnZXVaQ2FlU2V0a2RLQzdjVW1SY1HSAeMBQVVfeXFMTUdZa1VLZ3BPUlVSa2Q1Q0lKc3d2NWZhMEdRYXdtdThFakppbWU2MWl4UXRfMFFIdG92dHpYOGNLdlkwbXk0NjJ6aDVFN1BzQ3ozS25xWThkSXRObVdLZGY5Vm50blk4WnVVS2F3MjA1Y2VmWVlSc2l2b0wtOGFTX0d1SERzSGpnR3pPdS1sRkUzTmtfRGFxRTJ6V0tKM2VRQ0JmbHh5QWg2emotR0o5R19aM19TWFFPZGE3V3dPVnhFSWR0YmNha1lBc0RVMWhCN1J4emJHWVFBREVibER4WVVnckk?oc=5",
+      "published_at": "2026-12-05T23:29:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "c72d6a19b697dc4d1311fc76",
+      "title": "Middle East latest: IRGC claims five tankers exploded and caught fire near Strait of Hormuz - The National",
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlFSaTl5dGlOdVRtQ1dFVkFwMVJmV3NxNHFUd3NwOWNvWmR6YWlteUNlUnhqZDBJWWpDcmFsUDN4Q0hUWnVtX09QTnJLQXMwbE9XNWVwaFNqRVRYSG1ySHBTeVk5eWN4N0hzUzZfakgzWmRweFMyckpKb3k1Ni1JWkhuUktxcFFVczUwYQ?oc=5",
+      "published_at": "2026-12-05T22:42:43Z",
+      "label": "background"
+    },
+    {
       "id": "03f3d707bf59adcc95e960b7",
       "title": "Russian drone strike hits children - NonStop Local Billings",
       "source": "NonStop Local Billings",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd1B4TmJ6bVFQTHlGWGdIS0RBbXJjdW9YZzNpa0paeUZKTDRjVDkwZ3MteGd6c21tR0w2Q0Z0YU9lby1OMlFNeGlfdU8zeHloRHZ6UFV5VVF6MkFuTHQwU3cxeGxGbVI1NjloTmVrUXBxMHdzMkFjbTBhQk5FaWdmOGJ2Z0hCbk5UbGxUVFdfUkRvNEUweUZGa2Yyc3NDcTVVaVRSMnUzYw?oc=5",
       "published_at": "2026-12-05T21:26:35Z",
       "label": "reported_fighting"
-    },
-    {
-      "id": "85248891b710479ed748740d",
-      "title": "Middle East latest: Iran's Araghchi hints at possible shift in nuclear doctrine - The National",
-      "source": "The National",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1dDcC1oT1hscGtUZFZhNGhOTTZfS2VjUXotV25OZk56NjBKM09XRk1kWk9zSnAySVE4aU54LVdiNzBSMkRGMU9jb1lEaXJKcVZjcWt6QnM1NUV4Q0REblhJWnJYMEJvRlZZSFUyX3dhekNNVjRaVEh3bk5KdGlxYzdyWjdZa3UzYnRweUc2Wnc3OEh2Zlo3NkFGbHJ1Y0hYSGxNS09BMjFWSDg3aDZ1WC1iTVI?oc=5",
-      "published_at": "2026-12-05T20:03:04Z",
-      "label": "background"
     },
     {
       "id": "4767f7203e0d862f8681a546",
@@ -75,6 +195,14 @@
       "label": "threats_buildup"
     },
     {
+      "id": "4915d10a531f77289c62abdb",
+      "title": "Moment Russian drone targets family around Christmas tree in Ukraine - The Independent",
+      "source": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFFYSHlVX1EyZWxaQ1RZbkhESTlaSEkyZDE5Y0x3OTFuSktHaFRRd0lLdms1T29LbG5TMWk0V2YzcmhmSllVbUVJc0JHRzVOWWVVZC1PZm1aOXNvSG9wbGJRdFVMTGU2TW53dWNOMG5nM3JORVBsaG1jbmROXzhGM2ZZS0RyZ1p3bmxYTGN4NFY3TUpZZER3ZGhkTG9pX25CXzl1YkhZaWRnOUhyWEE?oc=5",
+      "published_at": "2026-12-05T19:15:00Z",
+      "label": "reported_fighting"
+    },
+    {
       "id": "32b43eb953588988f0da10ca",
       "title": "Russian drone strikes Ukrainians gathered at Christmas tree — injuring toddler, her baby brother - New York Post",
       "source": "New York Post",
@@ -89,14 +217,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI?oc=5",
       "published_at": "2026-12-05T18:58:51Z",
       "label": "threats_buildup"
-    },
-    {
-      "id": "801e614d87f3ae87967c31a5",
-      "title": "STM to showcase naval and unmanned systems at Vietnam defense fair in December 2026 - ssbulten.com.tr",
-      "source": "ssbulten.com.tr",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTWMwZVVYTHExY2REMmx5N25TQThwVHBPNTRPWXFaRk56NTF3aVJLbFdKMzk2THRMX19IS0lCTWswWmZ0OXJib01zWVdVdVR6engyS3NVVXlNNEtMMjhPWkgxVERGUkd0ckdjRHY2dTF6N2xsRU9fanE2Rm1WUm4yS25QZnpzNVJyb2hPZGlXcUhIUzk5TWhDaThiNXpNWlBjZGk2Zi00aVl2MU5UWWJHWVJCQVFTY2dkakN2aDdzOHM2R1VkNUtLMXhn?oc=5",
-      "published_at": "2026-12-05T18:46:34Z",
-      "label": "background"
     },
     {
       "id": "3def7faa0e96981ffe4a47d5",
@@ -153,126 +273,6 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXRLaVFtcHhueTNGWTRVb1RXa2lsY3BwSlZKZ205N3pHSTBzc2R4S2tsUHF4ekg0NEhUMzYwWUdEdFVYVTlRV1U5aUV2MzFFWHpkUGJTZ1ZPX21uc3V6THhZTG5lX0FJaWU4MXNoY012YzZVbjRwczAzN1JHbTFwTWoxUkpSZ0hYWXdyOFFiWFhWcVhYZV9sT0lQUjI4c09yTmRtQ24yMEM5M2RGXzJv0gG0AUFVX3lxTE1HcGNpVlFLVENXQ3Q0M2ZTNTY3aXEwSk90TVVUS0w1b0VsU29MOEFnbHZtX0tOT2VvOXM0eXRPUTFTdWlzQXBmUnkwSU5vQ2JFZ3AtT3N5bGdpNjkwTl8xTTV1S2x5Z0ZRTldXREpRZ1o3SV9FWVZKSDlKRFNPQ0czbDVJNHNucHdjY0tLRVRKWUwtVURHUWdvbDh2YmthZ2dieWIwdXpJa0loekhRSzlUVm4yaQ?oc=5",
       "published_at": "2026-12-05T18:10:28Z",
       "label": "background"
-    },
-    {
-      "id": "5d2340d3b1c55769b989fe20",
-      "title": "US F-16 Goes Down Near Strait of Hormuz, Pilot Rescued - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDVKckJNWUlLcjVlbld0d2N6YmJvWEZxWTVGLWEzd3BsZW4zZ3FuZGtKbnZaWEdUOENOcE1zU3E5TTk0WXR3NDVaRUdQWjRkS19ETFNLSmJ1NUkxZW5HQTEwU0wxMnNjSk44eUZzdUpoZFFNdEQ5NWFzcW9GczhWMHhTWC1tdDVXTFdMQ0Zwd3lFeXBacW9B0gGcAUFVX3lxTE8yRDVENkhXenhMVnlEc2gwV0JKZlJmbGxOSVFOaDZGRGlKcHVubzN0b3h3RFQtdUlsc1A1TkczOUU2SzF4QmdlTjhyQ2NmcFdfcllGVFFJUlRZYzg0RTREenNRMVpGQ1BURkNMeFdPMU9qRGRtYllRcFhPUW5VZkpQUDluZ2tYd3B3T2NycmdsLVJvcVNlYUhxSlcwNg?oc=5",
-      "published_at": "2026-12-05T18:10:28Z",
-      "label": "background"
-    },
-    {
-      "id": "139ccd52754bb837aa094a2b",
-      "title": "MDA Space Launches First Satellites for CHORUS Radar Constellation - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPczJUSGZxMmpqU29PeTRFcUMzeUJVajAtZUxVZHhjNllWaFNkaF9kaWtEQ2g2WEMwclBnTWpZU1JSdmowVzlSeUtUQVB0c2FKSXZWVXJpR0FSSFhuRHVNc3JPVl9HVE9LbUc1Q1lUb3R6ZVJCMTJRaVRHZUxtcnF3Vmc3NDNrOWNla2RaVkhENTQ4VUgzYnVpeXZJbnRlZEZTY2QzRjBlMXbSAa4BQVVfeXFMTW80Y3EtTlBUTFlpanlpcXJpb0pEd2Z6X0FzZjU4WFRHTmJIeVlpRE5yQ29aVmNBX01XaUxHcXdMTl91V1JlcExxS3laRS1wM1RvM0ZwQW1uUE5fM2VnRzJKcjdpVUZQb0I3Z1VBbGlIMDRhZWJzRDJQWUEzYVBGZjZQa185dkF4LWpsdWN0aVdIdll0SHRRc1FJVnZfNmtiNEpMeDk5RUFaeHJwQlN3?oc=5",
-      "published_at": "2026-12-05T18:10:28Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "f7a22f4878afed26138c1aec",
-      "title": "France Stands Up First Naval Drone Flotilla for Mine Warfare - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbTBZaHh2UlJlanZDeTVZM1J6YzE3QVFMZXVzeEJvV1ZyWjlnYzJqUHRISTVHUGpBWW5qOF91VUpUbmdGeDdSTDRrMmpUajRObVBWdlYyNFhuZlpSZHNTMVV3MkhZMlJLSzBUZ2NEOU96dTJ4QjRtelh3WkVOYVA0YkNkd1I5eVRJeVJSaTFSN2VRRFhKWmd0dnZucHJnUGw50gGmAUFVX3lxTE9JaFRNUnkxbnMteDV5Mk9sQmY2ZzBOY3hKdTFSNzdzc0piTWNrZk1mRnRoU2JrU0pWVFVwczk4X1RMVWRYQ19EdVZKbjZiZDJHSlRaQlRlZEhYNmRudmF3MXl3c0UzakxfcGpaT29YZXJoLW1OaV9BVU82MUp3OTBEaVh3MGg2UGpIMjNRcktLQThrMEx1TnR4SENrcVBqT0E0QTNrTGc?oc=5",
-      "published_at": "2026-12-05T18:10:28Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "80dd71d4bc6700d5f939c61c",
-      "title": "Germany Orders 30mm Training Ammunition for Puma, Schakal Crews - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2MyV1V4RHl2cTdvZXktTWgwOFFnQ2k0eFBZakk3QlZKWk5aTTlabG9yakxFYzJDQlVzZGJDNlN5N3BPaHYyblVJOTN5UDR5ckJBdTJEcGZBMkJxRWEyTGFIWjBtTlA4Qi1ycEFieGJPTzhwSFFCMUtaMjU3azdDSzlYd3pkWC1oTmFieldYXzgzMm1mWm9PbWhQaVpHWnVNb2pr0gGoAUFVX3lxTE1VNVRrc3F2RjJrS3pPek1aVDB6eUNIMU0zcVY2U09HLTJHVHlGZ3Z0ZWlQRUFlallsNUhaX04yZXhpNTc1d0dRNFJ2MEJnXzRWcDFZZjRBYW0xbGFpUXhnMjg0UGNVWXdySHhDa1p0aS1rVmMxQVd2dXlpMHFGZEswdmpaaEJTZUZ1WjV4Um02TldDTlVaazR4MlM1Q0dPVFVILXB0dy14TA?oc=5",
-      "published_at": "2026-12-05T18:10:28Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "7456b52cdd59facae641c21d",
-      "title": "Lebanese Army Chief Holds Talks With Hezbollah Over Protests - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPREN1LUlNMUZnMlNuMGhYbnE3WjlCZzQ3NDZ3VDZxcDNjN05kUGo0enhrbWlzdVRQY1FJeURhQ3NNSzg2VUh2a3paTEhrblE0M1hJT1Z4LVhIUGlmWVRrQkJweVY3MjhXLWUzZk1FeURWV2pTb19Da1NzTTBmQzcxdGtLN1RzZEVubC1MVTdPRnlHelNDVHNXS0NESzBYVGt20gGmAUFVX3lxTE9GbVpPM0VRdEJveHJqb0FGdkNFck53RF9oQkw3QlJfYU85MFBDeDVhTW5lbUo4UjltcVQ5LWxJUk8ycnhlN3FIaEVDLWhyb0RSbHAyX3ExYmNmbnRvOGsyazNTVzZrUTZzb3J3UXFoOVNWek5hN1lQOXpaaVVqZHJIcnJ4T0hmSEFmVk54bUlIVHBPOU4yM0tlQmNJNUxiX0dmWFgwMHc?oc=5",
-      "published_at": "2026-12-05T18:10:28Z",
-      "label": "background"
-    },
-    {
-      "id": "ae251487defc1302426e7384",
-      "title": "Indonesia Fires Torpedo From Autonomous Submarine in First Open-Water Test - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNm5SM1NSdlh5eFNJT3Y1NElJRUJNOS10VGZVdEFjSnNpVmJ2VVphbU5NOVJFRktlVjgweERHSTVJR1hDTFFFZksyYXlCZGctTlJfY1o0OXp4YUN3NFE5WFplYklKYXg2eEllbmVWbkFUeGZEc3RoQ1ctNFlyT3ZFSWJTYmw3X2FfUVpqQmhYSE8wTExabDF5bU02N1k4anRXa1NxV0VoN2RzMFBpbXZvYVVJQdIBuAFBVV95cUxOekNRMEZuc0Jxa3RfRWJSaFVMcXUwWU8tYWFlYlBFX0p6a2dNTXQ3TmFZTVJQOXQ5b2l2TWM3dkJmMHY0Tk5Sd1pGQVhaZ1ZoYjBIbkRqMWJpMlgtVDlUNV9VTHFNUXdpMHpDQ1lXc1k1U1NrWEd0NzdqdnZBTGtjNVAtWWpueW9hcXQwN3pCdV9VczNjWjl3VlpwOU55ZktpZDVheUlRdE50TThQZkZ4OTdGSnJiWU1M?oc=5",
-      "published_at": "2026-12-05T18:10:28Z",
-      "label": "background"
-    },
-    {
-      "id": "78e179790635a8e0fa3a1090",
-      "title": "Eastern Libya Commissions Three Turkish-Built Patrol Vessels - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS01xRURRU3JNMkRuTkdBd3NKdlM5dWFTSnlXZHJreUdHQUZlYlJFc0F5eWFhQXUwMEhHUUVTVlBoMmExRTBrR29jMzRDWWp6ZDNtam4tRWRFakYzNy1TX201X3BHZUUxUnhRaXNRX2pmblNHckRwV1l5dkl0WlZVMdIBhgFBVV95cUxQM0tfVEF6WVZoakw3THdXV0U5TGRIM1pCTEpiMkNwX3p0anowYVFlUWFIWWEtZ2lNc1RlMFBhOGdhU3BlcUJrWXhiY1hMM0ExSWFHNDItVjJRYzdvcHNqcXVxX0ZJVGRGQkg2ZExkc1NVRnpUd2lBcngyQkp3WTJObWx3WGg5UQ?oc=5",
-      "published_at": "2026-12-05T18:10:28Z",
-      "label": "background"
-    },
-    {
-      "id": "9a12c688c1260b5d51a01bed",
-      "title": "France, UK, Allies Agree to Step Up Shadow Fleet Boardings - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdktfQzVUMFA1ZlRhc0xod0d0MEpOMW14V0ZMNXdIc0VzWU1QWDBOZktma2lKZU52Qm9wbDZDSmM5Vkh1NE9uREdVdk9iTmFJSXZTZ0lkQ1FnbDRDeVl3dHZyVWF4VnlBVVI1ZnhMNHpLXzltLWhoM0NhdE94d2xvMWNWUERzM1pPRUdQa0lZS3dNNXpfanhXcVBqQdIBoAFBVV95cUxOQjhLRVZSNzJBOGFKMXBObWlTaG1kVW1rUzh3T3NiRTJ5Z0VlNXRHUkhxX1YzNWo2WVJjVHBGb1dzMnpPbmVoeUNid0JSbXA4bnVQNlhfN1RUbUZrRHZqTl9kX3hDY0lpd09GZUR6VEt4MGoyTEVfakkyVWM1VlpIZVAycDE0WVNmZmdWTVh0Y3NfemJ3bklsOThNOHl5ekRB?oc=5",
-      "published_at": "2026-12-05T18:10:28Z",
-      "label": "background"
-    },
-    {
-      "id": "2dbe36bd4da3270eb8aa1b45",
-      "title": "Japan to Fund Patrol Boats for Kenya in First Security Aid Deal - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLXREdzBHYXpja21Fd2w5eUFremMyZ2hPc2ZVZE1uMGhieFhRb3Fqd1VSQ2ctZzkyVXJ3dkRWTWEtTmcycDZoNTZrc1VOSHlRT2M5cDdiRHRKbWxOQ0I2dlRfcHlYM3F1d2VtUnR0dDVscFR2SXZwRllXVndxaTR1MUtnMzFBUWkzTkJQMkFRaEVoMl96bHlhalhVaWVSbG9idnY3WdIBqgFBVV95cUxOUDJ1bTJjT0tQeGlVeVlSYmxPNVhocmxOd1lEdGVEdE04b2hMdzRqQ1ZoeEx3Z1pJMlBnamtqTnkwZ0JCQWoxRVlBa1dxQktRTllRV2gxWTlHTFUtOWJFWGk1N3QwT2xDbEpzTzZkbVZNUXZYOHJ1NDAwdll4dWJwZGpqeVlOdGRST0x2SmN6b1o5T2IwQmo0b09GbmxlalJickZUVXRmRnZqdw?oc=5",
-      "published_at": "2026-12-05T18:10:28Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "45af8856bad84e9c5689c083",
-      "title": "Militants Take Foreign Hostages at Pakistan Copper-Gold Mine - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYk80R21ZbEJQQXdzYlZaTnlaU3ZpZkoxM0MwNnJyVkU1d3R0aWxhQVQ5RGhveTVmQmNEYndmM3ZNV3NkUU53dnJpc0llN2hJX2VzUHl0c21nMlpGYjlMSGRqd25xMEhrNTVPX3B0Y09RbDlKVEIyVlhvaTdFbVZUU1poaHlHZk5rVTlRTEFCYTdRSmlpSW1XVkFQNHlmZm1I0gGmAUFVX3lxTE1lM2VUTHZMVTZfVU5HOEZLV3laU1NPY3RuN0VJUTdLSTJBbWxrX0ZVT2NLa3M5cjFIUmE4cmxTUGNYVTBsVE03UDNzQmlSN2hzZGdkdDhDekp6WkE4S29HdEFuMGRfanBQM2x6LXN0c2FZZ2t6TWhWYThwOUZIc1d5M0xFcUJRSURJWUR2RHk3dWc1NHJrc2JDQzRJclFZSG9VdktIRlE?oc=5",
-      "published_at": "2026-12-05T18:10:28Z",
-      "label": "background"
-    },
-    {
-      "id": "0b09e95c8522cb651180e080",
-      "title": "China Fires Water Cannon at Philippine Coast Guard Ship - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOXNzYmFBaXp0aXdxY2NQaTlCbjV1NG8xTFFjbjB3Z0c5NkVaZ2hyS0hlV3AyNWZ5Z01IMldwbjhmWEwxUk84UkxyeHo1bnhiYlEteldlcTJYeWtCa2s0VmtxWUlxT1VERlJWNHVfQ182UTRod19McFNKbndzUEE3S3ZpemhIU05nRTZCWnZPSElDMjdZMUUwWHRn0gGfAUFVX3lxTE4yOGxZZGlad1ZqUTYwV2hnQVV1M0RyUW5XZWxPMmZwUkloYVV1bHBIR2I4UWk2VnRzNUpzeFFvSTl1bkdQMHV0YmRvRGxIZ3UyYWRVeWpIWFJKLXlVeEpfYWw3Ym5CTkN3UVJMQXgwbXJXczViV3dEOXdmU2RldktvUERZQTJqNElPR1BhWXptT05WREo4a2RUSVRlM2YzSQ?oc=5",
-      "published_at": "2026-12-05T18:10:28Z",
-      "label": "background"
-    },
-    {
-      "id": "7e9df7641920b1ce4e561645",
-      "title": "Moment people in Ukraine dodge drone strike - Sky News",
-      "source": "Sky News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSm5TeUZpRTMxOEl4Ml9sVU5ETHBIMVZiYlRSUmZSX1E0UGZscmMzbEt0VG82MlF4bF9fb0tLQ2RiWmdTNGRhcjlhZTBUYklsbGFpQmNFUDVXbW5vczNWYXBxSHNXd2pfcmtWSzJYTGxUa0JZN3libl9jZGM3UGl3TVd5b1VmQQ?oc=5",
-      "published_at": "2026-12-05T17:39:51Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "853b834b8ca955d778f60e45",
-      "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine – video - The Guardian",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPendNX2hneFJLNVZ3TjZMQkUxR3JUV0wyNzA0SU1adXpDYmxpRnlYd3V3djU5LVRRUVRrNF93d3JhTElVSUhObFRfcVNKNE1rb3NOREQyRVR5Y1ZVTGpZa2dYWlhpUGRWTUNiLXlSV2dUZ1IyYVNCS2s5RnJiYlpPNTNkWmJHS09FN2tiNVRWazR0QWpvdlJRTXN4ak9jX1RFSkV0SGJMQUs3cm1wZU1wSzlfWjhlN3kza05ycmgzMmZhZlA3V3FscWFnUDRJUQ?oc=5",
-      "published_at": "2026-12-05T17:31:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "1cf1b856d42f02e11d77a2d4",
-      "title": "Zaporizhzhia drone strike on people at Christmas tree: five injured - Around Prague",
-      "source": "Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkJxcWRUYnBiUk9lNFd0RWJxVjlIVXF3SDAxUkh5UXRMOUJ0bGxmeVJjZld1M2QwQnRuWmFfVG5UQnFNRTU1QUw0MlZRTlZVSkhwR0NrWW5FZVVoTl85djJLbTBfdjJjTDV1bWhpNVRJOHczSHNaY0c1WVdPc2xQSHRJd1RyVGVsQVMtZkw4SndhcjJUZTlNTVBnOF9sblZZY3h6aVkyRHVJaFhaaUFsWHl6Yjg0a0F3?oc=5",
-      "published_at": "2026-12-05T17:19:13Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "e0261c3113d488bf6b10df5c",
-      "title": "Mach Industries to supply solid rocket motor for CAMP missile - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXZsVTBic3o0NnpGV254Sm4zT2NEWHFmcm1WVjczTVJMZE9ORWVnQXc5S1pMVEdoODI4eVFZbUE5RWVfTmY2bi1TZXIzUDVpSUJkNm9EZ0pmeWxMZDhhNkhfXzBuRjRQVnpYZUR3UmxZVHNZRGNEV2FTQTdMMkt1bVpSRmtQS184WFNSeG9B?oc=5",
-      "published_at": "2026-12-05T17:15:22Z",
-      "label": "threats_buildup"
     }
   ],
   "test_macro_f1": 0.6219205630970337

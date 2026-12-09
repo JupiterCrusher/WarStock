@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T07:18:10.534667Z",
+  "timestamp": "2026-12-09T22:53:43.915178Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -15,264 +15,264 @@
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 99
+      "items": 98
     }
   ],
-  "archive_count": 2496,
+  "archive_count": 2575,
   "window_hours": 24,
-  "story_count": 90,
+  "story_count": 88,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 33,
-    "threats_buildup": 25,
-    "reported_fighting": 32
+    "background": 25,
+    "threats_buildup": 27,
+    "reported_fighting": 36
   },
   "class_shares": {
-    "background": 0.3667,
-    "threats_buildup": 0.2778,
-    "reported_fighting": 0.3556
+    "background": 0.2841,
+    "threats_buildup": 0.3068,
+    "reported_fighting": 0.4091
   },
   "articles": [
     {
-      "id": "affc231ff85614c078d3749f",
-      "title": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack - thenationalnews.com",
-      "source": "thenationalnews.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUYxcHFySVd4MkgtbDVMeDFNOWhMR09NdVpURHdPVXdvTDhmVnNvc1BHc1daeFFPQWdiUmh1M2VqTjFCVEpkQS0zTE8xT0k5LXVNYXpDNnh2bjNBazJOWlg3Y0oyOU8wa0gxRzZDNGdPRmhKVlZrN2IwQmxkbXBYaVM5a0ZORl9PeUY2ZU5Fb2lWaXBFNXU0?oc=5",
-      "published_at": "2026-12-09T06:48:28Z",
-      "label": "reported_fighting"
+      "id": "0e528cac275c3b9bdbf9a102",
+      "title": "Korean Defense and AI Firms Partner on Unmanned Systems - www.thelec.net",
+      "source": "www.thelec.net",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Dd0ZoellSMHVOeDN4cGRncXlaRGtHUm9uWTNwNW9XelRkaDNGdjNsUW5LSHBIVzNYZTdXanVZczVldGltbXoxNlUwUmRmanVaX1ZhRVBuemZnTUk4Q2JkYld0dTJmU0k?oc=5",
+      "published_at": "2026-12-09T22:44:28Z",
+      "label": "background"
     },
     {
-      "id": "e21db1b120a20d674c4fcfbf",
-      "title": "Hanwha, Leonardo join forces on laser defense - Korea JoongAng Daily",
-      "source": "Korea JoongAng Daily",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUXNIUHpiOHhrTE9SYndvOXdJQm0wbGlIa3plSkxLMTlKbEhLVTl4VDd1UEwxWDlRN3hhYXF5TlRxZTAwYUxwQ0xickxvTzhKYVNnVUx0N1ByTWFpS3REM2w2NE42TnF2YWZHMUtlQkVIVWZVMk8tZkp5QVM1S2xWdUFxeE9CQ2RXNng1YV9Bd2lHcThiRkpxY3UtTFJvQQ?oc=5",
-      "published_at": "2026-12-09T06:42:39Z",
+      "id": "8da4252a9c158ac00c030a8c",
+      "title": "Palm Beach approves up to two missile defense systems on town property through January 3 - WPTV",
+      "source": "WPTV",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSmJ2NUZxbGlpU2w4azROem96NEpxYlJfX183ZEo0ZEh6SzV4N1A5cWFZMmtoNGlTWDBhVEhNZ1JsNzdTbm9VM1ZmeFJaUUZiRDVmNHZ4UlFHYjVrNzBhbm5MUXphS1hsQkxkZXA5OXBIa05XU0loZzlVakdDMG9KZ1JuUmJZNTNGQV9Mcmt3ZDRGaG00ZHF2SzRZcDNqUUdMbkVyZXZ6OXFGbkMySlFJS3plcWR5M0RIQktPdml5UTNRTnlMR1NYVzJBX0Y?oc=5",
+      "published_at": "2026-12-09T22:43:02Z",
       "label": "threats_buildup"
     },
     {
-      "id": "5c8cbbfbf94345c90edbeb37",
-      "title": "KAI Joins Supergate and Gaonchips to Develop Defense AI Semiconductors - 매일경제",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YMGU1UGM5UFVuV3JRVXZTSUtGQlJlWkRUWVhsR0hsUmJubzVlMjB2NU9ZeU0wNDJjRkc2VjB4WVRIZ0w0VlA5V1RRb3NXU2lWc3lZ?oc=5",
-      "published_at": "2026-12-09T06:42:07Z",
-      "label": "background"
-    },
-    {
-      "id": "16388044b37049f724153085",
-      "title": "China displays swarm and strike drones at air show as rivals assess capabilities - Yahoo",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRDlCa3MxSnA4RG1aQ3pHc085REl3UHZudTdfUml0STgyanNrLUFLQ2lXWmc0SmU2U003NkxUeUhGNWxDckhmZXJCcElmbm8xY2lYcnB0U2NDWmdXa1d2WlNTZ3NPUkhMQll1T1BwNVRjOTZJN2JRWWJXZ3AxX0dGekE1M2FBN2hZM1lKSXloUEV6UF9ERmc?oc=5",
-      "published_at": "2026-12-09T06:38:00Z",
+      "id": "ba14b0576a67da1b202f61f8",
+      "title": "Drone Attack Claims More Than 30 Lives in West Kordofan - International Christian Concern",
+      "source": "International Christian Concern",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRGNHakdiY0wtWFdZU0xQY0FYZ0pyME41UHFMSFJRTWk1ZWFhbXFUamdhZjM1Wmc3MlowZFoxQXkxckVkVks2anVxaVEzTTE2TlN4VGp1cHk1XzBTakxUU1BrTGNTRzA5ZVhyMEtKNThtOFNVSmZINm9Ib1R3bUpWUS1hZ2RlTUtNejlpZ3JPeC0xdllaN1E?oc=5",
+      "published_at": "2026-12-09T22:42:26Z",
       "label": "reported_fighting"
     },
     {
-      "id": "9a19d2cff1d46c78cb11a317",
-      "title": "Who is Ferhat Ugur? The founder of Elektroland Defence - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51SUdxTFBNbzlmNEtJaDNiMVBlcWdhWWtacS1jNFAwaFpnVnhON3oxb0tMRE1GOERPMFUzZVRfeHZ3Tk1tU0NFSWpTaEtyQTlYd21LMkw3LUg4WGs5WWI4eFI1Z21MTURCUnRzZjRkNXY1YndrUjlqbUllcVc?oc=5",
-      "published_at": "2026-12-09T06:07:00Z",
-      "label": "background"
-    },
-    {
-      "id": "e0458c3deab321daec4b2a60",
-      "title": "Rafael and India's Centum Form Joint Venture for Advanced Defense Systems - Israel Defense",
-      "source": "Israel Defense",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NLXl1Y3prS19oLVMzR0xZNnZXVXZKRXJMbU5UUGRpeXhhYV9ZWHhlQkVUaFE3blU0WDBFNHYydHJ2NC1hTTM2RDRLUmlVQ3dobkF2S1k1c00?oc=5",
-      "published_at": "2026-12-09T06:00:19Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "2e5e102ae78bc6c0cec58057",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say - BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TckY3VTZqYjRrek8wV0ZpYUZnRFRqUWdIWTJOcWMwa3gzTl9fN25XdHFISHl6dE9FLUp2QmJaUENLMGYxTmY5SF9jRmpQQ2Nsbzl0ZExRb21oX0U?oc=5",
-      "published_at": "2026-12-09T05:46:52Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "d1c2c769ee1e410d1ee49700",
-      "title": "Five Injured in Ukrainian Drone Attack on Russia’s Krasnodar Region - 8AM Media",
-      "source": "8AM Media",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcG5jQ2EzSHBmLWViWjVjcEJBSmRNSFZQMzJReWhlbnRwU1ZjR0QzcTZTMlcxczBvd084UE01T21HMUdHdGxOWVdxeDhycHN0ZHVnUTlXN1J6MnE0SmtaMnllTC1nLWNrZEU2b1ZDVWFJQWNRblFsX0NyNVc1aWF4ZndrMi1lMDRBeUdCRU4zUFFVekk?oc=5",
-      "published_at": "2026-12-09T05:39:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "40e5cfa0aff47148a3ce4d38",
-      "title": "Defense Exhibition 2026 in Gia Lam: US showcases HIMARS, Russia displays Pantsir air defense system. - Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOelFmX0l3SWswS0F3bV90dkYwaDRzS0xLR1ZZYW1uZ05DemtTb0Rvc3EyX2pRSTdfeGRjc2NvUnRQX2k3RU5zUHlOUjNoN3ZkV3FxYVpHNmxiVTFpc1NHV1YyVVRuMlVVZ2ZUQ3FUU1U5cGw2UHp4SHExWEVYTUUwQzY1OTg1bFljVkJyS1ZMbUM3ZzFfRU93T3JlZzhmREdlXzlBQW5ldnhYNHFVckJ6NjBQQXZlWVB1Ni0w?oc=5",
-      "published_at": "2026-12-09T05:27:33Z",
-      "label": "background"
-    },
-    {
-      "id": "a2a4a33866d58c9a61c2f128",
-      "title": "Hanwha Systems partners with Leonardo to expand laser weapon exports - Chosunbiz",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdVpMTFg4YWZzYlZwRFJLZVJBbzJTN3phOWtMVVdSaFliMW1ybmU1WWdpQ1JiQl9PcTlfVnJiWkhZMWZjcVFON0hrSG9CUXJqSGQtclE3ZmF6dkpRT3EzbzNtd0Y0azlZbmtoN2JBR1NxbjIxLS1iaktuc0xWdGc2UGVn0gGWAUFVX3lxTE4xOGZ2RVgxS1RqbzZVVlpQU1dwbDR0cngtTEJ0OTFzRThmcko1S3pKWUJTS1g1NTJUeElpNnJtdGpXY0tFcEZFWHNNZGc1WWpaLVc5UHlCbW44QVhReFNFRkduZWtGVmp4ZTVsV1ItdFRQLWZvdzZNY2lsTi1uZkY2cHlqSzdUalFZdDU1OFpIa2xUTUxjQQ?oc=5",
-      "published_at": "2026-12-09T05:16:00Z",
-      "label": "background"
-    },
-    {
-      "id": "1536545ad6e7a7b77eda1948",
-      "title": "US Congress Releases $1.14 Trillion Defense Policy Bill - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUg3QTdzX1MtY0JIaEpOY1J4SFdwZ3IwcEtEdjhLLTRZMmQ2V2NjSVdPZWp1YzBDanluZEtlS21rYlBfQTNXV0VsSGRCZ2ptV1paNlpWRnlYSV9nSDNFa1ctTVUtbkQzX2lybkhvOW5zMXI3NGJFendCbnhhRnRyMg?oc=5",
-      "published_at": "2026-12-09T05:11:24Z",
-      "label": "background"
-    },
-    {
-      "id": "a7c8d8bb50e2d933d51b34a6",
-      "title": "Rafael, Centum Electronics Form India Defence JV - Machine Maker",
-      "source": "Machine Maker",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZC0ycjNWcE43UEdJMTk4VUhOZ2JtSko5OW41Q3UtYUJfVm5teFJFMnd5SVZPRXFEWHRJUVI4ckpTbjRPTWxDUzVGWTFHY0JDRHpDTkxhdm9nWGRXN3VISzBRemtqQVZESFQtRnY0RGpMM0RSZVpFZjdEbm5mcUZIVlhSU0ozOTAz?oc=5",
-      "published_at": "2026-12-09T04:55:57Z",
-      "label": "background"
-    },
-    {
-      "id": "f9cf42b76e90906329d8ade3",
-      "title": "Hanwha Systems partners with Italy's Leonardo to pursue exports of 'Cheongwang' laser weapon - 머니투데이",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pOVN2QVRCMFIzenBBSzBSZkNuUzJ1SERWYmEtcFpfUERQTVBROXNlZmw1VjhLQXVYTDFOWEV1b3FsQ2tjRkdIZFpuUGJWeW5ETWxwby16SWhIdDNMOXo2TjNQamR6WEkyVXh0LTRlRDY?oc=5",
-      "published_at": "2026-12-09T04:54:33Z",
-      "label": "background"
-    },
-    {
-      "id": "4f793dfe9d85b50f61fbbc2a",
-      "title": "LIG D&A, Epirus team up on next-generation counter-drone technology - The Korea Times",
-      "source": "The Korea Times",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFQxRGU5ekV4alRBc3FtRVI5TFNrb3doZWRWZjdjazN5eHU4b3JwcllFclZOLWdPdG9wZHhyUnZKNFRfTTI0MjQxWGlFMU40SHpaSnJRenpITmlvTlRLdTFEVlhSNkxmOWhXTkpKN2pTaTEtOE9yUlhvVEFrTkpLZEdhbzBtUTBob0lPY2FZYjU3a1dqWHE5Z05kcktkNTdHQkNJV0NEc01yZWliZVRpSlAyRkY3NVlMamN5RUJRWnFFaXJ60gHEAUFVX3lxTE5YVDFEZTl6RXhqVEFzcW1FUjlMU2tvd2hlZFZmN2NrM3l4dThvcnByWUVyVk4tZ090b3BkeHJSdko0VF9NMjQyNDFYaUUxTjRIelpKclF6ekhOaW9OVEt1MURWWFI2TGY5aFdOSko3alNpMS04T3JSWG9UQWtOSktkR2FvMG1RMGhvSU9jYVliNTdrV2pYcTlnTmRyS2Q1N0dCQ0lXQ0RzTXJlaWJlVGlKUDJGRjc1WUxqY3lFQlFacUVpcno?oc=5",
-      "published_at": "2026-12-09T04:08:04Z",
-      "label": "background"
-    },
-    {
-      "id": "ba7fcaec704e337014a6a0dd",
-      "title": "Russia Continues Overnight Attacks on Ukrainian Residential Areas - Kyiv Post",
-      "source": "Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uTGdhTHZULXNrbTVPeWMwOTB2MTdqOGpMRnltUnVJdS15NVRZQkx6U3F4OVZVeVVtU1RTT3ZIZ0I2X1o1aXBwR1ZXdw?oc=5",
-      "published_at": "2026-12-09T03:10:34Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "6c07628238babfa2ac29c526",
-      "title": "(Yonhap Feature) S. Korean defense firms embrace AI, unmanned systems amid changing warfare - Yonhap News Agency",
-      "source": "Yonhap News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5eDBYdzdMeVpCSXUwbHpRdGttVTMzdnJXdkQ0OUk1SFdLSWlicDVCejlseTlSZ2hLX090ODdVMG5XNUZocG1la1VFRFhKRWVVekVraTRIWmktZw?oc=5",
-      "published_at": "2026-12-09T02:39:21Z",
-      "label": "background"
-    },
-    {
-      "id": "3fda28b7ad84f8217dd5d63d",
-      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13 - Al Jazeera",
+      "id": "abc1ed0016d7b23a18710e78",
+      "title": "One killed in drone attack that Colombian president says targeted him - Al Jazeera",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2NKeURHOTlsU0dXOEFCOUV3NlpudXlqNzAzSmM3Vk1vYS04U1N3Nkt6enNRZzhIaDctSUFIR0dUVk5OR0RzWWhGeE9qb1lyeHhjWXlXWXh3RktraWNnNGpsN3RhTUdQVnJOYnJTVzMyQ1FZTXQ5Y05BZjZyYnFTdS1RVmJtLVZuUXhERjlkTklla1RPVnhXZkdCNWNrSmZOX2pnREdB0gGrAUFVX3lxTFBiTGJYeXF3M2VZWFRCOFlwNzdGVDBheDdWQm5FVkh1djJldk16alI1c3BBNmNwUnMtR1c1dy1hb3JzUVNwbVctRWR4LXRPOTNLbVBpZXVxeWI0S1dTTHZlb3JJVFlUU1ZESnc1azhjdDZSOVVzN2lRN3FOaVRrcVBabmJYOHJJR0xLUTZxLXZwWktyWTFPaVhBTUJsVm1mU2VOOV9oWGhLblM1NA?oc=5",
-      "published_at": "2026-12-09T02:06:10Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "11cd6d48841d12d843a8cda0",
-      "title": "Drone Strike Hits Saudi Gas Facility, Injures Four and Halts Operations - Palestine Chronicle",
-      "source": "Palestine Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHVOWG5JRDlkZ2lUUHRUSS1UVHR1c2NNZEFVYWtxNXhGVU0zMUJ4X2RZZWJjb1dQamhObkNhZWl3ZnV0ZU80aWNoRW44SGE4Vm5CTXQ2eU9wSFQyd3prQ0NXWjUwclBMWnltd29lXzc5cmVFQklVV0ptS2VZSFV0djdkX21BczlFMlcweVpMNzg3X0tVcjJGOHNabEx6MURYRWRUTHVpeENXZw?oc=5",
-      "published_at": "2026-12-09T02:02:49Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVk04ZnQ0OExKcVRqUDF2VTg5U1R2WjFFX2JjdWpkN1BXa3Y5ZXhyTldSd2tzbWJfUGREYk9TODV2X0Rsck9ZeE5SQzAwLXI3YU04bGlWQkVJOVdBbFF2ejNSajdIQmVmTXphaEFlUTlwRS13MnRieVdDdklaZ2dtZElBUTdaMWZTRGZFNjhGZjZ0STFCWlFveDRibk5PTjRIMG5pVmtBaGM2Y1BWbWtv0gG0AUFVX3lxTE5tdDJaX05vVkpEMTdoY3hWZWNaTWFpejRuSWJIV1prczYwalBpOWZVcU1EbXVIbC1sbmdRaGoxdFNUWE9qUEtPclIyYjdBQk5ZV0FDUm80X1pCM29OUGk2TWNHXzRuUkZ4MkZyU2RUVnJvRzQ4RXJyY3BCbXZySnQ5Qm1ETEt1RXpfM1JlN0FlRFJ3RjA3ODMtYmtMMnZOeUZtaHlpUndFRmJzN3FJT3NpZ01SUQ?oc=5",
+      "published_at": "2026-12-09T22:29:58Z",
       "label": "reported_fighting"
     },
     {
-      "id": "1c5f64f01bb50cae50b06e48",
-      "title": "China reveals strike drones that can be built like cars in 15 minutes or less - South China Morning Post",
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSjYzV25idkU4alVFV2tCZ21tdWdKRHlReGNtUHNxdUszd0Y4Q0haUGc1TlNmcDNrTTB1TXdLcFZtSGJ4RHVpcVZnYlg5RnZHQlpNdUpKR3UybFpSRExOblFhMWl1Ql9ZRU0wTE4wZjlydXVTLWVuVk41UnhMR29wRDZEN01kQjhhVnlBS1U3X3N4SC1HT05fZDgtbEtGaHgzNC16VFR0NHdRY1Y5aVBTM0d2NDdzakZDTTI4cVBoaWFUQk5RcWdMeFpLdS13NWPSAc8BQVVfeXFMUEFTbi1EWG5VeVBndjByR2tJWXNtRGRmeWxpU2lFY2tVeFRvM0hQbHVDclg4Y21KTUtIbkhBX1lKaW9iTF9SR3oxbjJSLW1mOGZKUzJRblcyQzhQRlhzOUh6RGxCbXYwVl9lUk9qR1k4NG1yU21LeXVGWDlPSGVxZG5WZ0pFMml1YThrenpjQUtQdmt6Y2FBTFJmVTZaMERnWTVraUhNb093dWducjB4ZzZyR1VyaURodmVWRmR6Zlo4MHJwWDNWV3FUSkdzZWFZ?oc=5",
-      "published_at": "2026-12-09T02:00:13Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "13158fa8052424e8b170a05c",
-      "title": "Turkey’s Defense Industry Booms as Erdogan Pushes to Expand Ankara’s Regional Influence - Algemeiner.com",
-      "source": "Algemeiner.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUW9sUmt6YWs4NkZBTUJCZ2c0dHdUTkpYUktXM1JDNHNxYzZydm5xV0ZoSnFETnBiRUppcDBfZy1iNzViblVuTUtmRTNoSWVGWlZxVHItd041bHVSYU9pYnlKYzZVTFFtMFRmU0d6SEV4RGtlcEtFeXNvNGFlTmVEUjhub1NTUkdOSDVvVWlFajBnM0YwTWJ1ZTVHLVlDY0RyTS1iY3NxRW9qbVNFbUZHU2g5cDhBbXdFRXc?oc=5",
-      "published_at": "2026-12-09T02:00:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "ec43314d732be4f1ee840872",
-      "title": "Ethiopia became the first user of China’s newest strike drones after receiving Russian Su-35s - Українські Національні Новини (УНН)",
-      "source": "Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGwwellYcXl3cVlCZnFqWTZibDctZDdPblVYSEFlMVc1LU13YTN5Z2oyTWtKOUs3LVVackJWRmFDWUp3RkpFLW1jQkh6eGV5ckVwVHdWWHQxZlNybWV1RExtZmVVR0Y1RlNmZ094cVZ5VWJsZ3lWSDU3WFhwUUFBQ0hxTEV5Yy1pZVdwUEpuWEQ2bWxTN2FEa0loUUx1OW4wU2xkLVplcjdwSzRqb0UzOHhjaHlqUdIBtAFBVV95cUxQNU82QkkyY0hieGRqUFo1eTNqYmhhWldRVDFzalFoM29VNjdyVXEyV3p0NFdYbGZqOTJlU3VfbUkzY1MzT1R3c3JBa3I2eDRLekRZeFd4XzUyS0JLZXNrbnlLb2RabEtDTTV2NU1NVzFmRElnYmdUM3lMMHVLZDZPbTVLV09qaDdtLXg1dGZDMTdxa2txZlMyZEFaelgyaVFINnNHUEhic09Fd0JDUnNwUThwWVU?oc=5",
-      "published_at": "2026-12-09T00:55:45Z",
+      "id": "84772730c3033da573334606",
+      "title": "Why Russia relies on war veterans to normalize perpetual military conflict - Kursiv Media",
+      "source": "Kursiv Media",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObnltbmROY1M2Sk9JS1lvb08wLWhGSC04b2g3dXpJT1FFZzNHYnlUWUNTbVg0ODVMQ2FScTI1V1lRdkpocTlJSzBTeDRYVjRVazh1aXRuMXB4MURIZDl2MDJLQUJwS3V2dlY4dkR6U09WMVE2YTJ0SFc1ZDAwbHRzUEdNSHhwWTFZT1NnMkdWcm5kVkRjMVFqTHRORUw3SnFPbHZOSWl6bVRjSnRaV3dhNV9xRXpDZmU1Mm5wam9mbVU?oc=5",
+      "published_at": "2026-12-09T22:15:26Z",
       "label": "background"
     },
     {
-      "id": "c7c6645e6fc66792660d875c",
-      "title": "NATO’s air defenses would last a week in war with Russia — Estonian Defense Minister - The New Voice of Ukraine",
-      "source": "The New Voice of Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONU8xbkJfTlpRS1BxUnYwSThfT0tLdkJmTnBxUFo4MTZrUE1INEhIS25nMmkydHVUd2pOcFIwX015aXlRbUxuSm1DeVhMZ1FVdEViNFVpeFVIT1V4cE5NcHpaRlRSamRqMDBFbUxHRzRsT3VuNmZyRWFLYkEtdWdkb0wyWHpYU3d5S2RXcTBQcDgzcHd2ejZRNjVWNEpGS19W0gGcAUFVX3lxTFA0U25qbjRVcDF1MlI1dTdFdWRHQVllVmluQnVhei1DeGxaYVhKV0U5eHgwaEhaOU9wWGs0a0Y0aW1mNkkwRWY5RVdHdjdKcVNqazl6elZJNU1nSVp5d01hM0xIdlhUZzdmNDRVUzZrd3A2VWIyMUkxNDdtMW9iaE9kOXpVb0lQMjRtdDFHajFfWDV2NC0xc2VGZDYyNw?oc=5",
-      "published_at": "2026-12-09T00:53:00Z",
+      "id": "23af810dfc4afcf299236306",
+      "title": "More surface-to-air missile systems coming to Palm Beach, this time on town land - WPBF",
+      "source": "WPBF",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRU94aWZNQmJ1V2tWUjNrYlhYMkxBWTRQTTA0WFV3VFRQYWpidjYzQ200aFU0MGdSSUFDVFYxWUZGQTZPcWtjRFRSNlotQkdyOWxPc1YyR0tlQ0FqcDY3SGJZSGJnX1hYSG1UbkdBbHc5aVNOUzh4TVpiYWFaeVVHaEZwdmpkaGdGcmc?oc=5",
+      "published_at": "2026-12-09T22:12:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "17c8189cfd4182a4b81c0de4",
+      "title": "‘Terrorism’: Colombian president’s chopper targeted in drone strike - The Australian",
+      "source": "The Australian",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPT204bzk2VXY4dENfVXo2U0lPSlg4aTR0ZVdVcWJJUWU0cU5nVEc1eFd5NTNDSEE4T1dqeHFkU21KXzk1QjkwbXNkeURUaW5LaWxJQUJ1Zm1zMV9JNmtaNS1QNE1YR3dvTkk2RS1YNzM4VGRXRTlrd0lmQlZ4b3dqTThQTzZjSnpYeENEcUl4T3plMXExaTdNdHhoWXYxU0NwbHJWYXhjZ0lrenpZUHd0X2ZOb1dMNjF1NWlRSXdEdnZTQ2FYeGo5czVEVmNTR0RVdFBRTlBFLXQzLXN3aFBlYWpjd1FGY1NaRnJ6QWpNWm1EWU0wd1loVzBMV1F2blVzV2c?oc=5",
+      "published_at": "2026-12-09T22:11:52Z",
       "label": "reported_fighting"
     },
     {
-      "id": "b36b6eb18e646e684958356c",
-      "title": "Ukrainian company develops multiplayer combat simulator to train commanders, drone operators - The Kyiv Independent",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFdwaWZoZE1TUXVwcko4SnprVTVRX0xMWkJnaWdpUjV2TXdORGJYVDNPZUJwVWwxSDhzY1F2QUZlOUNwYkZYSkxRbFpYT1ZsenAxS3AwMmpuV3cwdzFRbmtPbXZyUzlWSnM3Ym9qdnVXMGRSZUE2VXFMUnUwdXp2Y1ZuZVU2dWxjVlowbTlrblozcElfOGhaaVhibEswUVZVa01wVmZsSDQ5YVF3RkFtRE5NTnkxRjR1LXVxNg?oc=5",
-      "published_at": "2026-12-09T00:38:15Z",
-      "label": "threats_buildup"
+      "id": "51168557fb6e98af4d980a08",
+      "title": "Traffic at Sea of Azov Ports Has Collapsed Due to Ukrainian Strikes - The Maritime Executive",
+      "source": "The Maritime Executive",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWF3ZE52bUFnMkktcU9TaXJuYzdtM1lrVjBVM3VXVWhWaXF2NVM3MWlnVUM1NXdkQXJQZDhMaEdBVzVBMWJ1SkRfMUZIYmdKT3V4LXdIcTk1ajFGU3dlbVZSRl9ZRjRiblBSQTA0ZWNETjdMQnZCc192LWlvLWlyTzItaXp6S20yREhyUlZmdjJjREJ1eWItbHh5b2JhRHEzU0N1MG5GTHhwUQ?oc=5",
+      "published_at": "2026-12-09T22:02:00Z",
+      "label": "background"
     },
     {
-      "id": "a39f806b6d779e4af0ec9d04",
-      "title": "Afghanistan launches strikes on Pakistan as conflict intensifies - France 24",
-      "source": "France 24",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWs1TWVZWm5aay1aS0JZWTlsWk5iQlRqeFB4VTNLcmUtMUF2dW5RcU5pTzA4M3M0NHNicXZfRG9XMl9Bb1gzVnhicGw3YmFKMTdXWUZReHdLdDhCY0JZVEp4M09fTnVzNDZySTMwWUtZaW85LWdVdlRheVlrMUNHWmpEVlc5TkthenIxQkJOemlob2UwUzBvaXhodkFTVExpbXRZY3Y5bjdYSi15bHotTU9CNU1LV2x2TGZDcHBKOGNjVTQ?oc=5",
-      "published_at": "2026-12-09T00:33:27Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "3ab15ecb36765e2e6b562aef",
-      "title": "Sweden Deploys Patriot Air Defense Systems to Poland - Военное дело",
-      "source": "Военное дело",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZWJ1bmZVazZiejdHbWNEUEhWZXZTNzNfekQ4eVhQQ3A3NjRFRTVEQ0xGZ3VnTWY3ZWZhVTIzU3hwMXhqbGRaUFRVNm1URUY2Z0JNQnRiM0ZZUmtaVzlkYzh4Q1gzRnFteFVmYm52cFdXZHBoNlhmS3J6OU5KZFQzeFRoUE5SZmhpLWdLaXVBZlNWYjF6MmFyRg?oc=5",
-      "published_at": "2026-12-09T00:20:02Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "1226e89c48941569f99b298a",
-      "title": "168-mph Tiger attack helicopter takes down Iranian drone swarms with 30-mm cannon - Interesting Engineering",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkJxRkE0VUpqMy1zanR0U0ZfUmdBSWZKemdIV1FKbmdtSlZWbWFZVFl3OGp4bXBZY2haMDF3V0h1M1h4cWlnZXM1X0hhLU4tUV8xc2hPaUtiMUNvaURhREswek9PNlhDVlNNWVJkYXBOLW1VdnMzeGwzTk9kdlBmZ1ZMNDJZMndRNzNSVlRTQXd4WEk3WFk2aw?oc=5",
-      "published_at": "2026-12-09T00:17:00Z",
+      "id": "948aeddf6db8122b4ed2b6e0",
+      "title": "Colombian president's helicopter targeted in drone strike, one dead - Buenos Aires Times",
+      "source": "Buenos Aires Times",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQVdyQnlrbUt4TGo5WGxXNklKWVRLYkdiWUlzNGlhME5BZ1JTd0Y4Mlo2NFkyWWpjQzFkRHRyM3NzZElkZEVsWWRQNGtoRXNEREhYbHRPNVdMdGVFOTJiQ0VPUnotYjE0SXRIUl9LWG1ETjJYcHlfTllWQnc4UUttS1RmeGpySEx6X3VRWUlXNXZ1cWEwQ1puamREWUdyX0JxY3U2eEtnRXoyRFNFVXgzTEJuQdIBuAFBVV95cUxQSkh5RFhzaDluSmtPdW9lOUtwSUYwM3c4SU9rZEloaksxOWpSbmFCanhnRW9aWlBHd21CNTFvRjdEOENRakFDeXljUXVTNGJLZUpRUWUtbjE0ZktYU25qWlJaZkFrdVY3UzY5YkRESDB5NzZ4OU4taVhXb2JrZ1dsOFpVdVlvZWNwY2g3VEhyQ21IY3ltOFpKRWE5Y1VJb3ZYWnRFcXN1MkNvVkt5WWlPaW8tX2YzWTdj?oc=5",
+      "published_at": "2026-12-09T21:36:18Z",
       "label": "reported_fighting"
     },
     {
-      "id": "28aeed54900e1e71f0864d75",
-      "title": "Armed conflict in Myanmar’s Chin State poses new security challenge for Bangladesh - Bonik Barta",
-      "source": "Bonik Barta",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9iNmloNXVSZHNCdHdyM3JQOG8zWlpycktnOV9oSkpmX2NSNjJyUS1ua3Z5aWpuZ1VFSHNPZVRxOG5MUXMxdGlfRW1ZNGhkNko1c1ZPaEtESTUzQWE5cDkzUElONA?oc=5",
-      "published_at": "2026-12-09T00:09:24Z",
-      "label": "background"
-    },
-    {
-      "id": "a601f54bc9b231fe37530d12",
-      "title": "Hit by order drought, defense industry focuses on AI to interest buyers - Korea JoongAng Daily",
-      "source": "Korea JoongAng Daily",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQTFEaXJ0V2VwQmNVaGZBWUtaaHVVMGt3empqM0hGWHItX3V1UWJHOHZfanFlN1FUZ1gwb0VZNFc1QURvWlU3RWZlblFMU25OWHZiQzVmeDR2X3dIaHk5NHR2aEpTNDNSdmdKZ0ZVeVhrcnkzTm5kWlQ4VlhONmRBQTNLN1dUd014czVFcmp6VU5HMEtpUjBXMlhCb2tNajJkVG1jLTMyMkt4bzBhVW9PY0xDdEZZTkFQY2Y0TA?oc=5",
-      "published_at": "2026-12-08T23:04:26Z",
-      "label": "background"
-    },
-    {
-      "id": "8ff711de7bf3f09f60381ab2",
-      "title": "Russia protests to Japan over missile deployment, vows response - 朝日新聞",
-      "source": "朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lbmtTVFNsak5UekpYLVVOekNVaDRtejhUTHg0aGtQUTJEOUhnZTJEa1ZYbVc0T2pBeGo3MUlINjZLakJoaGU5dDd3dS1HYjR2THRjMkJR?oc=5",
-      "published_at": "2026-12-08T22:30:00Z",
+      "id": "fee81813a28c878eba6bf0c9",
+      "title": "Palm Beach council OKs Army plan to station air defense systems on town beach - WPEC",
+      "source": "WPEC",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPa2JrN3hfcENRVmF6RWRuVXI2M3R0ZzdITU50R3NvX2hoemUwREdZMVF0QnhGdUxXbzFjOTdUcVJhRmFaTkI4U080Y21LV3MwdlJEQllTd0Qzd1JzSU1VUDVVVTNnS2FxeERKODFlT0ZuQkp6WUFONXpTa3pZUElUbk0zR216cTNHY0o2SXV0OTY1eFdCaUtMNF94WGF4X3A4ZEIwdUM5ZFo3ak1MWGNnbk9xQnpQTWZodGloV1dRMWtMQUtDUDZ1S05TckFqdUhpbm94M000ek1jR3Z5VWRsbGtYbGdLYU5YNXpJZTR1RjhzRnVVTDdQR0ZTR1otVEdocVYtSFUxTUhCNml2R2R5Q1BOdFBaNTZpTVBWdHJ4UDNTZng2VWktZGFySkxnWXdZT0dMbzl4Q1lDRXBmOEE?oc=5",
+      "published_at": "2026-12-09T21:21:08Z",
       "label": "threats_buildup"
     },
     {
-      "id": "dc60ff7ec4e8a6d075b38d5f",
-      "title": "Oil Depot on Fire in Russia’s Dinskaya After Ukrainian Drone Attack - Kyiv Post",
+      "id": "f886b334706665ceba284616",
+      "title": "Israeli Drone Attack Kills Six-Year-Old Girl in Gaza - NewsCord",
+      "source": "NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiV05ZWlk2ZFY1WkptSVhDOERSQlBwaHZ0WTV1NU1UbUpMMFRtSG1FRjFzb2JTLVJiQTY0S1VpTmEzc1NHRng4QXBzZ1M5anhrM0VaNzNjbDdHXzZ3X3FmSDRJbVJhcFRReEQ2bXBZRGFtRGxpOW92cl9zSjhhSXc?oc=5",
+      "published_at": "2026-12-09T21:20:35Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "d20dc9d32c9f69ac926af367",
+      "title": "'Iron Dome' comic book creators reimagine Israeli defense system as new superhero - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1MjdsWDNoMzZYbXRDNkRBWHl3UDBBRFdGelVrVzBlXzRKQ3ZDV1VibkF4UjFTNjFnVDBPODU4eFpYTnkxQ3FqblNUa1FnVFZqbVVidWlKMENpOW95THFFYWFzMHpRREpfTEZfclIzRXJ6ams?oc=5",
+      "published_at": "2026-12-09T21:20:08Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "436358356ad23de55aa5cd9c",
+      "title": "11 Defense Tech Companies to Know - Built In",
+      "source": "Built In",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84eXRaTkh1X1gwVXhQZzlyTXk4Mk0tTmV2cHZ5ZFpSUEp2Z0pudEppM2hSQ1prek00bEdmNEFJNnhfbDJab0ktd3lpcG9SVVQ0MC1aeHc1N0ZpMEVDWVJvYw?oc=5",
+      "published_at": "2026-12-09T21:19:04Z",
+      "label": "background"
+    },
+    {
+      "id": "610a1c96048db6c699fffefd",
+      "title": "Colombia President Espriella Says He Was Target of Drone Attack - Bloomberg",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTmZSQ3lmRmRlSkdqYnc0cHphczJfQkZWR082OWRxdGJwSW9NRHphQXdNUm9IVjFjX2tscDR5LUlUanBmOXR2NTV6aGl4b2RYc0lockl2OF9kRkM1VVNTZ0ZIMTRhZktqZkRMSFd6YnVlMVE5SDIyYkpNdUhYOGVPZTd2MVIyTXpDZ1VScXBVeTQwSTdQT25ya0pXd3dlYk1PM3BHX18xcnI5aGFqR284TXBhanc?oc=5",
+      "published_at": "2026-12-09T21:16:26Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "5b0c194d24af0a7eec595ed5",
+      "title": "Child among three killed in Israeli attacks on Gaza - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0VtSExfenloOW5aLTd5akpMRVZYQU1QX29rUWpSdlJZTmptamZqckFZeVJjSEVESmxjQnpySDNVNVZiR1NtS0xCNi1uWUJiSmdsTW9WdEFmR2lqN3FQTkdmbEkzWUQzeXA0NmtjNWdJMlBSdHFfU2ZaNFFLRjF3a1NhT2o5Q3VmbW5UTTJ0RkxHY2s0UHJkekg4QnJ0bktXZjgtRzlFVmk5QTNseE5Va3czV08?oc=5",
+      "published_at": "2026-12-09T20:50:55Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "f370cec706b46424f15bf174",
+      "title": "Amca Raises $960 Million Series C Financing To Rebuild U.S. Defense And Industrial Supply Chains - Pulse 2.0",
+      "source": "Pulse 2.0",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeUNNc2JJYk1uWVpFdjRyeFFnbkVlZ1JCanhxRC1hQ3ppM1FMd2FYSE9na0QzRVUtY0cyOFJHMGFSb211YnpCbzVQVldyOG1WT0ROY2t1Zkx5ZDB1ZUpMRmxFeDl3UlZZenh3ZTlwaHR1Q3NzZEVnNkRxWDBnWDdjMHkyWFJLMzZLX01mYXBoQWt6djJ5VnQwOG5kcEpEMkV5MDRxbFFrcVBtVUpSUElfR0JQaWM?oc=5",
+      "published_at": "2026-12-09T20:46:18Z",
+      "label": "background"
+    },
+    {
+      "id": "7e9836648d1461944d01cb23",
+      "title": "Russian strike on shopping centre in northern Ukraine injures 20, president says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnJuUldPTmFkZTNpbzRydVY2aGthUF9vSmJwTEtuY2J3RzJwb2N5R3k5VXllakZnZmlTeWJqZEs1YU0zbzdZUXF4TVk3SFluS3hOV0Fycm1ZY3lmXy1LSTk1YTNFbzZnalo0Q2dueFlsN2RGa21VSmt1ci1UTmQwbXFXTnFrYkZzUEpRVlRrY1NLS1d2REVuT18teWpheF9haUlJeVE4VzVOeC1NNjh2MmlpanJBbUx0VnhiSg?oc=5",
+      "published_at": "2026-12-09T20:45:43Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "e2d37a13863dfcbb81b9af2e",
+      "title": "How escalating Russian drone strikes are changing daily life in Ukraine’s capital - NPR",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRTF5SHJPNUFwVXdFMTYtMjV6am5WX1gwQ3hjZGxTWTBHQ3pUSTlKdldPdWNJdFVSZExYNmRFRG9vZTM4dEQ0Y2MwNVlyVEtHX2lwdXhGdHFOTlBVWS13VktuclVtbk5tWmdvSEhqdEdZNHBCT0NBWHZpUXFjSlVCY2Z1Sy1jeHdLc0xodjFIdFk5eGpiU3JBLXMxMFAwaGM4cGlBUXd2azZSVC04dEZOVWsyeWs1MS1hWlNlZWlwUUh2UEE?oc=5",
+      "published_at": "2026-12-09T20:30:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "e662c6a0e28a2dde268bbeca",
+      "title": "Al-Qaeda-Linked Outlet Pays Tribute To Maldivian Fighter Killed In A 2013 U.S. Drone Strike In Pakistan - MEMRI | Middle East Media Research Institute",
+      "source": "MEMRI | Middle East Media Research Institute",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZHFNbG90azJRdzlLZ0k0c0MxY2dQQVBBbGtPRHpMOXZkcEExYXdWc1RXRFpaTjVwWWc4bkhhTXE3Vy0wMlhhMEJVRWRXMUpfUUZjYmxDMlp5dkZuZ0tyeHdWMVBtbmVLanlkdGFuVWxFS3BvR19SRmpSSUhYbXpLcEhPSkNxRFg2eVdCaFJPek1WRjNVcFlVUHdjS1J4ZWFBdmVRTEtMUTFtZXBtZVpRZEstN3dqSnNM?oc=5",
+      "published_at": "2026-12-09T20:25:26Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "50b8eafacc7cad7e49bc067d",
+      "title": "Russian Shahed Drone Hits Chernihiv Shopping Center, Injuring 25, Including Seven Children - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRVk2WnVyNjIwWVlDWkw0WERYc0tuR1R0NmV6LUc1cXZVZ2FENHpvUzgwZUx6RGVjZVpYTFdfcVFRYWRiTzIwYy16NXd4NzlwbUtBb2JMQWt4NjEwS1ZjQndvTnJabkFSOUd3MURzdHVWZmY4MXIyd3cySmpLMVlvaDFnSXY2Qjd4SEJoMUQzRXNaOGRtbmhEdl9nUS0ya2lGLTEya1JiZ1U3QklYWEI0VHcxV0MyanNJbW0wWWZBa0ljR2FOMGZkQjNiTVJySElS?oc=5",
+      "published_at": "2026-12-09T20:03:38Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "38cd7a46eab36a9e5f36a432",
+      "title": "AI-Powered Drones, Lasers, and the Hunt for \"Iskanders\": How Ukraine Is Defending Its Skies - UA.NEWS",
+      "source": "UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNGhzalpGbHBUTG1LeEdkNTNHSWpsQ2F2NTJqb3NYXzRqdVhSM0tjZWlHNjREZFd0TUMxMzJFNkN3Xzk5V0hjMENtUVM3WkozdDRXLUQtdEhncDV3YVVncWVUTXlhbzJMbUc2VkZEWEZYZkExTm1PeFB1N2k0ekUxQkNZR3pNQmZ3bXdWWEtIOGdkWEpldWJ1RjRhajU1NlFM?oc=5",
+      "published_at": "2026-12-09T19:44:55Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "0945ec515629f92b694e0b1a",
+      "title": "Eight killed, 78 injured in missile and drone attack on Russia’s Taganrog - سانا",
+      "source": "سانا",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBdmpDV0FfTWthLWlfS2Q2cWE2OXVKRWhIYlhDcHVhREF2SkRxb1NUREI3VkNTX09UcWlpN3ltUnp0VVFCV08wdjlwX3dDX1Q4R3ow?oc=5",
+      "published_at": "2026-12-09T19:44:22Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "ef7e407c68281873c7420cac",
+      "title": "Conflict in the Middle East: Israel and Lebanon resume military talks. - Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWEYwVjVsazJCSS03QjhYamVJd0ZQUlBrRmRwNllNMl9fVC1nM3hfYVhUYUVTWWhLNFNCZkthUGNWMDhBQWhUMWI3a1dCekJTS0l3dXo3bGVVMnJVMXd6YW5jbDFDUV9YM0tOdG5WcW01Y0M5YWpjeW9FaXpkdHVReF9UdE5KcTNyM1NIX1Z3X01PSzZr?oc=5",
+      "published_at": "2026-12-09T19:03:37Z",
+      "label": "background"
+    },
+    {
+      "id": "33818dde550050d6b961e26c",
+      "title": "Shahed Strike on Chernihiv Shopping Center Wounds 22, 7 Children - Kyiv Post",
       "source": "Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rejQ3dTRjVWM2cGIwMDVWSFB0NWI3Qzl1a0JkMjIzT2kyNkU2VFhJa0RmWDdHMTYzQ2lxZjZ0OFp6NmZsWFBfLUtZUQ?oc=5",
-      "published_at": "2026-12-08T22:29:39Z",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5adXpTVWtIUTZjRXFIX0Zhb3ZfVTdPWnR0ZjduNnpxd1NlblJDS21TNTA0X3hkNzVJRURQQU44OGMwZnFldXR6V2FhUQ?oc=5",
+      "published_at": "2026-12-09T19:00:41Z",
       "label": "reported_fighting"
+    },
+    {
+      "id": "c4568a983dd645e83c9c73ac",
+      "title": "BEL Border Surveillance Systems Explained - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85RDVXTm1obTJQWmhhaGJfX3FVVEF2Y1JmOVNFVVdwYXJCQWVlblFmS2xEQnJ2cjRUTDZlb0hfSUtmWk5UZGZrVE9XZVJVNE01UFhrbGEzYUwzVHhPUXJDS0xyTUxnaDBFR1lXcE9hTzEzQQ?oc=5",
+      "published_at": "2026-12-09T18:52:00Z",
+      "label": "background"
+    },
+    {
+      "id": "f839feb7f0af59d24190bf08",
+      "title": "'Vile war crime' — Russia attacks shopping mall in Chernihiv, injures 25, including 7 children - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ0VRek92Sk9BMTNNRUwxeHJWY3NUQU1Wd3dTLWJ0VTFqczdFUEFfSFBBQV9UNFBFN0ZmU3JGYnBpb0dsUFZrN29NbXZqenlsY0htOGpEa21janV6aGNHbHpUa1pxS1RUclZGV295b29FY002NHdQVTFoVk0tSDdXTjYyLVJLYkhzeVc2alBSd0hnV0g5QzF5emtVT1FJY2M?oc=5",
+      "published_at": "2026-12-09T18:21:18Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "c0ae4e3979a302c3922f084d",
+      "title": "Ukrainian missile and drone strike on Taganrog kills 8, governor says - MLQ.ai",
+      "source": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeDJSQXVVS1JUcWVuWWQxSHFZdlVGbXA4NTdtVF9aQ3ZST09hbW8tenY4dkNFbEhQWW9BZHRGck5CTXpoTTR4eFdtWkVncmVKeE5OZFVFVi04VTVtMEJqY05zN196N2hhTkxJbmw5ckRzUlBxbV96dENXNklLSHpPc1F4d0loLU5hZ2xZTGZHOGoycnc?oc=5",
+      "published_at": "2026-12-09T18:02:08Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "5e1f317efede129fc218d348",
+      "title": "Brent Crude at $91: Drone Strike vs 2.4M-Barrel US Build - FinanceFeeds",
+      "source": "FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOTlfNGNQVXJieW96QklYSVRoM1hkUERPMGRsOXdWYlZ1S1hvUHJTbHhpOTNha25rb1Y2NFNIQzI5aFo1eFA3N0RXNi1VNkYxeDJzSUFFTWwwWUJmUW5wZ1gtZXFySUo0NlNvNFpacEh3UkhwdEpNN1MySUdxV3kyY29mcWE5N29QbTVXMmpkQjc1d3BCZmNZalktMVotQ0RfM0xDSG5B?oc=5",
+      "published_at": "2026-12-09T17:24:07Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "7a1f9f3592253f4e5cbd1e7b",
+      "title": "Elektroland Defence products: a guide to all robotic systems - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45MVZ4TnRDWkd3TmxmSTQtaUkzSUhILXNpbFR5WUtmc2NnZW1TUDY5czFpQ1c0OVZEbEpaNzlHYzFTdnZlSFJJS0dkNXIxMFA0SjNPLUhOU1RWVzg2bWpQWVc1aHFOUFJNOVQ2NWFnaS1VYi1nTXc?oc=5",
+      "published_at": "2026-12-09T17:22:00Z",
+      "label": "background"
+    },
+    {
+      "id": "1ba0d69ba68d4c6697d1ae7d",
+      "title": "Germany Revives Army Air Defense Force To Counter Drone Threat - TWZ",
+      "source": "TWZ",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeTRVd0pxOTN2ZzB5NzJmcEdYdTBDNU9xMjlBVGZ2bHdHZWhKY0l4aDNGM0d3Z01wWW9XQkV5UFUyUVMzRmhRQzdJMzhnMk9CRzRtMzVNVU1NcWhGNlgtb2V0cnVRUThVa3lNdE1CQWJ2bS0wZXkxdVljTnBxZ1ZnenJnTGdSOUd0VUNqcXNieWc?oc=5",
+      "published_at": "2026-12-09T17:08:26Z",
+      "label": "threats_buildup"
     }
   ],
   "test_macro_f1": 0.6219205630970337

@@ -48,5 +48,10 @@
     "timestamp": "2026-12-06T19:38:31.331747Z",
     "error_type": "news_fetch_failed",
     "details": "No news available; a missing feed is not a zero news signal"
+  },
+  {
+    "timestamp": "2026-12-14T08:20:57.618145Z",
+    "error_type": "news_fetch_failed",
+    "details": "No news available; a missing feed is not a zero news signal"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T19:27:31.834601Z",
+  "timestamp": "2026-12-17T23:15:05.957232Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -18,28 +18,116 @@
       "items": 100
     }
   ],
-  "archive_count": 3364,
+  "archive_count": 3386,
   "window_hours": 24,
-  "story_count": 94,
+  "story_count": 96,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 30,
+    "background": 34,
     "threats_buildup": 27,
-    "reported_fighting": 37
+    "reported_fighting": 35
   },
   "class_shares": {
-    "background": 0.3191,
-    "threats_buildup": 0.2872,
-    "reported_fighting": 0.3936
+    "background": 0.3542,
+    "threats_buildup": 0.2812,
+    "reported_fighting": 0.3646
   },
   "articles": [
     {
-      "id": "1c20e01ed1fbc9e03509f7a4",
-      "title": "'Riyadh is safe, otherwise I wouldn't be here': Despite Houthi threat, life goes on in Saudi capital - Le Monde.fr",
-      "source": "Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeGs3NnV6YXY1UEVkVVY5aW5reTZZajV6WUhUWldzTjltSnRPbzZhdWdwYXRMS1Yxbko4RENwdkZvWVhzTkZFNWhGU3ZRRVVwZ2VYbDZvWmFHUWNnTTZNTFBBVW9vSUx1MUF5Z2ItR1A2ZERkVHU5TFVTRmF0aHNuSFVQMFpfZG9LWV9PSDFqQzJ5cW5FVHlGVnFqX1ZMTHI0RjBoNVVEdTczVEdYUE5XVW1QRVMwYW5OSk9hdVJXNWREc1JfYjNqTTZmVjVZN1VvUTU1dkFrUjhkRlVzTHlzeGFIXzNvQzZUTGJ0M3BpYUpSYlAzTFRuRWpqQ2NsZw?oc=5",
-      "published_at": "2026-12-17T19:00:10Z",
+      "id": "06e7c4c8f6ae5d083b827d70",
+      "title": "Sudanese army drone strike hits Chad border market in Darfur - Sudan Tribune",
+      "source": "Sudan Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IX01lQzVKSE1laG1MTGdGbUphcUVwS0kzVVRxUDF3RjBaV2dnZ215ZmdSd1VYMF9YNTY5VkxVT3BkZVpXQUVTV25Zbkozcmg1?oc=5",
+      "published_at": "2026-12-17T22:41:01Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "1339da05d0629e0403c27b3f",
+      "title": "HRW Calls for War Crimes Probe into Drone Strike That Killed 14 Civilians in Tigray’s Rama Town - Borkena",
+      "source": "Borkena",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOG9EMDU3OW5vWmNwb0ZoZGc1UEUwamMxeXNHTUd4enRLX2tCbVp5VlJHVmFrVVF0VzZqLUJFZVpnbHYxQWF2VVh5RGpwdkM5VFdYV0UyT2VqUnlDbkt3OHltZ0Q5WHRTYjNQTHNVTUcxaWdaYnI4cTBfYUVKSVNPWjhlWlNoQTBUVEgxNGh0RjhUeWItc3YyTGxzYXJpVmg3cUppVGtjQk5zRzYxQnRwcHB6ZTlsWVkzajN5NElBTVVjQQ?oc=5",
+      "published_at": "2026-12-17T21:50:34Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "578371212794b781ded7c0b7",
+      "title": "Trump’s nominations for 2 top military posts are likely to fail, AP sources say - WDIO News",
+      "source": "WDIO News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnFJbTRnZlNOUkRZcXg3S1dnWG55ZVE2V0VISnE2U1hGOUFUZkkzajRwM2pCY3p6RnFfSXlmRTI0ZmhQdkVVQVYxYTFGeWUtUFFlS0tMSXNNVExCaDF5OFJ4NzUwbWFEamstWnJTTDY1bC1DNTNQZWpyUkVIY0NrU2JFRTNQNDFMdWhJdFBSZWVzTHlpbW5JclJrY0ljeHlGajEtRVAxLTBkQ3lFdXZGUA?oc=5",
+      "published_at": "2026-12-17T21:42:33Z",
+      "label": "background"
+    },
+    {
+      "id": "5bde4ad9ed35310d11000e36",
+      "title": "Pezeshkian Says Iran's Economic War Is More Dangerous Than Military Conflict as Economy Shrinks 10.8% - Arab Times Kuwait News",
+      "source": "Arab Times Kuwait News",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdVZHRXc2NDRPcm9xTDJIMThMaGJfYXI5M0RlOWlxYU5NX0lmVzA1cGQ5Y25TTVpVbzZkZ0ZhaGVDVElPeEdoRXZmQ2hUUnhhcEpKWEFvQmQ0Z3d6RXJtS2J2VXl4OG9UUWhGdzZ5b2JkaURNeHd1aVdUOHpyQ3F1NWFPSVBXaThlczRTY1hOQURGQjI2SWJ0SjBSU1hFeWFRbkN5WnFCakE0R0szZjRKNlVxSmV2bFZ1d0U2NFpLZnVKZGJEd0ZVVEVSUTBEbXFLakE?oc=5",
+      "published_at": "2026-12-17T21:17:38Z",
+      "label": "background"
+    },
+    {
+      "id": "486e42f2ad2c314cfa43632b",
+      "title": "Leonardo DRS to Deliver Critical Data Foundation for Guam Defense System Battle Manager Suite - The Manila Times",
+      "source": "The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVTNVSGw1aUY0SldFd3c3OGt2VFExYXFNS1o3ZGNTRGZoa0JMMkRiZFdQWDFUU0xzQUFybk5VQzBXMnliQUlkZkxfcVp4dkEzSDBBYjNTekNtNnRIX1ROWTN6SmJMNFZ0VE5TaDNBYnRneV9Pb1UtVm1IeW5RcUktOWxGWTNrVmU5TGwxOWRia1NKejBXUzRWNldES1A1bmgyalNrYmd3MnVweHZEX0lvaFlsUTVWY0g5YXc4dUQzQ0xQNU1LUVU4TFQ1MGxjeFBMb3ZycWxEVVNPc2hhblVNaEVvNlpLWkFxbjNsVnd5QU13QlpMYW1YZ3dna9IBgAJBVV95cUxPOXAwNzZSazNSSTh5SWRpbkcwRVJjbFFSeTRVNXZvU3FWMFotRnBwY2VOVEI3d1JhclVUaTc3d09ZZlBlOUpJT1BGS1ZPS1JFbldmeTkzaEdKaU85VXZ0N3FuU3ZoV05WcGtpT3JqNXhYNG04c25DNDB3VWlNYzVfTXFsNlhnWFplazhRR1JfZkZKa2dnb3ZYemFLOXBUZ1kya1FiM25TNmlYd3JWOW4wbHEzUERNQmZnU0lDS0l6ZEFfUFVxblRxS0Z0UW9iclNOVnd1Y1F6ZXo3YUQ2cXRqNUlXaVhiYVl6ZWQ2N1hOZHFUMGZXMmo2ejMyM1VpdGpt?oc=5",
+      "published_at": "2026-12-17T21:03:57Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "49e6ebd97014a5e875962fd5",
+      "title": "EU disburses over $3B to Ukraine, signs defense industrial partnership - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWM0Q3phR1FDQWV5VkpWZ3Q3aGs1LUtVRnkxeTNETEl1bm5jZmU0ZDVDT3RsVnpPeFJiMkZaY2w3M3dDRzUxZnE0S3JBZnMwRzNMZ3dsb3h5Y2EyNXF2QWJQYU4yZXFteFFiSXcxblBiRm5fdnd6b0ZSeEFReG5ISDFfMEh3SzZQR3ZRcWpOUFRLMTF3MmFkZFZlX3FRR0JQcm9FSG1jMzVWMGQy?oc=5",
+      "published_at": "2026-12-17T20:45:44Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "7cb07b139ba1b8abf1cd77f1",
+      "title": "Economic war ‘more dangerous, more complex’ than military conflict amid US sanctions: Iranian president - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRGZqYlU2SlZwSTlvbGo1V2tlMWdZbHd1REhrNjNlZEVZRkVPRFdhbDg2RFZESmdrVVN5bFNvc3NmNUpwdEp0SlV0QS1yS3pvb0ltTWJ1V0xZSUpRNUhVWmJmZG1lX0FJVFpaa20zZ3E2UDBXbm1YZjdzTlJnSnR0UEtvUmdSUkdheGd4ZDNMTWRFT3NHelNGcC0wNTg4WjRPbDVic1BKaXpOcmU3YjlRbEJNMXlSbmhvNDBvbF9wRzE1Ym1nV0xYVUlWWk1GejJxdmdSRg?oc=5",
+      "published_at": "2026-12-17T20:17:26Z",
+      "label": "background"
+    },
+    {
+      "id": "fa080c570340a68eaa753ed7",
+      "title": "Moldova Will Purchase Air Defense Systems with EU Funds for the First Time - UA.NEWS",
+      "source": "UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qbmluZG8tNEpYNHpqOEQySGRtR2lVa08yZVd1dnZoWE4xOWtuZ0l2cXRuVVNUdkVJbWUzTGtyUXhnWHU0dDlSSUFTMXRnUTNJUUQ5aG4xSjc3Zmd4YzloNzIxeHI5elFUQXZLaUlNckxmT2VYR1FXdkU5NlVwUQ?oc=5",
+      "published_at": "2026-12-17T19:55:34Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "781ce295ff79ca4e3cfd5f11",
+      "title": "Twenty-Six Defense Appoints Doug Bush to Board of Directors - Quantisnow",
+      "source": "Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzhYYXZDT3ZHejY0ZkJRRDFXX1R0ZDA1UmEzNnA1YTdYMkJ0U1RTU2h1NkRuZVFUUFhubXBvMy1WRTdJOHZCYzBOS2R5RzNScTR1SGRmNThDcmtBeW51ZFZmNVM4WEF6VmVnV1lWam83em1tMDZuYmxFNHpVdjhINGNZQUZHY2lSeDhDZE9QTl9FYUZLLXR2TWZ2VUdkWWs?oc=5",
+      "published_at": "2026-12-17T19:39:34Z",
+      "label": "background"
+    },
+    {
+      "id": "801071fd373e3fc42c365627",
+      "title": "Debris from North Korea’s KN-30 Found in Ukraine: What Is Known About New Missile - Мілітарний",
+      "source": "Мілітарний",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNjVLeUJaaFctempqVE1sU3lLRkJ3QXZCc0FjZ2VvVnB2d0k4dGpfZG5zYlNRSEcyelZUMjlZU3NiU3d6WEV4SnpHMk5GS255OC04eGZNZEdYa2MwMUdfcWtEWFpQMlVaSmhLSlRrV3VOaTFZTDFCVlBUbDE5VUQtMVNXVFhRU0s5MF9vaGVucFJaZ01pOTlCUndlVGhITmFnUlZGTjFiT3dLX3Z2TE5tVnlsc1lleVh6Y19iYU5uYUQ2Wk10Mkh2d3hsaUk5bnpwWllHdjdlcFZvRm9zR0pXbElXYWl3X1RqSWZYNGFMOA?oc=5",
+      "published_at": "2026-12-17T19:30:55Z",
+      "label": "background"
+    },
+    {
+      "id": "e836127437e3b1944f8bb166",
+      "title": "Russian double-tap strike injures 5 rescue workers in Zaporizhzhia - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcXhmQ3hKSk81NnVwS2RQMUJYZEgwcnhNNkh1TUZIcFU4OUQ0TXNSUnlJUjJ2NENYZUlucG00RzM1Qzg1OHJsa2tGV1RkSnBmTFBOckxNczFNN2pPdFVxTjk2SENKODJJQ3FDTHktaFZBODFsMTJYUnVIdnEzNlp0clc1MXZTblAxNGlWN2ZmU2V1bTlQemp4ZlFwQQ?oc=5",
+      "published_at": "2026-12-17T19:26:21Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "824939236e3331bb50e6b64f",
+      "title": "Israel to supply precision-guided missiles to Germany under $5B deal - Middle East Monitor",
+      "source": "Middle East Monitor",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3ZqNGszS3hzZENzVVJpamllVHJ3WEJYUkxMX0RUdWVaOWNwRk0zbEpWbFZYS1doTDFSS25ZT1VFYTJYZzEyWGw1ZHVtMGZhVExjRVpMdjlRZ1hnYlV3WkF5S21fZnR0NXY4c2twR2Q2WkhZUlJ4TEpVYm16Z1VqbDdncU8xa2VkY3ZHYTgxY0RsUXlqaHRtLTFsTU15djVqMldIZU5NTzJ1LTNIWVNhbtIBtgFBVV95cUxPbWJvUkFoN0lYeGt5RHh2VFFRTC1GbjEyNTR1ajI1aTNaWmNWY0lseFZKdGxLNzhkYnYwSGE0b1czd0g4dVNrWTVPLTNqSF9fWGdpNWlBZkJ0d0xFOTJ3SHhmVy1SN0NxN3hmQUpia09lNDNuWUViNkpVWlJoQnEzZnRRZHdfUDNSaDdUVDh5c1lHbW10bjNfRXJ2aFpFek1pZVVRRmI3dm9qc0FuYVpHZVlkeDFCZw?oc=5",
+      "published_at": "2026-12-17T18:54:00Z",
       "label": "background"
     },
     {
@@ -51,6 +139,30 @@
       "label": "reported_fighting"
     },
     {
+      "id": "c6c596a9e73c41d7ddcd7e41",
+      "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships - The Guardian",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVDZUbFo2WGhNSzU2eGFOTWpRSm91ME51dkFhMVVvTmluRUNnNk9fQWVGUkw3SjZnMTJoal9laFdDMElmMno4Nmd3b3Q1b1FOWVQ1NUtZc2VxTDFlZU45U0Z2amduejRwTmYzRTdtR0otQzFHRDhsWU0yM2pDZFBSLXRLTVJuTmlNRzV0c01UclZhaHBmbktOV1JLbWo2RThjc1AwME1qaExFcWN4MHJMUHo3QTZxNU5uUV9OZDNrU3A0MnZFakE?oc=5",
+      "published_at": "2026-12-17T18:31:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "8dff64928744590bf127dedb",
+      "title": "Israel expanding export licenses for defense products to Ukraine, incl air defense systems – media - Interfax-Ukraine",
+      "source": "Interfax-Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45VzMweUhRbGdpeUtGMldZRnJkb05KWmhudERlX1BQOUZGNUR6R1ZoNWNlbm9VSE1vQl9YaFBYdVRhZjBxdTNKUmZGZW1UeDZBSndYTEJWdFpwTHNhMHBvZkFB0gFnQVVfeXFMT0EtaEFLR0lsZS1PYmZZY05PQllLYVRJZG1EazNsc1E5U3FCci15OV8yM2JoSDB2RDlUR2hncV9lTHF3TzlFZWdmOUlKRjl6RVllTHR3SGtFdnBfZnpiXzZzM0tRdTk5VQ?oc=5",
+      "published_at": "2026-12-17T18:16:48Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "10a48e4d14c3e40ab8476c86",
+      "title": "Shaked’s biggest challenge is her lack of defense experience, knowledge, not her gender - comment - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iRFR6aS1iUldoWTRXSnlwVTAxZkpFMWF5b0Nfa0VYMnQzNzhqY0l1RHh1OG9CeDJTUDFpYlFvZmNDYkVoQWpZWlF6b2EtZG5oNGZFMWFiOA?oc=5",
+      "published_at": "2026-12-17T18:16:39Z",
+      "label": "background"
+    },
+    {
       "id": "786d5984429f2c668d75eec1",
       "title": "Elbit and Diehl to supply Germany with $5 billion in missiles - Envanter Medya",
       "source": "Envanter Medya",
@@ -59,12 +171,12 @@
       "label": "background"
     },
     {
-      "id": "5b59057c81c928c37120dcff",
-      "title": "One of Ukraine's top wartime charities launches analytical center: its first study looks at linking anti-aircraft systems' radars to sky-monitoring networks - Euromaidan Press",
-      "source": "Euromaidan Press",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPbktYRVhuV29pUldnRnZ4NWJJVG1QQlRibEsyMUxaZFZ1b2JkZXhScEJnOFhPc0Z6TXI5NlhrN0hHbEh2VWtGeF9YbE9xTkpHdkR1SU1wYkRLUDNEalZGMVBvQmRFUEcyTHVUOF8ydW1yazlCWlByZFZ4Ym9nZEJLa2p3X3BKSGFqTEVCS3N3OUpnNFB6VUFFNjd0WEdWRjg2NkJ4RHpBbVk2b0lnblRmTnUzMlZqWVlFMjhWWlBrRDFVbnlfTVV2UnFVaTBab005RmRmNkVEZ1Jxd0RkTndXWlNzbnU4ZkQwb1Vxb3dfakRaQ0lPSlRfaEVCX1QtTHhnT2hyVnVfYlJfY09DMjI5SzExX3ZQNmpuUDdlcnhB?oc=5",
-      "published_at": "2026-12-17T18:00:00Z",
-      "label": "threats_buildup"
+      "id": "d5cd15fdd54d66eeb61077cd",
+      "title": "Europe is speed-building an alternative to US-made Patriot batteries. Here's why - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdF85VjJiY0N3TGZIOGlvS1Rva1FTSV9LQmNuOGtEODl1ZjVudUtKdC0yMm9wb3lYVmZyUW5TU1ltS0FJOXpabjFIb2N0ZDYtcy1ER2dZVUMyaTR5UVhQX2NGLWVmcWZiYmtuNnBiMVRKRXQ2SnpTejN4ekpsNVNKMkhUWEhnU1QyQ20tWUZIU3djV2ZIdk9mTUx4b1hIY04xeUgycnhQYUVFazF0QW5nNVYyQdIBuAFBVV95cUxOOVQ1cmFIOWJHVGZ3YlVQeWN3ajI2QklQOG5MRmRPOW55dWQyNXBDOENfN3hDZjQ5MmxyNUhyb21fb2ZldXk5d3owTkhyY2ZhV1FLUmtNRngwQ0czdDU4dkstekJHMlVqeW5rRTZDTTE0YzhRSkdHTDV1STByTzlzVXk0aVQ3VzF2VC0xX3c1R1NmZS1KZDNaVmY0RGFmYzJBSFBUM2IxSTB0RnA4RFlaMVBMS250Sk1J?oc=5",
+      "published_at": "2026-12-17T16:49:15Z",
+      "label": "background"
     },
     {
       "id": "f19900fd718efc7a61a12086",
@@ -131,12 +243,12 @@
       "label": "background"
     },
     {
-      "id": "a534a9b56df58f0994544e8a",
-      "title": "Ukrainian Medium-Range Strike Drone Zozulia Handed Over to War Museum - Оборонка",
-      "source": "Оборонка",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ld1Y0UmNQQmZ4akZSdGN5cjNITkMxN1U2UVowTnpvR1ZPZ1RYVTBXRmVXNXJ3b0RXakFITFllMVJkdjBRZmYwZ1A2dFhvUVdmQll5NUkydzVWd3kwSm1IcE1HdUpQOWVlMU5GV3JEd0o3cXB0YTRsVnc1WElIbVXSAYQBQVVfeXFMTjNzOEt4NVdWUS12RDVkeHJwckRTZ1hZSDdqcFFyZ0RkSVItMGI2eTA4WkxuWHZQd2hlRmNLTkE0TnQ4MnZVNXFibVlfQWpJbVlnQVBGUzQ2SHcydFY5bmJWcWUweHpEcHNkZEl0VkNsUGt0aW9lazVqMFc5TVBDclJQbC0z?oc=5",
-      "published_at": "2026-12-17T15:17:00Z",
-      "label": "reported_fighting"
+      "id": "e0a74e4899fb82c7c3c815af",
+      "title": "Germany moves $5 billion Israeli arms deal for Elbit rockets - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tSUdsdk1XZWxDQVhsM3BFRXJBdm5pbkZsSFZ0NV9RbWxURU55SGJmeWFsN3o1SS05aDAxZ3B0bXI0Mk5idnlqZ3pRTG5udWtXdFFuR0F5QWRrZEhudS1F?oc=5",
+      "published_at": "2026-12-17T15:27:13Z",
+      "label": "threats_buildup"
     },
     {
       "id": "3f5ba8d399f104ef82200b9f",
@@ -155,123 +267,11 @@
       "label": "threats_buildup"
     },
     {
-      "id": "3bb660d2c0eac4dac3f771c8",
-      "title": "Saab to Supply Short-Range Air Defense to Moldova in EU-Funded $28M Deal - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01RG45ekFRQnJpY2EtaTRQSmgxOEN4TlY5LThuMWg4cUJidUJIdHROX0plQkZ5OXE4WHBuRnNtVE0zMk5CV0p3ZlNPMTBsekotdzY3ZGlaU0pNbUk5R2N5dEN3Uk0xQTg0NGxMbEZ4MkE?oc=5",
-      "published_at": "2026-12-17T14:57:38Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "99fe9ebe8c149b9db598e33b",
-      "title": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xiNGpCVzFYZmZ4X1ZQZ012cjZpeXoxbVJqTWdPRHVTMlVaY0lkaG9tWGdQNXR2NUtfTzJXRmpoTTVoMEZNVTFaLXFZaDhNNS1yVVZjV044M2pUVUdOYkh4LW5aN1hXQWNlZmFKVGlIbDdpSE5kME54MEdpT3RtYlhqc1VpYzFVOUN0aWpzUkVxQjNJMGstZzFvcE9YRFVUUnVITjU5V09qZG1nOGFvNlZwQQ?oc=5",
-      "published_at": "2026-12-17T14:44:16Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "84cee3d4985049288e800b1d",
-      "title": "Türkiye says S-400 transfer would pave way for F-35 fighter jet deliveries - سانا",
-      "source": "سانا",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13MkdrdWNPeXB6MUx0UkUxTEdqcVlZOTBVS2FVczlNOHBWbHZEaGs0c2pqNGZsMS1jYWhGMzJLUktWOTF3TGx2Q1VKczdNX3JINFJz?oc=5",
-      "published_at": "2026-12-17T14:40:30Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "e895fab2c6ee089b34f88e20",
-      "title": "RTX's Raytheon awarded $1.9 billion contract to produce truck-mounted Patriot interceptor configuration for Germany - RTX Corporation",
-      "source": "RTX Corporation",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMlNPcGtEN0tyS29hTE12clM2NGhQSk5lYVZlZ2lUbW92SnU1QmdOQ0xYRExMR19DSVYxWW9Nc3hZZ0ZTenBvV05LWDB3RXJoSXZXX1pyRnNwSGg0SzcxOS1aVEhFSFhPNmlwT1luNDI4bUxLbVc2V0Y1RlZGcjhQaDlsSzEwdXFlbFEteXFfUms2YlExRW91OGt4VXZfNDhiMV80ZUM3aVJaSVBQMW5wZ1pDZzBmaWtseHZadUc5ZmN1MF85elE?oc=5",
-      "published_at": "2026-12-17T14:39:02Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "9156abd74ea6838a471ab45f",
-      "title": "Israel expanded exports of defense systems to Ukraine - Українські Національні Новини (УНН)",
-      "source": "Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaHlZTzBmM09CZGJVQ0liZnRVZWlPWk43TVFIY3VRdHI3TnlJR0l6M2t3ek9pcGQzV0YwOHFzdXhEaU1hemlaZC16NXo1R0lGbndjVUdMTmo4VUdmdDZiQWNhM083bXNGLU1oV004SkVnaEo0SF9LRDRfNGVUSkU0VWl30gGAAUFVX3lxTE5HSFo0OFlRSzZqd3ZXbVpVSkhkTXJsaFAzOFVCMEZzcHNaZ2todVVHX1h5aWFTUnFqLW9reGpUWGVSYjZ2alBwc2Ixb3E0SVRHUWZsS3Ntel9wWkJTZWdYcE1PdHlyTkFRNmZiX3ZsT1VlYnFvTE5FclVxX1YxdDRO?oc=5",
-      "published_at": "2026-12-17T14:29:15Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "b12789b2a46ed0f5e34d8f3f",
-      "title": "Israel MOD and Elbit Systems sign landmark deal to supply precision surface-to-surface missiles and training missiles to the German Armed Forces - GOV.IL",
-      "source": "GOV.IL",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQRmhyVzRaVEpfcUZFRmRvOG1lRGZidlp2RjFqb21ZOThlUFNJMDFyTUhfcDJJTFY0cklkYmx5STcyam9ldUNzUG9zZGxob0N6eGc2SDItNk96NE5ia2FUTDNrWnhXVFpvcVRMekgyMW1rUlZuVUpqLW5xdE96emc5U0UxVlNXd29IRWwxZzFGdFVRLW1pUi02WHFCVDFadDVzMXdIejhjRzZILW5oTUJNaE1sLUFDODFVTDZyeDhGNkZkc2NkZnVYMWpfNW5IbXZiMmRpTlhDa0hFNmlSeGk5VVB5cXRUaXJ2UEE3ZHZDZjdqeDJEYzd3cG1FeEhFVG1udVZfc2dSdzZ3d3ZicTNSQjRR?oc=5",
-      "published_at": "2026-12-17T14:15:09Z",
-      "label": "background"
-    },
-    {
-      "id": "55617bf5fba8c9dac2b3cf30",
-      "title": "Elbit secures $4.9 billion German missile contracts in biggest deal in company history - CTech",
-      "source": "CTech",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GNTZFMEx5QVpseXdTYnVEQkVaMWhrOGJ5akhiU3RkTzZBLVBoaWM5ckJ4bG9ralJIcTB6YTNQMC1tOEFBandleGNVNWp4LTRuT09NdlRHcEZWLThqZVBXNWhpczRDMHc?oc=5",
-      "published_at": "2026-12-17T14:08:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "d274e867663115c95ad3e8d7",
-      "title": "Elbit Systems gets defense contracts worth around $5B - TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjV6S21weXFjNnE3eVlOZ25yTDE5VWg4Ql8taElCN3dkRk9IUkFqRERQUVllNkxQQloxelVuS2lydGxTY0hqLUcxNERSa1RFVHlqb0VYbmlBdmJfdE0tT2NNdmQ1QXRuOGl3b3QzMUYwM1lKdDA1dTIwMER5cEpUYklkMzQ5SVFsRzJoNUQ1RWJaTURhTDJwaTJCbUJEMDdra0FFRFRiU2YzeWdjM0oxczYxZGVQdw?oc=5",
-      "published_at": "2026-12-17T13:48:32Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "bf00938967578096fdd4a3ab",
-      "title": "Protesters urge Japan’s Defense Ministry to reject Palantir AI over Gaza concerns - アラブニュース",
-      "source": "アラブニュース",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUhtRVZidzVrYlZrNlNzX2puT2RYaTBJWEt1b0JJWXp2ZTd1Nk1OU0hPcHpRclNNRUhLcGhmVWt3X185eG5lZUlLaXM0ZHcxYzFtYW41MWtPdTZZakNaVkpHVWM1NkRqMko1R3FkeFhMdUVuS0FqelBuQUZiZUFDc1BQLW51TkJjYkRLWHc5SnVnZXEzQkhQZ21WOGFfZ1gxRGZnUVRqYTNkaERDUTk1Zkx2MVk0d3R3ZENmQlRR?oc=5",
-      "published_at": "2026-12-17T13:44:57Z",
-      "label": "background"
-    },
-    {
-      "id": "86bb0b0e34088ce6386c1396",
-      "title": "Ukraine developing ballistic missile defense system cheaper than Patriot: Zelenskyy reveals details of project - ukranews",
-      "source": "ukranews",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObklqV1BWZXV6c1RCcUpQbHlsek5kOGk3TFEyRHN1TnBrWS1JSEs1bnRuLXp5bUptLTYtcGI0M21VUjFKTk92LWdRMjZGR1RlT2M4RlZpeEdYdXRuX2xUS1Z1R2pHTnRRRlR6bld6SzUwcERRUGQtSXRMelQzdkJDMU1jTVJnTWNfa1NXVzV4cXRhWHJVS3JNQk9tS0FwV1UxMEpqS2JQanBGeGtnczdfWGtRbXB6WmswUGlQVkctOThZZmVOWmlTX2Q2cm9NRTJG0gHWAUFVX3lxTE5haHMteGI4eVpKcWhfOS1Ydk12WjFwRE1DYTJfNVBiWlNtSHI1c2JMNjBDWklQUVFSRU1ZRTk1aHZoT2E4YjVCd1AyZHVLUzNxV2VEclpIRGpfWEpnaTFUOHJfWGR5TEtKbHo1bjg4QjNnQkhoam1IZVhWVlJIb1E1V18xek5ZT2hjQVRIcWZIMUpIVDV6Zkx4d1BpWHRXV3p1RFQ0X2RyVjZOemFkVFNIZG41d0xzZnNhYjNQNG9YY05rbnRZc1RoNGsza1E2amxLakQxWWc?oc=5",
-      "published_at": "2026-12-17T13:43:53Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "3d4a86921edaf6685c84c7d4",
-      "title": "Germany approves what is set to be Israel's biggest-ever arms sale - Haaretz",
-      "source": "Haaretz",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPcjdvRlF5SzVlQUJlb3Z1SlZ0UzZhbkEtbWE5dkpkYjNXVlVuVlJKbVJxTFM0a3RrX2dzcHJZazZ2dkxXR1VhUzhTWkp4c0c2Zm1Ec255ODZreFNsQ09lZVdMdl9uLVBXcFloS0VSQmNDN0U2cnV0OGJmemNuQnBsbVk5MV80UU1WNm94RlJoRm9EcHJVeW1EOFNsUUcwSEluRWdlVTBCZ0hJSDhrakt3Q2FJRWcwdkJfR3diaXJPMV9jWmE3QkhnWUNzc1FuWFJCQXN3WWVYbzFNdF8ydFhSRVhxdGRtS2JrNnZyRGx2RjVzSGE2Nmc4WWEyMjRVbDNaaHRIYUV3TFhXNThIRTdPMjVrTQ?oc=5",
-      "published_at": "2026-12-17T13:35:00Z",
-      "label": "background"
-    },
-    {
-      "id": "41e965650dbd5e0adeb6044f",
-      "title": "Biden administration hoped the Ukraine conflict would destroy Russia, former US colonel says - Военное дело",
-      "source": "Военное дело",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSUJjcUhscTZUQWE0MFZHU0xKa3AzRmRCcE5xZlhrMllpWXBIdklRcHBmSWl1R1lJV0ZXOVZzNDU1bFhZdWxMVm44RXpUVjhqOFk5SjY5REw4LVFNYTBNbHVDUGZoNkc3R2JzZDYzaVhuRGRSYnhtZUM2cXdkOXZHMnVpSE5BemxjTmV0T0NYY1VsVkEtTm1ITG1seXlXcFNMcWhWYXctUERMUWFFOVNHUlVTV2pHdlJCaUNnVjBuaURRVXhUQXEteGZ5ODg?oc=5",
-      "published_at": "2026-12-17T13:23:04Z",
-      "label": "background"
-    },
-    {
-      "id": "f98817966cfe4209fc69c063",
-      "title": "China expands its role in Central Asia's air defense and military cooperation - Eurasianet",
-      "source": "Eurasianet",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdGRCRGpwYlJkNDNNZEtjckRDN210d3hyQnk0X2hCcHNLSHRHMS1NTFZ4QVBCX0c2Tkl6RGt4LUlxLWU0NWpLVU1RYzNuVUhlMklmMU1rNWxiNEUyOUhfSXVnZ2J1LXZFZDdfaWVuTng3QUNpREUzR0JmUjB0WERnVDB0emNzalhwLTRPVmZ4UmtNZGNab09yVkU0aWFUTVpZ?oc=5",
-      "published_at": "2026-12-17T13:13:44Z",
-      "label": "background"
-    },
-    {
-      "id": "89c183f7dc53686edf31ad80",
-      "title": "Ethiopian drone strike killed 14 civilians in Tigray, HRW says - DNE Africa",
-      "source": "DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJeVk1bWI4eXV6MWt6S3FGTE5iYjctdDBrZTZMOTcxcnZSYVdXd3RGUmUyTlJ4RFZrWHVkNkN1NGo5ZGdwX3BtQ1R3Vldjb0pSeG5ZN0tVTWFJenh1a3pfY0pvMG9nazQ?oc=5",
-      "published_at": "2026-12-17T12:54:46Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "1285399ebf6ac96fc97a0661",
-      "title": "Attacks on Health Care in the occupied Palestinian territory (16 - 30 November 2026) - ReliefWeb",
-      "source": "ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNVFfellsamRabm5OaENSLVc4Qk1tZnRfYVctRGZlWUhILW9lS2dud085cnFDclZhVThDenFsb0ZnNXF1WmRBQ2pKOUUxdjBMN2Rna0xhY1EzNHo5OU9QcERKWDRnbkRJTDJnVW42eFBpNW50VFR0bnc2WDVaVHdlVlRDRkRWVlo1R2JDVVBxTEJfS29JUjNJT1llemxfVGJXVDk2a3NBeUZDYS00NW1IaUZ6dkpfbFhnMUtpUXBwRXNvWE1xTDUyMGpB?oc=5",
-      "published_at": "2026-12-17T12:46:32Z",
+      "id": "ba07dd13c2f91868db378fa5",
+      "title": "Edge Defence And Hyperion Systems Partner To 3D-Print Sovereign USV Hulls - Ocean News & Technology",
+      "source": "Ocean News & Technology",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLThDR1pCTHo3WkhZbmlkU1ZXM2JuMlJpV3d0VjROd0dNTXd2ZjF3ZHkwSU12R3N0WEZWWm5WZ1FDNlIxYlYwUENFVVFna3IweFJkbDFWSnlmX0tWV29oTEJyR1VjNXVkOC1lX3B1YWZmQ1hSMXBpMzl1cmFIWGxOWmpuVjBXSkhCc3V5ajlTWXN3MC15ci1DOGRyYXRobkJQQTlleXVXWEY5aXpVVlE?oc=5",
+      "published_at": "2026-12-17T14:58:36Z",
       "label": "background"
     }
   ],

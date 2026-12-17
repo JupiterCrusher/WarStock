@@ -54904,5 +54904,13 @@
     "raw_score": 47.42,
     "news_feed_status": "ok",
     "score_version": "keyword-v2-dedup"
+  },
+  {
+    "timestamp": "2026-12-17T07:59:42.642928Z",
+    "stock_score": 0.009,
+    "news_score": 0.373,
+    "raw_score": 8.21,
+    "news_feed_status": "ok",
+    "score_version": "keyword-v2-dedup"
   }
 ]

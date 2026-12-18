@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T20:52:56.980618Z",
+  "timestamp": "2026-12-18T23:59:02.802048Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -15,31 +15,55 @@
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 100
+      "items": 102
     }
   ],
-  "archive_count": 3504,
+  "archive_count": 3510,
   "window_hours": 24,
-  "story_count": 79,
+  "story_count": 78,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 24,
-    "threats_buildup": 23,
-    "reported_fighting": 32
+    "background": 23,
+    "threats_buildup": 25,
+    "reported_fighting": 30
   },
   "class_shares": {
-    "background": 0.3038,
-    "threats_buildup": 0.2911,
-    "reported_fighting": 0.4051
+    "background": 0.2949,
+    "threats_buildup": 0.3205,
+    "reported_fighting": 0.3846
   },
   "articles": [
+    {
+      "id": "fc2588f093272b515c1959a7",
+      "title": "How Can the US Military Protect Guam from ‘Guam Killer’ Missiles? This Aerospace Firm Is Thinking About It - The National Interest",
+      "source": "The National Interest",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc05QWG9xbEFGN2N4ZzhuOU9tbDl6NnF4WFlfaVM4TDJ0eVZEMURmMmpZTTd0cTlEeWRLV3BqUlUzWDdhQVZJT0VETGVtQUdXclNhY0xFeGxySG1vVmRHYmRDU3UyQV9MU29KbGdEVEZqbVY1M1lQY1BrM0xhZVdRTmIxcDVUelRNUzNOWHVsYk44di1uYmk1MHJUTVVtcTJrenI2YXg5UlZhUGhzLUI4Yw?oc=5",
+      "published_at": "2026-12-18T21:32:55Z",
+      "label": "background"
+    },
     {
       "id": "6483c72baa008887219bbc41",
       "title": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units - Defense News",
       "source": "Defense News",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPandDTmFpWWIzaTdsR3hqZkRUcnZXZlBHRDZpUVI3UHB6aUZlMDloTWlHR2RBVW1sbkRjNzA3clhQRER5czB3amJOVHVuY2FfMmV6a1JXbnczcjMxbS02aERKMFc4Z0Z4MTJ6VDBzUU84SGYxS0pEaXBzTE9tcC13eGd4N0lvdWJYVklaSVh6Y0psX3hna2JicWVEblVzS2Uwa0N6cklWQjN0X3ptUkxBUWJqeVBhM09OdjJ2cDNMQU9ZZw?oc=5",
       "published_at": "2026-12-18T20:13:53Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "119535f39ac7fa7760a16453",
+      "title": "Moldova To Receive Saab’s Air Defense Systems Funded by EU - Мілітарний",
+      "source": "Мілітарний",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHBHY0FKbmtRa1ltSlpWdTVaMjdqbF9HdzFvSm5naDZiN0JFNEhVbHRYUDh6a1NjZ1BLb2o0dFIzQ1VQWHJsSFFrZDkyMk4tMEFGNVRxcVBxcGNFTGdSU0M1RjFDc2NTZURKWjdZOHNUOGpxc29MT0g3NXNKelFwVkwyX0FZNVI4aVh1dVdYZk1KRlU?oc=5",
+      "published_at": "2026-12-18T20:11:17Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "683ce39517ae25cb024022ca",
+      "title": "Denmark Signs Contract For Eurosam Air And Missile Defense Systems - Aviation Week",
+      "source": "Aviation Week",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEVaZnl5TGNBNkN2Wm5OUVJ2dktVbXVsQWlyeGphNjRiZlVtMk83aXBJZjBUazZsYW03bTh0MEV1ckVEQm9fcXJTU2hlUmZEc2Y2VXQ3VkhtWE44QkIwMjdLalNzakJmMkktcF9oV1ZVNlhPdHBma3liSDRxaTlZZlJNUjNLM3pKUVQ0akEtSElaMFY1Q0w2dVotdEJ1TkZXc0RVMTh0WVg5M2FBNWltckE3R3hLZw?oc=5",
+      "published_at": "2026-12-18T19:57:51Z",
       "label": "threats_buildup"
     },
     {
@@ -80,22 +104,6 @@
       "source": "The New Voice of Ukraine",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZWZ3cmY1UjIxX09laFVfeG1RZGtUZU9kY21ickxPRWNQSlkyYmxNWlphZ09mQWp5dkdLRzZIMVVSbUV0dXdELVdpUHM4SGgwU3NnYm0wNXZmVmFDbjktS2NLT1BEYWNsQ2VUeWlmVFJ6V2dzVXEwSjdyeFhFdlQzU0RjYnE0dWFObVlQSlV4bEZ5SjhYYkxiQVA2TldDaHJnTlN1ZXVDbHZCVDBRTDF6bmNxdEkyTzZpT3VQY19NdHFKWXo4aVRuNU1R0gHGAUFVX3lxTE9NUzFuakdBcWRSem41eE1WMkZUV3BpZV9KT2psSWpLNXVFbHFUNjlGTkxVV0NFQ2E2RWNXMFducFA1YTVzVVRaYmdCcGlkdGdDek5iU3RheU5BTEQ2Tzl6Ym9kTzBqWElEYkhjVFRwTkVMT2hSeUZybnNETGV2UlBINlZEM2xCVTRDOTdSRFZlRnZKVXdHN0JJalFnMnFxSVVyaGxyRFVZck9CazYzY1lOWGhHdGhKQWNEcVdqSm8wa1VvRk51Zw?oc=5",
       "published_at": "2026-12-18T18:10:00Z",
-      "label": "background"
-    },
-    {
-      "id": "2d1ba9f4cce665f435f23a3e",
-      "title": "Russian drone destroys Church of Intercession of Holy Theotokos on Khortytsia Island – Rubryka - Rubryka",
-      "source": "Rubryka",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHUTdlSkJ6S3pGRzRzLXhldC0xenVwbFdXaEZCZGtRWWs1cGMwbUxuMDdCSGsxTHhkY3pvcXQ3NjhsNDdQcDBLTG1DdkVnMjJqRmZXTW5QSTJsWHo3NFp2QTJzejlhejl4bXpSWHNVVTFTX2M?oc=5",
-      "published_at": "2026-12-18T17:14:25Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "dcd60967ade44c9ea78a676b",
-      "title": "Belgium and Canada Join Freya Coalition as Ukraine Advances European Anti-Ballistic System — Zelenskyy - uatv.ua",
-      "source": "uatv.ua",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT053cVBZU2pyU21EdUFkSVJyODNZWF93NmVPUmlEVi1fRlRzLWNyel9RZFNFMWJHWnN3Nmd4cVRTVlQ0S3RIemliZnppZ19zN0FobE9kYjF5cDZINUVFb19sbnpkX0VPUlpLYlV2MGFBVnlFeC1LMzYteXdiNXJEUXVHSlJWWjdBWGR6V0hWRXp5dWtaZ1NhZnZ2a3h2QlEtYnZLZmYxTVFLUmktRkZXc3FvVExxVzM4YXhTUQ?oc=5",
-      "published_at": "2026-12-18T17:02:00Z",
       "label": "background"
     },
     {
@@ -163,6 +171,22 @@
       "label": "threats_buildup"
     },
     {
+      "id": "baf25ff357c4c912d0407928",
+      "title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help. - Breaking Defense",
+      "source": "Breaking Defense",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc3M2ZU03b29hZlJfRUluaUhaRmd2bkFiZ3BLaWl2a3E2V2VaNFlWOExXa3FoaGFtUEdDMmJfYVJ5VjhUc2JkNThHZk9HMFZVdFdnd0h6VVRtb2dpY2lLM3NWSDU1cGlnc0R2TWNLb3pRTnl4bVhEaEpoRm9YaFB6NGpGeVNlS09LTi15aGFicHlVWVJoeG5HY2dYR3N1NjNKanhRSV9IVWF0d0lz?oc=5",
+      "published_at": "2026-12-18T15:13:58Z",
+      "label": "background"
+    },
+    {
+      "id": "aa559745eaa94518b60997f2",
+      "title": "Palestinian killed in Israeli attack on Gaza City - Middle East Eye",
+      "source": "Middle East Eye",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTm1DYzFaOHVBSTJfY0hwc1lfNmZEUEs2bTlwTDdxbVZJU3FPN1JNWVJhZjY2ZmpsbUVfZHhfdENTZFNNZnFYSU1LcUtmM0Y4bjRIM0JEQzV0b3BmZHVlbGViSXVwM0h1Qlg1eHcwYmZPUG1Nc3AzOUtxSDV3ZzdHcTNaeTJNWGlCS0VwMGg5QXhRcGM0QUpNOHVyd3drNDJRNWc?oc=5",
+      "published_at": "2026-12-18T15:04:00Z",
+      "label": "reported_fighting"
+    },
+    {
       "id": "321d7995a4c73b6ec6d9b822",
       "title": "Russian FPV drone attacks gas utility vehicle in Kramatorsk, killing driver - Головне в Україні",
       "source": "Головне в Україні",
@@ -219,14 +243,6 @@
       "label": "threats_buildup"
     },
     {
-      "id": "35c6ceee1d3d12dc672b1bf1",
-      "title": "Russia Is Still Repairing the Crimean Bridge—Now Its Railway Has Reportedly Been Hit - UNITED24 Media",
-      "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaVRkZ0UtbGZUajhlbXdOVjZ0bHBNMDhkU1JXamtKUWNSNXdjWHVETnUyOWNYMEhMTy1Tam5ZcVMzd1VmTHViYW9DcF9UVWhORnhfM1QtQ01Xa25VOVJtQ1ItRTJMeHNBLXJhaUJFODl3Z2ZfZmo5S1E3a3lqS0s1R0lScms2bEtRUTFkdGc1U2d6VWpDeE1tT0p1SW1MaHAtdGZzVVJSel9CcnhxeE5aQV9OUlFHVklnUzEtX3dwTTBMWHJBV1h6b3JMVQ?oc=5",
-      "published_at": "2026-12-18T13:58:53Z",
-      "label": "background"
-    },
-    {
       "id": "cbdbd8bfee3369143eae1f06",
       "title": "Ukraine’s Drone Campaign Pushes Russian Oil Refining to Post-Soviet Lows - Kyiv Post",
       "source": "Kyiv Post",
@@ -256,22 +272,6 @@
       "source": "Anadolu Ajansı",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUi1OWWpaYjFlazZSNFRKT1Z6V3E5eDVMcVBUdERFa1VOcml1WWJqT2I2cVNwQWdxUWdjMkNITmZzN1lNRmtoU0FYMnVsVUV4N3RLdGpQNUdHMURJaVhkbTdvRGg3R0czTC1qazFxek5PZnk3Y1hQTUlpQjR3RjlhdmRnUUxmLU1fOW1ZOU5falg2MXpkYnd5VlFKWUxqekkzNFBvbmxxeXd5clpJSzZXcWUwMHhZQXlF?oc=5",
       "published_at": "2026-12-18T13:11:42Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "02e160b31bebb519f1596afa",
-      "title": "Denmark will purchase SAMP/T air defense systems from France for $1.2 billion - Українські Національні Новини (УНН)",
-      "source": "Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDcta1lXSmFJbVo3ZlNlWUNPSnpZRzk1aFN6UTdXUkV6S2NidlFhS3Vza3A1LWh6S3hCdUZaSmNsb3pZbmhWQnZwckc5T3E4a2syblA0VndPSHVtZGlXeUFJWkdYV2JBdXlGZVBXSDZLTWdQQV9tNTJFV1ZLN2NlSmEteGxRUUw1d0FzV0luNlg5RWJoX1BKOE5XdHAtdnJHUld1TnFn0gGkAUFVX3lxTE5kTnQ0cjdOTEtpUVdVdmswVUZjZk5yUUVMaFZaUk0wakV3ZVNXWDVMc2hLMHNMNWFRbWxhM1RXY19RU05ibjNMeldDUTZTMHVTMUdkUEVwakp4Y2JFdW83bHFKZ3d6bFMyZko3TnZkY1FUM1BaNzd2X2ppekJrbktPc1o1V3BRVWY3ZW1qTi1GMjRQM28yWFVjMFdzbG5QUGgyYkdf?oc=5",
-      "published_at": "2026-12-18T12:54:13Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "ce735c8e929839c1e8225375",
-      "title": "Denmark to buy additional SAMP/T air defense systems for 8 billion kroner — AeroTime - UA.NEWS",
-      "source": "UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONDl0aGtJaVZrTHZRQk1aWWQ0ZzlwNGo4OGRmczVjLU1hZ2tWa3BtVkwyX2Jsc3dKMHRnNDlsTXROeFhhdVdkeGVJWkRETDdXVFU5Q1VmTVc1Q2tCQlJlTG1YUnJDTGtBMEJMZHRSS3dFTHRSRHJFVmlpbWlEWENrVmk1ZkxsU09DNXBWdFpHMFdFMV9BZU1Qb2tISEl4Z2s?oc=5",
-      "published_at": "2026-12-18T12:35:24Z",
       "label": "threats_buildup"
     }
   ],

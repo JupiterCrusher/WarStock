@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T19:24:53.041047Z",
+  "timestamp": "2026-12-19T22:38:37.732759Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -15,25 +15,73 @@
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 100
+      "items": 92
     }
   ],
-  "archive_count": 3624,
+  "archive_count": 3635,
   "window_hours": 24,
-  "story_count": 77,
+  "story_count": 72,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 11,
-    "threats_buildup": 16,
-    "reported_fighting": 50
+    "background": 10,
+    "threats_buildup": 14,
+    "reported_fighting": 48
   },
   "class_shares": {
-    "background": 0.1429,
-    "threats_buildup": 0.2078,
-    "reported_fighting": 0.6494
+    "background": 0.1389,
+    "threats_buildup": 0.1944,
+    "reported_fighting": 0.6667
   },
   "articles": [
+    {
+      "id": "7226560ebff3a6716afe3109",
+      "title": "Russian shelling kills two in Ukraine's Zaporizhzhia, governor says - Forth.News",
+      "source": "Forth.News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jYzFkLWs5ODdGQXV4NU9tNFJianc2dkRYZUFvcm5NYmloS0lKQzEwTk9pYnVfbVFwLVRveUdHbGllNy1MenFLWGQ2TkUwYTZUU3BETklhaWVDMmp2QVBndWJIWQ?oc=5",
+      "published_at": "2026-12-19T21:33:18Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "446a2d4af30bd2a89f5df75a",
+      "title": "Aftermath of a Russian drone strike in Zaporizhzhia - The Lufkin Daily News",
+      "source": "The Lufkin Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1lLcjRxTk5MRllvRHRCaE80Z0NsTXJuSXZ6VlJtalFYQUJuM2tzNmI5MjByUTY4STJsX1Z4ZVZBbU1ndmpLTFRkWnhicDN4X1FWUzBub2ZiUHpZaGlXWFUza3FzcW9sMzFDWmhNNDdoVDA2WUJDRi1YSFFfUWltZWRaMjRtTV94US1ldTA2czBDTl9fYklsdjQzSmppMDhVaTRnWDNrYkEtSDNldFJ6TDJZekZ6MER0SUY5MXE4cFlmb09zRXR0Mzg1X3J2ZFJwZEtMcUxhdEZhcWlLNHRHeGhzRQ?oc=5",
+      "published_at": "2026-12-19T21:31:46Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "e97c03bffc8baf189df66bc8",
+      "title": "Drone strikes on Nyala kill and wound dozens of civilians, sources say - Sudan Tribune",
+      "source": "Sudan Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVRGFpdWd3ZXFIdlZObFBHOFdDTGRUWjZNZGhEd0JFYWhKUjFPeS1HQWk5dkNRUTl0MlBNQ0R4RlBmWTJ5bk1YOWtxZlBVcVJ0?oc=5",
+      "published_at": "2026-12-19T21:20:57Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "48bea4ea199d49fb47dfcde5",
+      "title": "DW News. . Romania and the EU have blamed Russia after three commercial vessels were hit in the Black Sea. In a post on X, French President Emmanuel Macron called it another escalation by Moscow. #dwnews - Facebook",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ0dGMEszT0pIaFc4Yy16NGlfXzJZeEc4aWFQdWJhQkxyOU5lTTNkRHZSeXhPSmZ5LTJLY0Nsa0Vlb2xlRXZEX0JENXBlTzAweW5sYXdNYW83djc2bU82RDZwMnR4ZUdseXNIdDljU29ZTVJxMlRCZ19OcFJndGF6R0N1akRPT21VU2Z2RkkxbmkxbmF5Z2s2Skg4b3BBSkctTnJWZjk1YWdZck5HeHBRUjBzdk8tTWdfalN6VkxTb2xyeHVSaTQwVWNlVjY2Yk1fb3lROXllVzVvR3gtX0R2MGZ3?oc=5",
+      "published_at": "2026-12-19T20:35:06Z",
+      "label": "background"
+    },
+    {
+      "id": "e30dc46299fadc498e26e548",
+      "title": "IDF plans Merkava ‘mothership’ for attack drones and robots - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ram80LXNGd2xTcV9ZT1FUT3ptZXUxZG9naEpBanRLU2dwc2lxVEc2bTY1RXh2SUNOamdMdzg4MVR4MTJUWlJBZFpYakxQVm9ObkdTOXBtRk9SQmNBU0pXTDZmTQ?oc=5",
+      "published_at": "2026-12-19T20:03:16Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "d1384a8f1664e24e8c34b8a9",
+      "title": "Manizha Bakhtari: Absence of Large-Scale Armed Conflict in Afghanistan Does Not Mean Lasting Peace - 8AM Media",
+      "source": "8AM Media",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUWlhMTdIeGZkSkFmUXJGQXhXSDU5emRWSXo1MXNta3VxdklBeXFsXzl5b2pINUt5bzd6cFhzeG9pYVlxVXcxcmszc19NcVF1Q1VEdzY0cnhkdEV6MWtrQzNiTjNRakZsWnVLalhtRElwSUZkRWcxYXFhMTBQVlZDWWdjNE9RV1FsZDV1Rl9wRVBIU1l5amRCNkdmcGgtUTRRekY2X1F2VndNOTNKSU5fLWVOZ2RYczVTT3c0UQ?oc=5",
+      "published_at": "2026-12-19T19:31:16Z",
+      "label": "background"
+    },
     {
       "id": "222dd2eb9841a325f5b34ab2",
       "title": "EU Condemns Russian Drone Attacks on Merchant Ships in Romanian Waters - Kurdistan24",
@@ -59,19 +107,19 @@
       "label": "threats_buildup"
     },
     {
+      "id": "c05062c05d556b2ba0fbb19e",
+      "title": "GMV Clears SRR for Saeta II Avionics Systems - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeG9ZTXdWOXhDR0ZIYjYzR0JES0hCbTYwa3NKcXBRUnNNUFJMMFF5bEVQUVdueEZyNjBzalV0XzhGOGNzTzNaNDFUNkpMcHR5cGxTV0g4MUNJRUNLeFBnRm4waFlIM1J3SGJWY3VibjZCeUhhV0tudXZTaXRKMnh5OXhwNTNvV21xWUZKUA?oc=5",
+      "published_at": "2026-12-19T18:08:36Z",
+      "label": "threats_buildup"
+    },
+    {
       "id": "3560fa5dc97840727784e127",
       "title": "Romania has accused Russia of launching drone strikes from Crimea against civilian vessels - Інтент",
       "source": "Інтент",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem9wVnVMa3FRQ01wODFld2ZCWHBUeVh3czJLbTAyc0tlNVEycUo2aERGeURDLUdCYk9fYkpTWXlFc0hZT0Y4dUFYUy1tNzlLRW5oWTdaenJVSkxUSjRzbGZTeFlNVkJkNFZOSU04cnZINnBEMVhoczN0U2wybFlRUDlUWHUteEczSDhCN3pWX0wyczlaelVIQk82WE5BemFvZHpfSllxRnJybEp2M1VtMEU4Yk5VV3ZUbzY2eE1KYVV2QnFwbWk0Yw?oc=5",
       "published_at": "2026-12-19T17:58:05Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "e067d4720e229e5636c7535f",
-      "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe - Fox News",
-      "source": "Fox News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVm5oVzRjaElEaUFmcWo1ZVhJWWhrVmcyYklDaDNnS1ExNmdLVWd4TDVxVFNNMVI0aVc3UGVQOXFPT0R6YnNQR2RxRUFtbk9CVU9jbTNYSC1nZHRRR1ExcWJJTGhqcG1ET3ltWDRTb3ltTDBLTmNoTDRNWl94R3N2bnA2LTlfRzNGRGtJV05iMVV2Wk5RWUtLVXYxSHU0WUlvdjhwZE5IcHNUT2FGRHc?oc=5",
-      "published_at": "2026-12-19T17:54:06Z",
       "label": "reported_fighting"
     },
     {
@@ -115,14 +163,6 @@
       "label": "background"
     },
     {
-      "id": "530479922869df45ce4e017e",
-      "title": "Ukrainian Defense Forces Strike Shahed Drone Base in Russia’s Krasnodar Krai — General Staff - uatv.ua",
-      "source": "uatv.ua",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmJrWTRtd2p3N2xTWEhUVFRIUFEzZWp3OWs2MlZDY3JlMHR0Y0prNlpYcWlJX1I4RnRsemg4SkFtakJwejIwX2RoQmxydWRsR050VWEwUENTOHFoYzZPQlpNUU1ybmtSNVc2TFlST09pZ3pHWWhOVG1IWTUtRkdjNzNwWjBCLWpwalRpTUNhTVJkY0M0dndhdExFcjZrRGw5MWR6Mnc5RVRSdDNCbkZR?oc=5",
-      "published_at": "2026-12-19T17:05:00Z",
-      "label": "reported_fighting"
-    },
-    {
       "id": "65cf877b2b6a2a00abd87847",
       "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea - The Batesville Daily Guard",
       "source": "The Batesville Daily Guard",
@@ -136,6 +176,14 @@
       "source": "Українська правда",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kcGw2T0FRZzRwelNSdzRfb2VRRzNVZWJiNm5VcGhoLUN0NnIxb1N1Um5NUTFaMUxycWltb3ZjVEdvMHRrOWgxd1hPbDVBZ1J0SGUtcUVZaG4wVkNMX3JveWpnQkfSAXBBVV95cUxQdGFwUGU0dTRWOTd0NHdYaWVDVVVzVjFqbWM4MlRDMktET3JmcDZ0Y1g1N1kyVFUyUUFsbVdkMFVyeGpKSnFWZ0tzNmZHWVFna09qVGM1N1NSOTFLZm81U1BNT3V2eHRGRXZscDRmR3Fx?oc=5",
       "published_at": "2026-12-19T16:38:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "32be4da9a8390e51fd13011d",
+      "title": "Black Sea alert: Three merchant ships hit by drones, Romania points finger at Russia - Nacionale",
+      "source": "Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeTNDMVA0NzkwWjV2QTZ5UkZGdXFoOVdMRWxBY1hha1YyZG04blJKOTdVcU9CYXdEZ2NnNU8zb2tTOFNOZ1RlZVFWVk9hRUtzQ3l5V19oei1CUVJ0Q21MdmlDbHZSQWJDVU1raHdhbjdSaWFqZ2Y4WDNnR2xUa0xpYk45dnc0UjhmbndrV2hFcHh6eDFweEliaWYzaUlfbmJxNkhJ?oc=5",
+      "published_at": "2026-12-19T16:28:02Z",
       "label": "reported_fighting"
     },
     {
@@ -155,14 +203,6 @@
       "label": "reported_fighting"
     },
     {
-      "id": "8407036b5cf9c7cce3433895",
-      "title": "Drone strike hits Panama-flagged oil tanker in Black Sea, two Indian seafarers evacuated to Romania - Telegraph India",
-      "source": "Telegraph India",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1Z1YzY1R3kxdkRmekFmdXpMZTVqd0dLcnktbXlKb2prdnp6Rmw3M3ViWkFMek44Rm1SeG9hMXY1aTgwdngwOFN2dFEyUS1tT3dYcmd5ckxYUEdCNEc0YlVtUzFqYkcxRWlIS3NaTk9UellZZmhOdXNKZm5kRmwtMUh0VWdmMEVHYk5pSW8xM1M5NW1JUG04Zjh5bW5fVmxIUy1QeDEzdktDWF9mMDcxeHVxSmdOOHliUVhlYmcyaFUwOXBqUHRaYk1tSTFmR2xHQU01V3dENkNreTVFbTBreNIB5gFBVV95cUxPTy13TTE1RklIZmlsQXBNMnpTc3RpR3hPa2pST3Q5VU5QMWd0VzZMV3FhMHV1VFZNTElfU1Npdnl0SE1sT25WZkM0ekRsMldYSW5COGszN1pqUVlJLVRLUHZGem54X2h4LWN6aXVmY3pjb0VXXzRDUk53MHhoYWlRek5WeFUzZ19LZG1kSUd3R2JKWHFSWDdSWXFWMWdMY0RzdlNEOTVKOXBkaEloekJSSEZ3ZElEaFhscGRON21fR2dFQjNKM05DdU5DcTB4UWpBdWlTRlNBSTJXRFc5SmFuZ0N6a2FQQQ?oc=5",
-      "published_at": "2026-12-19T16:10:59Z",
-      "label": "reported_fighting"
-    },
-    {
       "id": "8335f14d55d87f13588bc67d",
       "title": "Ukrainian forces strike drone base in Russia’s Kuban region - Ukrinform",
       "source": "Ukrinform",
@@ -177,14 +217,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTV80c3dIWWY2d0Q3OXRub29uMFhEVmhjQ2tnb0FtUDRrb0dYZXRuR1hFSVFONjE1MHhPaFVMYUtRcnN2YzNxNWJ5TlVPU1hLd2NpdkpsWFdrTlMyYUI2OURVWVh0WVFXbXJjOUNnRjA0VG9IN21fcktmUXBhdjFzOW5rREx1a0lESmROMHF3S3FFSnhWZUdQZTVxdzhSLS11ZlpDdWQxUktyM2NNajdNNUlQQVVpaFk?oc=5",
       "published_at": "2026-12-19T15:55:35Z",
       "label": "background"
-    },
-    {
-      "id": "f58665edb8f8737b0c346c1f",
-      "title": "Romanian president says Russia launched drones from Crimea in attack on three commercial vessels - Українська правда",
-      "source": "Українська правда",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0RkJTLVozcEM1bW5KNTA3RkRBck10U0RQSW9WcFRjVklzTVc3eUFySmlERFlFZ25CdVV2NmpaVlBzdGpmUTE4LU1FMXU4UHNmbE9MLTZ3a3lkbjhlTUFfOVl2THfSAXBBVV95cUxPa2tZZlNycnplUHlnakxqNUg0X2xMMUEwLU8yN2ZGU1RpYVhrM3F1Q3NEb2VVaTZjT3RDUllBakM2cDJQWl9sMzJ6eFVoS3dENVdrbURTNkozczh5WHdhcFl5NV9NSmtMSkFlZ3p1WW5n?oc=5",
-      "published_at": "2026-12-19T14:31:00Z",
-      "label": "reported_fighting"
     },
     {
       "id": "13e8e448c3ed774ed5eff36a",
@@ -203,11 +235,27 @@
       "label": "reported_fighting"
     },
     {
+      "id": "1cea869800f001a892d8e4bd",
+      "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
+      "published_at": "2026-12-19T14:12:24Z",
+      "label": "reported_fighting"
+    },
+    {
       "id": "2be726e6dad044834102fc49",
       "title": "Russia Attacks Mobile Air Defense Group in Zaporizhzhia With Auto-Homing Drone - Kyiv Post",
       "source": "Kyiv Post",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TY1VxdzJhZlJiaUktYUpJT0cxZkl2VHVPbnVib0FRNkoyV1ZQOGpBamh0MVRidHNlRUZ6RGVSdlI3TTNTMTNxSjM1MA?oc=5",
       "published_at": "2026-12-19T14:11:31Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "46cb8d57577df7d1cd1c9ba4",
+      "title": "Palestinian killed and several others injured in Israeli drone strike on Deir al-Balah - WAFA Agency",
+      "source": "WAFA Agency",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjU1ZkTU9XUjFUbWZqMzd4dGtWRGlFd0kxQkxnM21jUFcyTDVneVVObEdkdkNFZHFSOTNlTDJCVDJmdGpjZ2NQRjBRNU5fckFKaE04UlFYWQ?oc=5",
+      "published_at": "2026-12-19T14:09:50Z",
       "label": "reported_fighting"
     },
     {
@@ -224,54 +272,6 @@
       "source": "TRT World",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Gak1HYXJNVXY5WW5vc190YkJMME50U2xXa3JXRlFkcnhZeU13SWthb19qc283Um9feFlCQVAyenBRb1ZoWEhsSUJ5djlpbmUwM25UN3Fqb0Y?oc=5",
       "published_at": "2026-12-19T13:53:39Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "be6b36054453366f1f8a7ea8",
-      "title": "Romania accuses Russia over Black Sea drone attacks on ships - Arab News",
-      "source": "Arab News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFZBRDJnSGRXUUlxRjBFb3EwaXNPemU0WHlWcTN0V2ZSX2R4NjZ6ZUhOZDVFM0xjZjZQZEtZb3c1QkdKcXgzVGc2X1hTeXZtQlRzM3R2ZE1nTVNWSkVrRHFLQ0NUNjJlWkJFZ2lpek11dmsxVEpUaUJjdjAwQXVIcktKOVpXNXhQN3ZCU1RTLU1FUm9uY05taGIyVEpIUVBR?oc=5",
-      "published_at": "2026-12-19T13:37:24Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "bafed5613a3cccc2f3098d2d",
-      "title": "Romania condemns drone attacks on three ships in the Black Sea - Yahoo",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3FtX3NqbWtfdGVPTllIRmo3eVVpQmpScjdwalliNUdKNk55bHJveXFGNWZqd2x3azM0RFY5RDgxSUlObi1EaEhHTDBXZDF0TGR2QlV5elByR29yX2ppYm9UN01ZNFdBTU1nWm5LY24zRUc5YVd0RkNPRUk0dWpJS08tVV9BVlpKNW5yMEZBSHFzZlJ1Q29hYw?oc=5",
-      "published_at": "2026-12-19T13:33:21Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "ced7bb3d1005d071cb8e9763",
-      "title": "Russian drone attack on community in Mykolaiv region injures two and damages several shops - Ukrinform",
-      "source": "Ukrinform",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM3NLSGdJcjc5YnJoaExSSTZucFR3V0hLUGFPSTVqbHo0Q1F3STBhU0ZlU2tZdkhleHBkbHRxeHRFRnJYLVJjUDVqWC1Xai1xenlWT0h2bjNtYUlGRktvYndpM0wyZ2h2ZGlLb0NSY2EzMDRHc3k2S1RnRmpabjVYOXl5RDNKemRfLU9kVG5rWG95MU1Na0V4dTg4dGZnc1dYS1F6QnRZaEVVVW84bklLaC1vZHJzaGNnZnoxZ0QtYmpONmYwMEpnVy1tSks5bUcwVmJqU0J4Z9IB3AFBVV95cUxQVFhnWTBMWjh0R3R0S293QzhOT3JzUm45Z1BBTjJFVF8yREZ4cjVRWXMzZkxla0NrS2tReERxaE1RRlc4emZDWDNTYWk5OHNpV1lqLTdLaDR1bW9LSEVJa2lsYWZteXQ4YkRwR1dtZmJsLXBzcDBndHpXZTF6Zm1xSmlGSzJfMUhic0M1TTNmTjNQWFA3WHk4YndHSDRPZHl6R0RFdGlURC1teXJxY2g2VVZpbjhPdlM2R3NITzV5TGJ2LVFJdDZuU3NDMVJtaWZFb0U2ZnBWU0p6ci1L?oc=5",
-      "published_at": "2026-12-19T13:29:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "96439912084742b740e58180",
-      "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWlIaVAxX2x4TElQbnhHTnd6V0tVampsUVNVQWhzZlh0RkdEUzA5cDFaTW1TWHRHREoxUlZEXy04SzYxSjI4YzhUa1NZcGt5RWJBc1U0d2FrYlU5OVM3c0MwRHRMYXFqRUh3WWQxdDJtZjBRaXRuSFFYMFJjVmJ0TUQtUHgyaUhBTHZ4M0JCVkxZb0ZWNlliOVA3Yy0ydjRUREZxaFRFVHd3UnFH0gGyAUFVX3lxTE8xbmFsR1BrQzV6NDhpWjZDQWY3blJyVzhQUU9Ba2t4am9VV3k3MXVFSHBKWDk4UWh4b1BtYU5OX3RUTlRmWnJtYWVKUVFtWVh6MzhWdTFJV2tDVWJYUkZwU0hVREgtSFZaRXp6Uk00bk12V194OUVmamVHWjZQakswRmVFZ3J4WDVPUXY3RXVPN2tzMFFXRUVrVHNDXzVDTkFrTUFyV0VORHZkTzZMTkFMeWc?oc=5",
-      "published_at": "2026-12-19T13:27:04Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "33eb1594b194e98f9d8b0497",
-      "title": "Finland's defence ministry says Israeli ATMOS was only system to meet navy's coastal artillery needs - Defence Industry Europe",
-      "source": "Defence Industry Europe",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUDlWeGthSnJFTS1hUDZiSTZjMndTQ3lfLW0tdE9DQ2MxaUxoUXlpNGFfV1h3eHNXTS1HLTZra09mbV9lQzFFSG55aGFDdmpSM1NUVE9qckQ3NFFMZWdDb0xYbXZRbjRkRXoyR1pXdmp3emhWVFpzeC1WVzVuXzdDWll2bG0wcHY4MW1nSEVkVE1ZYWZZQ3FSQmJMZ1ZZMVNuVWRNYmlRMlkwTVZReHhtM1NHd1ROaXdKLWhzRFV3eVhuQ2V5VEE?oc=5",
-      "published_at": "2026-12-19T13:20:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "f55f26e0b5a9daed692a018a",
-      "title": "Bodies of 2 people recovered after Israeli strike in southern Lebanon - Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONS1DNUxaU3hOZ1lhVTcwancxNEd2QlkzUXFwbjB4Y0w4TGIyVFoxbFA4Tl9EbVJkQ1Y1QU9wZWkxQ3gtX00yY2oxQW83eTZUREdWRHZwUnB4SWtZdFNrZ3dyTGI3aDMtSHFtd2xCNDZHUlA2c3ZKTGU4MTAxMUR1SHlUSnVvM1FZblgxRjFXajBiMVJ0Q1lPSVUwNDRQbDlOMEZGRkp4aDh5SUk5UVI0?oc=5",
-      "published_at": "2026-12-19T13:09:00Z",
       "label": "reported_fighting"
     }
   ],

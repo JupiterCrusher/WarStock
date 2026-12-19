@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T23:59:02.802048Z",
+  "timestamp": "2026-12-19T03:59:19.299461Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -15,25 +15,89 @@
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 102
+      "items": 100
     }
   ],
-  "archive_count": 3510,
+  "archive_count": 3523,
   "window_hours": 24,
-  "story_count": 78,
+  "story_count": 74,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 23,
-    "threats_buildup": 25,
+    "background": 20,
+    "threats_buildup": 24,
     "reported_fighting": 30
   },
   "class_shares": {
-    "background": 0.2949,
-    "threats_buildup": 0.3205,
-    "reported_fighting": 0.3846
+    "background": 0.2703,
+    "threats_buildup": 0.3243,
+    "reported_fighting": 0.4054
   },
   "articles": [
+    {
+      "id": "22ecc456888d5e4069eb5d8e",
+      "title": "Zelensky Presses Washington for Weapons as Ukraine Faces Air Defense Shortages - Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHQVBtMlBwcnFDaGJlcTVER1BmX2JpaTZCY3hVWFdweXp5Z1ZVODVrc1pqaEJTNS01MEFUYlQwejJsZ3ZxSkQtREVFQQ?oc=5",
+      "published_at": "2026-12-19T02:41:09Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "4d14407ccb4ae0da3feb429e",
+      "title": "Ukraine News Today: Breaking Updates & Live Coverage - December 19, 2026 from Kyiv Post - Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpa19fUmt3R2tLR3lXRERuWmlfaVdXVVFva0FvRUN1bDRqdjhsSk1WSVVyYm52S21wNzJ3YjVzNzRXYU9jZ3luRWE4NXU2UQ?oc=5",
+      "published_at": "2026-12-19T02:23:16Z",
+      "label": "background"
+    },
+    {
+      "id": "3027e8601b7ac3fa2b8e11f4",
+      "title": "Israeli Army Kills Five Palestinians, Including Two Children, in Gaza - - IMEMC News",
+      "source": "- IMEMC News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM2JvLV9yZER1N1p4NXY0eThXSUF6NXBtZHJIUXQzbmVnTlBCenRTQ3E1NnlqOUxCd3U0Zkd4VXI0eGQ3RUtjdENfdF8wYVlmcVVuS01vcVkzWE5QczNBM21lWWNwb0RqdEprTS1NWTNMTmZRNEg0X1BkOUdtWk9TYTFFeGoxTTktcFNyRUVNTGh1RFBaR1NUR2xnNGc?oc=5",
+      "published_at": "2026-12-19T02:04:50Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "650436de90a7bce96d543479",
+      "title": "Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVEF0bFFGS1c1NXZnLU03Wk41NUlTaldlVHdXWFhoZngtZ1pxUWYwZmJrZWlpdVJJM2hkaVJzVW9Md1RhTmZPZlBmWE5zY01XY1JXdkJwU2REYWowREp3cWxXQzNFemJISDdpbmM2b2hONzFYZnVOLWowMFJOeHJjMTAyckFTSDJKV24xcGhHa2FjTDk5OW9TZ0dmU05NeWhzcktfYzlMQQ?oc=5",
+      "published_at": "2026-12-19T01:00:38Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "7fbec86f2be832deaa86b48e",
+      "title": "Drones strike 3 ships off Romania's Black Sea coast - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbERPRlJiaV83dHA5ZW9XZTNYY1NRVlE2ZWRUSWJKdTFsUWtUZ0d6MzZkblo5S1MzSS1jQTJtU01HOGtRbTE4aTJBak5FN0ZRaDZCRGlaSlRqV3c1Z096WmJ0czVwMko3YkdwQXNBb0FCOWR4M3dKMHRicldfdkpqNV9IeS1LZw?oc=5",
+      "published_at": "2026-12-19T00:18:07Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "977700fee640a7b5a78b6f5b",
+      "title": "Major Russian Oil Refinery Ablaze After Reported Drone Strike - Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WanVVWmxZdjFBTkc4T2o1LS1LRjhucW1GcUY0R1BMRjlZeXNyMGM5WFFaNlN2QVRlWTIyRTRDbnBnYmpYYlYzN1MyMA?oc=5",
+      "published_at": "2026-12-19T00:08:31Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "dda7d64d0bbe96570e4c5c98",
+      "title": "The World’s 10 Largest Defense Companies: SIPRI Top 100 Ranking by 2025 Arms Revenue - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPejg2alJxVHRrV3kwdC1WSnB5RksydUViR3hab05YQWdwaFBVd1k5NTRicTU2SEVfcFJxUTZfNXFQS0xxZDFSUExfeVRwY2hBUFVMQVZhUXR6bzJKeXNBYkNtOXhNZ1JWVEVrbEc2Unk4UWJpd3ZYcGF2LTZnOTE0MGJQbW93dw?oc=5",
+      "published_at": "2026-12-18T22:40:00Z",
+      "label": "background"
+    },
+    {
+      "id": "00a94d5e6a0622f1f26049b8",
+      "title": "Ukraine Strikes Russian Refinery Supplying Fuel to Forces in Temporarily Occupied Crimea - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUmFsM0UwRjFIZXRhU1JRV3ZkSkVrRHI2bWIwRG1TVHlVTVg3WUtNOXdaTTR5Y1ZRdkpSbXZBdlc5X0xlSkR2c0lzVzQtVWhiSUJTekl0WFgtX2pGU0hCRTNvQ1MwOUJOMkhWYWJpZVhfeXVTLUp4a3FKZ0tTdk5tTzRFU3F2S1EyRjJvd0RzLTBJVmphWDZrTG8xdjBXUWhWWlV6eFYxZU5HQXlOU2pSN0lmbk9KMWY4eTJiMUtRTGNjcXQ4R1N6a0VCWE5kZktE?oc=5",
+      "published_at": "2026-12-18T22:01:37Z",
+      "label": "reported_fighting"
+    },
     {
       "id": "fc2588f093272b515c1959a7",
       "title": "How Can the US Military Protect Guam from ‘Guam Killer’ Missiles? This Aerospace Firm Is Thinking About It - The National Interest",
@@ -41,6 +105,14 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc05QWG9xbEFGN2N4ZzhuOU9tbDl6NnF4WFlfaVM4TDJ0eVZEMURmMmpZTTd0cTlEeWRLV3BqUlUzWDdhQVZJT0VETGVtQUdXclNhY0xFeGxySG1vVmRHYmRDU3UyQV9MU29KbGdEVEZqbVY1M1lQY1BrM0xhZVdRTmIxcDVUelRNUzNOWHVsYk44di1uYmk1MHJUTVVtcTJrenI2YXg5UlZhUGhzLUI4Yw?oc=5",
       "published_at": "2026-12-18T21:32:55Z",
       "label": "background"
+    },
+    {
+      "id": "77461ad2b413fb602fca0be9",
+      "title": "Ukraine reportedly strikes Russia's Ilsky oil refinery - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUdtLTdiRkt4eDBvczZweXp1QzFNR1cyQmdMcEpUSWFTWDk5SDNvSzlTVU9SVzdsNnN0dzJXS3hBNHQyMjdfVXJLdVQtZEtOM1Bxc1NaOVp3NGN6T2RET2lWSW5WY0tMT3dDdEIwLWxFTy1hd1ZwcTFaM2ZVczVIdFFUbzRYODZhR2c?oc=5",
+      "published_at": "2026-12-18T21:05:14Z",
+      "label": "reported_fighting"
     },
     {
       "id": "6483c72baa008887219bbc41",
@@ -75,11 +147,11 @@
       "label": "background"
     },
     {
-      "id": "7ff8bfec7b63361049590c93",
-      "title": "China Is Breaking Russia's Grip on Central Asia's Arms Market - Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkltLWs5SUNJdUQtbjhfcTJTQ1phSnUzRmh1MDE1UURWaWgyT0NXdHJiemhGLUd4bXN3Nng0YkVuZXlDaGc0Y0N5bTZjYjZ0S3c2X0lBLWdLSi05b0piR1RLRXo4VTk5Yk9vMjdrZkY5bmRkbmJydUdiZnl6OTh5RnlXVzJ0T096MjBudHVOWXphU194LXQ3OF93R2pRNlVMcnJRTtIBqgFBVV95cUxPM1F6bVlsRVh6OW1qS2ZwOFdJSjljeF9TMzh1TnN2XzI3Y1JOVzlTdE10V2JDN0FfRlBOVWh2TGNjN25lQ2hZa25xcjB4U0tPSUw0S3ZFNHN4MDdQMjh5ZkNtTlBmVHFFQ0piaHl1RVFQdmpDTGZ4MGtKd0QwcS1rcVlwX0RPcFFNQ0lkSnVOZUNMZi1qeW4xeXFlakxrd0VaOGdVU2lDa3Z2dw?oc=5",
-      "published_at": "2026-12-18T19:00:00Z",
+      "id": "f451b5d6872cabdf71f35943",
+      "title": "Missile Defense Lessons From the Iran War for the Pacific Theater - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN1Z4OUtBLXFXMXhBbjdiRVlnRXFVNWlBNWxxZTRMM0g2cFNsS0lDUVlRbG1zZVRTVnY1RHdrQlZaVHFrUDROaHI2Y2NMY0doTUx2akdQaEtId2R1ajFqVHpGdExrSUJmTnhTR241bXBMVGc4dzQ5Ym0zVnB0TXk4XzdZekM3RTFlMUpYYVJWZVFNVUVaZHZMMEhnXzdzYUk?oc=5",
+      "published_at": "2026-12-18T18:54:36Z",
       "label": "background"
     },
     {
@@ -171,11 +243,19 @@
       "label": "threats_buildup"
     },
     {
-      "id": "baf25ff357c4c912d0407928",
-      "title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help. - Breaking Defense",
-      "source": "Breaking Defense",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc3M2ZU03b29hZlJfRUluaUhaRmd2bkFiZ3BLaWl2a3E2V2VaNFlWOExXa3FoaGFtUEdDMmJfYVJ5VjhUc2JkNThHZk9HMFZVdFdnd0h6VVRtb2dpY2lLM3NWSDU1cGlnc0R2TWNLb3pRTnl4bVhEaEpoRm9YaFB6NGpGeVNlS09LTi15aGFicHlVWVJoeG5HY2dYR3N1NjNKanhRSV9IVWF0d0lz?oc=5",
-      "published_at": "2026-12-18T15:13:58Z",
+      "id": "7e8c3bb2ae00211ca177ecde",
+      "title": "What Is an Integrated Air Defense System (IADS)? - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ycHJTT0NIai1yVWhpVWZYeW1mb09ReEpMYy1UNjRId1JrbFhsVUo3ZS1lUGcxR3dYY1Z3dURaMHJSLUVnQWUzTmJhOVY5bnRQUkhDV0dsMGU3azlmNGFnMWpuYnpyWWRUTUVGdXFVR0R6YjVTMUE?oc=5",
+      "published_at": "2026-12-18T15:20:00Z",
+      "label": "background"
+    },
+    {
+      "id": "b37a5facfd1125069f929d41",
+      "title": "Denmark to acquire additional SAMP/T air defence systems - Nordic Defence Sector",
+      "source": "Nordic Defence Sector",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMWFacHNHb25qenBWNTFLWjJxaFBKbFpXVHNLUnhFQzdYNjB0VkZnZXN3cC1VWlk5STd1MGp0Skx5OWlMcVRDYlhpckJDcktlSDdzUkpEVGlwZUw5YjVtSGVVTjFMNFo2SUhrdjIzZEVPd1RhRkpDZjQwNmIwVG9Iaks5aWlEemI4b24ya3VwUHByc1pTZE43MjBnMlJNYzcwLUZNNWQ5UGlHM0ZnY0hRemczVXN0Zw?oc=5",
+      "published_at": "2026-12-18T15:09:14Z",
       "label": "background"
     },
     {
@@ -193,86 +273,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFI3dVFnM3VfREJLek1MVHc2bGVlVFFDY0xIN3BqSUJvOHVFTjYtald4dzJocEVzelRUcmRYMWVMVHdudDhadFE4OGkySGMwdU5uY2RycE9LcGMxRTJFZG5vLVdIa292eFR3ZHlPWEdOUDQ5cURTcFR0ZWlUejNfUFlWT0R2Mk1GUDRiMUl1LTJ0RXEtUXhJdldBcmU5czJ2ZHJwOFYwcDlJZmvSAbABQVVfeXFMTmM0ekdrVVAta21STGpKUHFuTkhFdE1fWDFXeWFnZjJ0OHBHeTEyRkRDdWtfWTJmUHEydkgyRWVpUzhrX255NFRnQ1ZPUm1yQ2twbVNqYks2c2xMb0toRzM5bTVZWmVmLVZsNmIxU19tVWdjRURfSzV0NUwyaTJOR180SGhhWG05LWg2djFrTkF4aFVYbjlzT21ERnRmTnluM0p1UFdvN1RfazdPSldaVlE?oc=5",
       "published_at": "2026-12-18T14:53:00Z",
       "label": "reported_fighting"
-    },
-    {
-      "id": "d1d30cb6fda3f03053458b67",
-      "title": "Russian drone strike destroys wooden Cossack-style church on Ukraine’s Khortytsia Island - Hromadske",
-      "source": "Hromadske",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ1czTGd0a2V3a0F4NUNQeFFta0REaHRUQTZBLUcxYzJNVDQxTERYNFU3MDZYQ2FaQVVENU5WclFpWUphcm9WWDZiTXQwTmx6ZjNCNURZSnIxTWp0UzQwd3Z4aXc4X3ZoTlkzS2l4WVNTaEc5Y2Vwd0FPM1pIb3BLand2cmE5amJWRE9ZUC1IQmRnRXV3bTg3UnNXSDNndGJUTmpFMk1LdlJ4cEpGa1l6eXhzeHF4UHZVNnFtTE9QRdIBxAFBVV95cUxPa3NMYmRtZmZEUEhMdXF1dGVhMHhqUkdsUm9MckQwcDNPWFkweDk5dWFvdzE2emlueVVjbkZLUlBCRU5jRDlhS2gzNE5ZZlZWNnFfLXFDcUJwbF9WN3c3ZHpvOXVXeDk4R2p2cEhSWFA4MUpOcHJySmhUZ2tRd21HSW5vSUNfcFZFSFV2c0ttcGVJTWJHWmtCY2JvSFBZZUNvSFBOd0xhTmItMFF1N01PemRLc1lIajZYXzAyQ0xkekhZUGxN?oc=5",
-      "published_at": "2026-12-18T14:53:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "b62a26058ce8c962bbdd2595",
-      "title": "Russian Drone Burns Down Historic Church on Khortytsia Island in Zaporizhzhia - UNITED24 Media",
-      "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR0FHQ1J4VU9WNVl0NTBXZTNYU1VhVkVVWW1lTjN3WHhlTXQzWjVOeEJWUDBRc2o2MHhnUkVqVkhlN1V4a3NMdzk0aVpEZWMzME5VV21jdEhHRnpnVUs3VjJHOGUybXJxRWVleUl1b1JfZm9Cc0VJeFM3eWFGOWd2V3pZeEprWGliU3hpaEtocXMyQXhpeENMNTFvU2FKS2lBSzZxVlgwNWtCSl9BdFBSVXF2WkhVTnFENWNJdXRDRlRYUQ?oc=5",
-      "published_at": "2026-12-18T14:44:38Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "47608653333c1393391cf081",
-      "title": "A wild November for Russia’s war machine - Ukrinform",
-      "source": "Ukrinform",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS2dZT1dFWnZRWm9UUDRvSjYyM0tDT1pGdTEzV3FvVjk0LUF5eFFzTHAzeHB5ZEJpeGRVbUg5UkZsSVJmWmlJMXdzU0czNlNRcHZQRzFvVGpZTmtYWm1fTnpUOVAtcnA4T3pmRHYwZkNrREZ0ZjlTbVpkUU0xQUZJNjh5Y0hzTE1HcEhOMkZOeGdoMFnSAZgBQVVfeXFMTXF0THlRWmQyeHRoZnNLekozRlpCdW5Tb09HOWNfdU5WQzVLNnVGNmJUNm91MXRLUFBvX2g0YlhoM0JKRHJlenZONFJGRUN4Wkp4aVlmMHRCaE81ODhvT2FremdiVVJsaVpXNnBKOWdPbnhtc0pxVE5vbFVZMmo1RWNCY2ZJd1VGZFFDZzdtY0NhLV9kbUZSbzI?oc=5",
-      "published_at": "2026-12-18T14:35:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "0f36a860e314f2fd6e6127ac",
-      "title": "Ukraine Strikes Russia’s Seshcha Military Airfield Hosting Il-76 and An-124 Transport Aircraft - UNITED24 Media",
-      "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOGc4SWxkU2VUN3dnOHlUSlROaHQtTHdtZWc1Y1VXVm4yM0s2VlU0di1WbnZyRmdDbWVKeVlyYmV3N3ZGbGZYdmJxckZuSWdzU2FyWUJhM2JhZFlBX2VVbDNLR1hNZ0JVQTF6bTdYd0V5eTV1N0p6SVJJUExHRmVybWRjMW96c3E3X0V4RWVBSDh2cU1rYXROYlFFTWNnVHUzcG1ERWpyd01oeDVNMFJuTWpIdTd6TEM3RlpneThLak80Mnc0Vm9sS2VPT2taS05SWjJGQXM2VQ?oc=5",
-      "published_at": "2026-12-18T14:33:51Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "e180afd72a699b2a43facee9",
-      "title": "Six Killed in Donetsk Drone Strikes, Moscow-Installed Leader Says — What Is Confirmed and What Isn't - Latin Times",
-      "source": "Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWllnUUh6d2gtYUw1WHZCc192bWxkZkEwaV9qRmM3cFp0N1RnWHJGUEh5dUxienpHVFViZXdsbHVkVE1FdjVYXzZhNGo1S3lxazZZNXNwekdoMGt5LUFUWmF5N0RGLTFYWU9nczc5aHNCR3hsbTJqd0VINnRvQ2V1X1lvY3Z5X3RYTnF3?oc=5",
-      "published_at": "2026-12-18T14:18:53Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "84a177c853db9bdd9b04b600",
-      "title": "Denmark to buy €1B air defense systems and work with France - Latest news from Azerbaijan",
-      "source": "Latest news from Azerbaijan",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbjJwcUd4dnUyWWtJVC1PODZUQnVRREt1U0FnbFpaaUxGOTRDbnNPZXdLV3J4T0o1d1JuaGVCdWhxS1FtUmV3QkJPWUNIR2JXZVI5SUdmbk1SZWZsaUgxYXp1MEpNajliODFiRl94QTdiMEtWMVpXeG92eWUzSkdRQW1sMk96QQ?oc=5",
-      "published_at": "2026-12-18T13:59:06Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "cbdbd8bfee3369143eae1f06",
-      "title": "Ukraine’s Drone Campaign Pushes Russian Oil Refining to Post-Soviet Lows - Kyiv Post",
-      "source": "Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xcE53bmpGRDhNQUxWbHZRaGV6SUlNOGgyVVV5blI2RFNXSnZCQ0ZKRm0zZEhDSVBVVVZISjhkREZITU1KZ09yUEtjUQ?oc=5",
-      "published_at": "2026-12-18T13:51:38Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "904abb2279a533602d42bc22",
-      "title": "News | RTX's Raytheon awards GM Defense contract for Tomahawk components - RTX Corporation",
-      "source": "RTX Corporation",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWkh1cHFFRWR2TUt0SkNiU3RiOFFmMmtaUldsYUtUS2VMX0lYalcteG5EbGx3dDR2YmxMc0RjZEplUUVmU28tS213M0I2eXpnLUJ4MjVnX0txSnV3SjU1dVZnVGFZd1g2aHJGajZMU2ZnYnp6cFM4WElyeV9tbS0zb0swNWJRSnFjSFdaMWR4aU1uWlZjQ3JKSGNzcmVGazIySDA4ZWxQbTRsdzZnalJ1UUpR?oc=5",
-      "published_at": "2026-12-18T13:20:16Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "5f7d8f9ca5b13a258aba1456",
-      "title": "#Video_News :- #HRW confirms 14 civilians killed in #Rama drone strike, calls for war-crime investigation watch - Facebook",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUDNCX1d1bFJvVW9UVm5wcVYtSVZEN1RlUVU5N0VGSDhuVFpLU0loWjkxVmZNcnlJT3REa19qVGVueV9FdmhZeE1HZlNCUGVTS1FNWU80bnV0QWVDYkVjWDJYb3U0YXBQRDU5Y1lfZ3Z2RUwyQ3lxODhCVHduV2tWOGY3N3g0a0o3MkpISldPX2dFSjQ4ekpHOTVOT1VFU25BTExLcnZuczhnaVhpYTJWUUdaYnRYSzBlTWJOU0hFMVNuenEzUEdyaDZLLU1pUFloT2dOdVJMTF92MXZjSmxQNw?oc=5",
-      "published_at": "2026-12-18T13:14:24Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "ff92ed0953132f22099e72dd",
-      "title": "Denmark to buy additional air defense systems, eyes missile production with France - Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUi1OWWpaYjFlazZSNFRKT1Z6V3E5eDVMcVBUdERFa1VOcml1WWJqT2I2cVNwQWdxUWdjMkNITmZzN1lNRmtoU0FYMnVsVUV4N3RLdGpQNUdHMURJaVhkbTdvRGg3R0czTC1qazFxek5PZnk3Y1hQTUlpQjR3RjlhdmRnUUxmLU1fOW1ZOU5falg2MXpkYnd5VlFKWUxqekkzNFBvbmxxeXd5clpJSzZXcWUwMHhZQXlF?oc=5",
-      "published_at": "2026-12-18T13:11:42Z",
-      "label": "threats_buildup"
     }
   ],
   "test_macro_f1": 0.6219205630970337

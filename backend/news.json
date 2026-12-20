@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T07:19:33.603090Z",
+  "timestamp": "2026-12-20T13:55:15.244017Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -18,261 +18,261 @@
       "items": 92
     }
   ],
-  "archive_count": 3652,
+  "archive_count": 3699,
   "window_hours": 24,
-  "story_count": 58,
+  "story_count": 68,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 12,
-    "threats_buildup": 8,
-    "reported_fighting": 38
+    "background": 9,
+    "threats_buildup": 11,
+    "reported_fighting": 48
   },
   "class_shares": {
-    "background": 0.2069,
-    "threats_buildup": 0.1379,
-    "reported_fighting": 0.6552
+    "background": 0.1324,
+    "threats_buildup": 0.1618,
+    "reported_fighting": 0.7059
   },
   "articles": [
     {
-      "id": "adeaec4492b295bf101048ad",
-      "title": "Sudan army drone strike on refugee camp kills 13: rights group - Arab News",
-      "source": "Arab News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUlhdk8tbmh3S2cxN2h6dU9EN0hrZGhOYVpiTG5uc2J6VVpmZEt3Sk9sSWhDM2RWMktwb0EtRU1GZGJoSWs2a1VVeU5BU1RBcy1LQlpkU3h5cE1JeU00M0pMWUI3ODhMTjduVC02N2VhbE5zR3V2TEYyNzJuYVRsTlBVekhodUFIYkxxUHl1ZjAzd2ZfWjROck14UkplbXZBTjk2LTN1dmVXQQ?oc=5",
-      "published_at": "2026-12-20T07:16:32Z",
+      "id": "ef17d202d2fa06ad805a28e4",
+      "title": "Russian attacks kill 4 in Ukraine while Kyiv struck Kerch Bridge for second time - New York Post",
+      "source": "New York Post",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdk8xbGVaOU9Xb3JZT0J0dEFZS0xXTkhrNm1pY1diRnR4UjRHS1RYSnl5YTRwZWk2TXk3cXdKZlRXS1NMUTZYTEU1MDZLaXl0WnF3ZlBoNXJtQW5uYm9HNC1oZzRfTks1ZWJPZjBuRlAtM2E3Qy1oMmNOZ1BRQ0h2YUtGbGt5bmRfZ1FHclBoaHhNWHFGcTNrS0lSTWEtNzVWZF9ET2NoM2VDejI0WnpFSDZaV20xT2k2T2lKdVV4UQ?oc=5",
+      "published_at": "2026-12-20T13:47:00Z",
       "label": "reported_fighting"
     },
     {
-      "id": "b0168164d9e549b652039152",
-      "title": "Houthi drone attacks Jeddah LPG firm - Arab News",
-      "source": "Arab News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMTRJZVhyaDdWSDJYYUFSSl9YZDZWU3MwLURqTjhIcm9OcDJrSDc3QjM5M1pockdRcDZNbDBreTVvVDZ3WGdiM0gwUzlfR0xZQ3pGbEhSdDhnb0Q0SGdWcE5pODFNNjBtWURzTTdRdlVhQ0xEMDBrUmVTb241Sng4T2JWeWQ3WkduYXc?oc=5",
-      "published_at": "2026-12-20T07:07:27Z",
+      "id": "7a38a9a480bcdd620178d893",
+      "title": "Drone strikes on Sudan displacement camp reportedly kill dozens: UN - Bangladesh Sangbad Sangstha (BSS)",
+      "source": "Bangladesh Sangbad Sangstha (BSS)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IRFAyWndpM0pRaG9NSTNFM1RzQlRReGR2ZzRDQjk3akwybmV4Qi12SmR3RDBJLVZReWdkMFF2dUNONklSWXJNd3dab2RtWWFpM2p3dHA2Zw?oc=5",
+      "published_at": "2026-12-20T13:42:36Z",
       "label": "reported_fighting"
     },
     {
-      "id": "c8a74cef6716274285670743",
-      "title": "Explosions rock occupied Crimea as drone attack targets Kerch Bridge - The New Voice of Ukraine",
-      "source": "The New Voice of Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1Nuc1VWQW9pVUI2azNsLTgzZm03T1BFZjVGWFV2X3E5LS1hcFlZd09tZ1AzR2ZfYUxIMXZfSHZOZ2RweVFFSDF6RTItd1QtcXJ5SjJYdGYyeDFEb1ZLblhLMEtvUXB3UTYtTzhWeFdNdUd6TGY5UW54b0Zwd3VoVXBlVXIxdXZ2NWxqR1FCVDVrcDdDRmVvc3dlMDNIR2k3VFM0U25HdWQ1RkZWTVRMRG9GYjnSAbABQVVfeXFMUG8wZWhYTDBZb1M5dVRHMV9kWndxSmZuamlfQ0JueEFDWnpjb2RyWlJYX2pWSFgxY1NtM1FvM3ZYZnlDU19YWWpyZ1I3UEdkS2UwTjhWT2l5a18wOEYtV3JUbmVEVzc2WjVUeWFuQjc4V2R1MXliR01EdUZIdUVNeFJoZmRnenMwandpb0U1QTdsQlhzYVR0VjQwQTQ4Nm5jVnUyT3NfcUtVLUE2NUJZSUQ?oc=5",
-      "published_at": "2026-12-20T06:12:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "a925ccc63258a7b0cabc9c35",
-      "title": "What Is OMTAS? Roketsan Anti-Tank Missile Explained - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbTVMamVteTQ1bVBqLXFXZGVKb1U5aE1BVUxpdGVBT3d5T3hDMlpsS2I2aEtPZWNTcDlHd2laYXE5RlNJX1JTdUxaUzJudjFiNmVHajdMU3V6Z2RJMG1ZTmZYNUdoWlU?oc=5",
-      "published_at": "2026-12-20T05:30:00Z",
-      "label": "background"
-    },
-    {
-      "id": "2db1c26264e89b62daad15a1",
-      "title": "Turkey Tells Parliament It Wants to Get Rid of Russian S-400 Systems - The Defense Post",
+      "id": "dfe6f0d36ce0614fc471225c",
+      "title": "Ukraine Flight-Tests Fiber-Optic Strike Drones Against Required Specs - The Defense Post",
       "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnF0OWRYQ2Jrd1NrenBVM1VUeHJOQXlkempNRG9LUXItQXVOZ2szYVBZSEQxNHpFc1k3R3FDZm1NLTBzV3VnbWdWWVd2bnhhRk80UU4zd0xMQ1lERXZrZXBjREZTeF9XaXB1eEkxZ3QwNHZCa3ZHNEtEaGR0OTFwdUNWTUpJLXB3N3AyR09DZ2xxeXVWNGRCRjBhS1RUdDVhV1BtMVVUcVhxd1k?oc=5",
-      "published_at": "2026-12-20T04:40:02Z",
-      "label": "background"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZXEwMFpranNDbnJZUXhOUFBBOFpyNmRzY1ZsZWpZWkxBd0Fxd1RNRUh2d0VlOGRSOEZIRHZpNE11TjNHb3p5M1dubHpuSHFIRkF3Mi1ITmFhVGdxeURycmVRRGZVeF9zWXpSSXpyenNQdjJZMnpTcHhNcm05anItWjJweTlzY1Axeml0UXczR2tNM3BJZDdqZE94ZWJjaGhiOWFLQlVWaS1Ialo0?oc=5",
+      "published_at": "2026-12-20T13:08:02Z",
+      "label": "reported_fighting"
     },
     {
-      "id": "ef12f276a2a025c3106c0688",
-      "title": "Denmark to Spend 8 Billion Kroner on Franco-Italian SAMP/T Air Defense, Eyes Missile Production With France - Latin Times",
-      "source": "Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MZjdPU00wcHJvam9jOVhpY3g2OXRRTk02UFVoenJuT0xLMkZBeWhkX0ZYaHdDcmtlenJfUC12QklWRjcwdTRtVWRqb3ZYalNfMEIyS0lfRGJBakJXVFV4RUFjcXkxT041VUhKV18xWU1oUFpSd2lRRg?oc=5",
-      "published_at": "2026-12-20T03:56:50Z",
+      "id": "198b290e1e3997337f85551f",
+      "title": "Denmark Expands SAMP/T NG Air Defense Procurement - Israel Defense",
+      "source": "Israel Defense",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByMWRfdVd2QzdTTlNsVUJZRmh5bWNJcXphV25NUHNTcFBHRG5SVENUTXFhUXlISjQzT2JTT2tWckdWeDVLb3NmNm50MXppb1RjMzNPRVRVcXY?oc=5",
+      "published_at": "2026-12-20T13:02:35Z",
       "label": "threats_buildup"
     },
     {
-      "id": "e4cf56ac75d78999c5dd1a02",
-      "title": "Israel kills 9 Palestinians, including girl, in its attacks on Gaza - TRT World",
-      "source": "TRT World",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80RklmYW9KOG5WRlRKa015NlBaR1FlbV84WnA2MV9iekVQV0hzY183RGp6T2o1VnpLb1pvNnF6OTBsa01LMlBCbUltTTRLZDBWOTNCVjE0Wk8?oc=5",
-      "published_at": "2026-12-20T02:47:10Z",
+      "id": "dc45b3a60e921afb26a0c546",
+      "title": "Russian forces attack Kyiv this morning, injuring one person - The New Voice of Ukraine",
+      "source": "The New Voice of Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ0ZDb0V2OGlIOEVoMXRUaWRFVVpPMmNIQnI3eEdyUmZQajl0Mk0tQVV5T1AyUVZTcDJEQllRUGlla21ndGt2clJDT0paYk9vQUZ5dU5xN0hTS1JGaDd5Z1d2SFNZMll5ZWdHZ2tDc1FMOE9jekNaVUpLc25IekNLRFRNZklnRnVlWmU5ZEFDYlNHdFRlZDhpLUc2T2vSAZgBQVVfeXFMTTRCbUZNZnBNdlZYVTVtVTU1MVFCUGRjOHNyWnhOT3RGSm55Q3RNY2N5NHZIVXlaMkpoZmk3NnMzSjNydU9lczNEcHZpVmRvMmRuZUo5TE5Kd3k1WFRZcDBVd3JtblVWV2lhd0RjMTkyMVo2TDY1VFlTdG1QY2xoSmRKZjE5QmdKWGdRRVZ5V1F5MndyMnFkZVU?oc=5",
+      "published_at": "2026-12-20T12:45:00Z",
       "label": "reported_fighting"
     },
     {
-      "id": "d2a4b0cb34b3bba2561644e1",
-      "title": "TDF Drone Strike Claim Uses Old AI-Altered Tank Photo - MultiFactCheck",
-      "source": "MultiFactCheck",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlNvc3VSU0VoREszckcySG00X2pLQUkyZlZnaGdrZU9PR0xBVVphX2tyTzVBWnI4cFZBczl4U0UweHF4akV5UzdkYjRWZXhyQm4xTVoxMmo3bVNNYXo4b0NuaTJxNGhIUE44c1FHb1JVOGF2ZVRzMEIyelZiWl9rRGgyTnQ4ZVZZ?oc=5",
-      "published_at": "2026-12-20T01:54:16Z",
+      "id": "e4b9491912edc7a7a15ce830",
+      "title": "Drone attack in Sudan kills 13 civilians, rights group says - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
+      "published_at": "2026-12-20T12:41:44Z",
       "label": "reported_fighting"
     },
     {
-      "id": "88057e48d3978b58ae5f70ac",
-      "title": "Russian Offensive Campaign Assessment, December 19, 2026 - Institute for the Study of War",
-      "source": "Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU25rd05RX1BlNldFX3lOTHgzNDZTcV9CN3p2UVc3ZXEyZklJWkljWDYxcVVGS2E0MDFIcTlGUXphb0VnSkJvd0UzX0JTRUVOd2Y2U1l3VG1VQ0loekx4aC0tQy1RYWFwQTJ1eTRsZXBkYzBZbGhIOTNiYUZJeDh3TEJ5ZjY0bkNrYnhZMHlVRDZjQWZuUzd4VlVwUC1wYjlaRG5adlR5MFdtaEo3?oc=5",
-      "published_at": "2026-12-20T00:11:56Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "2f408ae19831f1e2c2eec2e0",
-      "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters - Modern Ghana",
-      "source": "Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY0FiT0ljbTZkRXNQU2VoZWF0NTdwVmZzOG9WUnFIMjNVVVdPYzVHSThubTd1OUE3aU5pNV9MLWd1Mk81MTFScF9yT3pUVmRyLTY2ajFaT3Z5M19sU2MyM2lCRDF2TjlGWXphTmdKcjFTc2pUeGg0ZURVWVlWLXFKUGNtbEtiaDdDRFd3eDB1YWl1Q2otMnBkazZR0gGYAUFVX3lxTE5oUkd3cUluQlFtSTJCQWdPbVB4QloyN2s5Z1NiZ21kYVg5ay0wQy0wSG42NkU1U3JpU3pMTkNVWHJJWFM5emFzNE9HRno3WmVabFgyUUhlekhha0ZpQ1RCY0NlZ2k4MlZwLWlVRG8wVGtWaXRJaGlQdHNZaE9YMm9sdjh5dTVzMmtfd3FlaVdKSVlRQWNhOWZt?oc=5",
-      "published_at": "2026-12-19T23:33:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "805e7584d8f8bf0e319f2de5",
-      "title": "The New York Times. . The U.S. intelligence community has assessed that Russia’s military spy service was responsible for deadly blasts at a Serbian explosives factory, according to officials. If the explosions are proven to be Russian sabotage, it would amount to an assault on an apparent Kremlin ally that has straddled both sides of the war between Russia and Ukraine. - Facebook",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbzFJOUUzTl9lX045V3F1SXpfNTM2a2NjXzR3VWo4VzB5YnRFdmo1MHdQT0JmVUJrZlVRSENOYzVBR1RLNTJYOGtjUzVFd2RYd1NuUmFmMUpMM2JpRTktSUdRYVI3U2hFMHI3UGpzb2lQNEhkU2thcDJLQm5wWmwzZWhZcEhuM3FjN1phdmJyd1pqY3VsVmgtZmstTlptd2lZZnEwSEtYUmRRbWlwbHl4UWM5dGJYTFpUTTFVVm9ucW5CQQ?oc=5",
-      "published_at": "2026-12-19T22:57:24Z",
-      "label": "background"
-    },
-    {
-      "id": "f204becd7ae8544a17ac1688",
-      "title": "Sudan: Nyala drone strikes kill and wound dozens at camp and market - DNE Africa",
-      "source": "DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hZllSZk5aYkpQZzg1QVoteHB3Ui1tVVdzS05ERkFrQ1lxTmNIVnMwWENHa2d1S3lrTV9BZmVkWnowZVJULVo4T21iOFk2SUtHZTJkVzkwY1gxLWVnRGF3QXVBb1RtZjd0YjRGbkxsNUlXWFJS?oc=5",
-      "published_at": "2026-12-19T22:52:09Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "7226560ebff3a6716afe3109",
-      "title": "Russian shelling kills two in Ukraine's Zaporizhzhia, governor says - Forth.News",
-      "source": "Forth.News",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jYzFkLWs5ODdGQXV4NU9tNFJianc2dkRYZUFvcm5NYmloS0lKQzEwTk9pYnVfbVFwLVRveUdHbGllNy1MenFLWGQ2TkUwYTZUU3BETklhaWVDMmp2QVBndWJIWQ?oc=5",
-      "published_at": "2026-12-19T21:33:18Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "446a2d4af30bd2a89f5df75a",
-      "title": "Aftermath of a Russian drone strike in Zaporizhzhia - The Lufkin Daily News",
-      "source": "The Lufkin Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1lLcjRxTk5MRllvRHRCaE80Z0NsTXJuSXZ6VlJtalFYQUJuM2tzNmI5MjByUTY4STJsX1Z4ZVZBbU1ndmpLTFRkWnhicDN4X1FWUzBub2ZiUHpZaGlXWFUza3FzcW9sMzFDWmhNNDdoVDA2WUJDRi1YSFFfUWltZWRaMjRtTV94US1ldTA2czBDTl9fYklsdjQzSmppMDhVaTRnWDNrYkEtSDNldFJ6TDJZekZ6MER0SUY5MXE4cFlmb09zRXR0Mzg1X3J2ZFJwZEtMcUxhdEZhcWlLNHRHeGhzRQ?oc=5",
-      "published_at": "2026-12-19T21:31:46Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "e97c03bffc8baf189df66bc8",
-      "title": "Drone strikes on Nyala kill and wound dozens of civilians, sources say - Sudan Tribune",
+      "id": "8cfc3a10a3d3b16de763c31b",
+      "title": "Drone strike on eastern Sudan army site kills and wounds allied fighters - Sudan Tribune",
       "source": "Sudan Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVRGFpdWd3ZXFIdlZObFBHOFdDTGRUWjZNZGhEd0JFYWhKUjFPeS1HQWk5dkNRUTl0MlBNQ0R4RlBmWTJ5bk1YOWtxZlBVcVJ0?oc=5",
-      "published_at": "2026-12-19T21:20:57Z",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tRC1jMm90ME9oRWNKT01fTHFtMUdPaG1jYlN5Nk5TQVJrTWNScjViNTF3SF9UTC1aT19EYW4zalYzSVZsbHM4b2VFVEQ4WVNa?oc=5",
+      "published_at": "2026-12-20T12:24:16Z",
       "label": "reported_fighting"
     },
     {
-      "id": "9053484aa1d7d29431d3fb86",
-      "title": "Turkish tanker captain missing after drone strike off Romania - Turkish Minute",
-      "source": "Turkish Minute",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbUpVd19LZmRueEJ5dEUyelQzeTZYZWtQNDRuejV5OXZya2d5blVXSW9HWVc0ckhoMmdtajBEcGZhRC0xRVVRTXNKWFBGY1lfNTZPakZCTlRpeDRRdEF2RjNSSjd6Mks5eFgzN1hhcEl6UE83VjVvalVQZEtGWHVucko4ZUJsQV9VUkNSUVh3UXRqSjQ2QjFTZHRuNFRFTklYMWo1WE53?oc=5",
-      "published_at": "2026-12-19T20:46:35Z",
+      "id": "2533d4ae64a49b91cee346f9",
+      "title": "Houthi drone reportedly strikes gas company in Jeddah, says Saudi-led coalition - Crypto Briefing",
+      "source": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdThIcGQ0aW12UjhfTlZLdUlGUElCb3oxRGx5dDlpcTdobktjUTVCQmVnRUZETW5uNU44ZEJjdF9seEFTUy1ZZWtzSUlQam5YclFCVTREM2tjVUpPR3F2TDZJSFFHMl9aX2cxREZNUHMzdWFpWk1HX0hVXzZEYWNfbXdhU2xJT3V6Y1pjbEJIYU9rQXBhZExVTzhLcncxUHAxRFVGMDdldmF6UQ?oc=5",
+      "published_at": "2026-12-20T12:00:10Z",
       "label": "reported_fighting"
     },
     {
-      "id": "48bea4ea199d49fb47dfcde5",
-      "title": "DW News. . Romania and the EU have blamed Russia after three commercial vessels were hit in the Black Sea. In a post on X, French President Emmanuel Macron called it another escalation by Moscow. #dwnews - Facebook",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ0dGMEszT0pIaFc4Yy16NGlfXzJZeEc4aWFQdWJhQkxyOU5lTTNkRHZSeXhPSmZ5LTJLY0Nsa0Vlb2xlRXZEX0JENXBlTzAweW5sYXdNYW83djc2bU82RDZwMnR4ZUdseXNIdDljU29ZTVJxMlRCZ19OcFJndGF6R0N1akRPT21VU2Z2RkkxbmkxbmF5Z2s2Skg4b3BBSkctTnJWZjk1YWdZck5HeHBRUjBzdk8tTWdfalN6VkxTb2xyeHVSaTQwVWNlVjY2Yk1fb3lROXllVzVvR3gtX0R2MGZ3?oc=5",
-      "published_at": "2026-12-19T20:35:06Z",
-      "label": "background"
-    },
-    {
-      "id": "d1384a8f1664e24e8c34b8a9",
-      "title": "Manizha Bakhtari: Absence of Large-Scale Armed Conflict in Afghanistan Does Not Mean Lasting Peace - 8AM Media",
-      "source": "8AM Media",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUWlhMTdIeGZkSkFmUXJGQXhXSDU5emRWSXo1MXNta3VxdklBeXFsXzl5b2pINUt5bzd6cFhzeG9pYVlxVXcxcmszc19NcVF1Q1VEdzY0cnhkdEV6MWtrQzNiTjNRakZsWnVLalhtRElwSUZkRWcxYXFhMTBQVlZDWWdjNE9RV1FsZDV1Rl9wRVBIU1l5amRCNkdmcGgtUTRRekY2X1F2VndNOTNKSU5fLWVOZ2RYczVTT3c0UQ?oc=5",
-      "published_at": "2026-12-19T19:31:16Z",
-      "label": "background"
-    },
-    {
-      "id": "f1ec4cc0f4d1379176a35129",
-      "title": "Russia Continues Strikes On Zaporizhzhya As Ukraine Claims Attack On Shahed Drone Base - Radio Free Europe/Radio Liberty",
-      "source": "Radio Free Europe/Radio Liberty",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHk4TXpmcTdGVnB1T3U2ci1rbGtLOTBLWGpGQVFYSE84M193dXVJY182d29fbS10bUZ6N0w5NkRNWUpTdmZCWUpZQjlZV1pDMElEOVh3V1R4ZGt1Skl1QkZPU1RzbjYyLXM1OXdNY1FLc2ZodFpnOVZHWFdzLVdkTXU2b1hwTXPSAYoBQVVfeXFMT1ZNdzlwWVNmOGl6R25xakFPdnY3YnVJSE5KU25OVkZONWRJQjh5R3dWY3MyaTFKRmtubEwxQktQenYtSklYb0xqMlgtT3ZtZFlpc3pSYkZ3ZWpnVlY5RUo4Y0x1VzZHazFBMXd5TFZMS3IwMXRPc2lPTVdiUlFQZVY1bVNwQUVLLUNB?oc=5",
-      "published_at": "2026-12-19T18:26:28Z",
+      "id": "ff4aa3b1603899924056889a",
+      "title": "Two killed, four injured in Russian drone strike on Zaporizhzhia - Latest news from Azerbaijan",
+      "source": "Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdHZOSFZlNWlYZlRoU2ZzMnYyaG9DSkEzRmoyd1U0VGxNd2M0eHUwRGZ2OHowQnJlR0xGZkdWVWF2NG53el8tcVhWeDJSM3RxV0FTQm5EdmdyN1NUQmFlMDJSa21DX3VGbGdiUUpqdzZyQjdheVhWdmxrZmJ3T2g0Q25KZkRYOFpINkZMNg?oc=5",
+      "published_at": "2026-12-20T11:26:09Z",
       "label": "reported_fighting"
     },
     {
-      "id": "1188b3e5e46068b97d306540",
-      "title": "Avigdor Liberman pushes missile corps to hit Iran in minutes as critics cite Air Force - The Jerusalem Post",
-      "source": "The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zTVAyTVZhcnhOQl81RzBUVjl5QzAyUS1LVkwtdUlyeHAyNTlfZkNfLXVXV3FsSTNrek9jZHVzN3lCQldVMVZTcV9RZldwVFJ5ZDNyeXV5cUU0akIy?oc=5",
-      "published_at": "2026-12-19T18:23:46Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "c05062c05d556b2ba0fbb19e",
-      "title": "GMV Clears SRR for Saeta II Avionics Systems - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeG9ZTXdWOXhDR0ZIYjYzR0JES0hCbTYwa3NKcXBRUnNNUFJMMFF5bEVQUVdueEZyNjBzalV0XzhGOGNzTzNaNDFUNkpMcHR5cGxTV0g4MUNJRUNLeFBnRm4waFlIM1J3SGJWY3VibjZCeUhhV0tudXZTaXRKMnh5OXhwNTNvV21xWUZKUA?oc=5",
-      "published_at": "2026-12-19T18:08:36Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "d92e4cd9a032ee06058161e8",
-      "title": "Iranian general warns of mounting human and economic costs of renewed US conflict - Tehran Times",
-      "source": "Tehran Times",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb1pobHlOUlY3bXI2anByYkVrTXF0RFFKS000TmYwUlYwLU5zeS1SQ0ZuU193QnlCVUtJYkRKOVhsTy1hVFpnSHpKcW1mOWQ5MjNBXzBLdkRfazRqYlBIZUotUE1XUjhkWGEybFZNWXBMcjRld2wyTTRzX0ozRTZDUFl5N05LMzI5dGZibUVGQ1ViZHRHNWtNVng0WDFxRzF2VTRj?oc=5",
-      "published_at": "2026-12-19T18:06:02Z",
-      "label": "background"
-    },
-    {
-      "id": "3560fa5dc97840727784e127",
-      "title": "Romania has accused Russia of launching drone strikes from Crimea against civilian vessels - Інтент",
-      "source": "Інтент",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem9wVnVMa3FRQ01wODFld2ZCWHBUeVh3czJLbTAyc0tlNVEycUo2aERGeURDLUdCYk9fYkpTWXlFc0hZT0Y4dUFYUy1tNzlLRW5oWTdaenJVSkxUSjRzbGZTeFlNVkJkNFZOSU04cnZINnBEMVhoczN0U2wybFlRUDlUWHUteEczSDhCN3pWX0wyczlaelVIQk82WE5BemFvZHpfSllxRnJybEp2M1VtMEU4Yk5VV3ZUbzY2eE1KYVV2QnFwbWk0Yw?oc=5",
-      "published_at": "2026-12-19T17:58:05Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "0ca791da09a3b0057b763ece",
-      "title": "Turkey seeks Russian approval to transfer S-400s in bid to rejoin F-35 program - eKathimerini.com",
-      "source": "eKathimerini.com",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUXAteHJFSjktd2VHenYyVkhVU2k3Wkd2cmp0dXFKQ05GTWgtU2dsVnNtaDlLY0tUVHU1Y0tNTVd5SEZtcXhPVEJXSkZ6dlBTRE9UaTgtQlZlZXQzZm82S1N6RTdMbkJYVE5ZdUhCSmpnWHBrcHpPR1dXSXpZUngwcU93TEVmOVhuWkZVYlJVc3QxeE40a21VOG5IcWNCbTFsWTZpamhwU2tsWjlhNXh3aGViSlkyamtsVHZnME9GWEN1bWZPTnpoSHEtU1BZcFQ3NVc3V2NOOA?oc=5",
-      "published_at": "2026-12-19T17:54:04Z",
-      "label": "background"
-    },
-    {
-      "id": "6a1ee95702da47cd2968c59c",
-      "title": "Russian drone strike damages truck and injures man in Odesa region - UkrMedia News",
-      "source": "UkrMedia News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aSXR2MDNuYlRDelhVTWVoMTZDZG00MjRGY29wR0hibVh5djF1ZGl0dC1mcDRlb0tDQjB1WDV4WjZMejJscmVyZ2M5YzUtWVRTdzFNMXQzVFBzTDFYRUM2VzJOQ05SM205bFFMd0x3dzlNdEgwQi1n?oc=5",
-      "published_at": "2026-12-19T17:52:56Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "fd624e28565a765abf34dfd3",
-      "title": "Russian drone strikes Angels of Salvation evacuation team’s vehicle in Donetsk region - Ukrinform",
+      "id": "b448a9af70774e6c9a81ca64",
+      "title": "Russian drone strike kills two in Zaporizhzhia - Ukrinform",
       "source": "Ukrinform",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWJKd1BQY3R4VlM1RDM4ZEFzTFY4OWltWGlMWWxMQ1pPaTNjR1VKd2R2QUxUbWJzdC1ici0ybHRSdjJ0TGduQXRUakhxZ0ZCZ2tNMHZzdlNLU0NSUGtqZGNFMmFaU2N2YmhVRGlFdGNOTE13N0VJdEd6c3BJajlFZGw4dXhQaTFoZXVzaktrLUsxX0JJR2J6dDVoYTdNNTdSa2RGcXJpdUdmN3hYakFaS1ZTSmxIMWlENUVYRWE0N1U2SWY3TkxhZllzdWx0SzDSAdQBQVVfeXFMTy12UzQ1LUZFYkZjM2tGajdrOE12MzFsT3pNenhBc2xGYVJYdTUzR1NXUHZKMzJvS05KQVU2bklNdzBwUGRCLTkxbXlpeWxCZDhyeDVTdmFYMHJxcW85RHlJaWgyVUYwaGF3UVJUV0pHdnV6ME56aGpQV3pSaUs4dFM2ZllabnJ6d0Q2bldnaHZZZVJZd3lHWW5EeHFUeXFVMFZjSlVoRnlyWmMwM1NndmFTSWlDYnNJRmVsU0VNUXJDcWNSZVp4WWZTQ2RNeEpGczBqUm4?oc=5",
-      "published_at": "2026-12-19T17:42:00Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0xlem82RVVqczFGMDljN3Z6Vmlvb2JIeG84UTdSN0tubFRnODd6MnlwWEVVUV9UZElsa2EzcUJUd0hjclg1Yk1wUWJkUGZ1cXlOaHl4Q2xXVmQzR0YwVUw1b0dZNmQxaWVZYzZpa1pmX0JVd2NVZ1dwNGMwZnlvSnlKQmR1LXJWV05TQzBqT3NjVUo0dDEyM3J3bTbSAaIBQVVfeXFMT0lnTG5zRC0xbnY0cEtITXJ4UlV3VmdQb29NN0FlM2ZlMmlZYkkybVFncHhld09qMWRWel85eWtlblZMY3IyQXdJUkQ4RmxuU19hVTg3MGhMUWgzSnhiTFM3WWxkTGluNFN6cHBhQVpSUFVQc2lCSmxXTEJIWk9uX2o1endMbHRLX21OaDdab3hIdkYyMlNFOEo1ZzJEUXBBUDVn?oc=5",
+      "published_at": "2026-12-20T11:15:00Z",
       "label": "reported_fighting"
     },
     {
-      "id": "229d96fdebc64959563d942e",
-      "title": "Romanian F-16 pilots shoot down drone over Black Sea - The Kyiv Independent",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWdiSll5N3N5YmpUYnBma1pXeWJ5X0Y4bUVDR1h6XzRMUUlTanJJNTJqNEtEVjNrXy1MYlVJbkVOMFpkZTdjd0c4dTBLUUJ5Ny1FdUkzZTNDa1A5Z2dxc0x6eWV6OGF0V01LRWgwcW1uSFllLVdHOEdNTEZmUFBBSGZBU3RDS0t2?oc=5",
-      "published_at": "2026-12-19T17:20:59Z",
+      "id": "c68bb69e50aefa97f9179073",
+      "title": "Crimea Bridge Hit Again As Russia Strikes Ukrainian Regions - Radio Free Europe/Radio Liberty",
+      "source": "Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52RF9zeDE4ci14ZnpkTW4yS2lZcXVDMWhtZkpERDdqNDM0am9mSXFuV3ZNVVBhMUJURndteXIwbjViU05vZTV0TmdTZkxjZ3h5c3hfd09DR0hhb2NDX0pUSGhEOXI3TlBqY3pqd2R3UjNfYUt4X2xwRUdyRmN1MGfSAYIBQVVfeXFMTjdaVXkzNEhaLUJGVG4tRGNZX0ZLdkt1cXB0eGpFcDRWR1dwa2NLU1N0bjBsS2NyV01SdHB6bGN2SmhLSlZucFloUEZuYWphV29vcnBzaXNpQmNrZkI0eGFKQ2F4MDJIaGFtZHdRdW5MWlZ3bmFNVF9FeFV1UVBVNWl5QQ?oc=5",
+      "published_at": "2026-12-20T11:12:44Z",
       "label": "reported_fighting"
     },
     {
-      "id": "7ddb47424855b0f69209fa35",
-      "title": "Японія рекордно збільшує оборонний бюджет та готується до тривалого конфлікту - Прямий",
-      "source": "Прямий",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVJkNmdvdWk1eWlWREt2UUJCWEplSl9hdUZZV2Y3eENlNDZjelZ3TDdLUUNIWkNBakI0OTJVM196WVZyNUNHeDVlSlY2Q1RjWHk3MEVSUlZPLVVNU1F1TmZGdFhUNHJuREw2VHFaejlUdVh6NWxmZGFzWkdWbHoxNFROWkNVc3ltU3MyOEg5WkhGVWYtdjdFUnBMU3pJNEVZUVJSVnE4ZEtoWFZySnE2WEc2aE0?oc=5",
-      "published_at": "2026-12-19T17:11:42Z",
-      "label": "background"
+      "id": "bbadb3b09c651c8c01506dc7",
+      "title": "Sudan army drone strike on displacement camp kills 13 - The New Arab",
+      "source": "The New Arab",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZlB6dVYyZEtsVWlNYnYtSExJZ3BUcXViOXprTGFyam10Njg0WUF2WjE0VWlPVlhidHp6d1Nvcy1RRDN3VmdVNnNWRDZEajZIdXBjTWY5dGQ0UnI1WEZSdXAwRmhwWHRvNi1zSmRnMy1jTVQ1czdKVjR0SFRaTUJhMXlWT21Ld9IBiwFBVV95cUxQSExqSDQ3bkVRZ3pnQkN0ZU9yeG5DUF9jQjRPNldPTkNsUGtnemdmVnpKX2N6RXJYZHNCSXgxajdkektjTU14QzAzSnB5M1NJWmtNQTlzVk1XeEt6bG1WZTN4bWJVS2JMQUhZYjljTUFXOWFaZUpZTVZRM1lHTVk3ZVc2bXF3bTRDWFdZ?oc=5",
+      "published_at": "2026-12-20T10:58:47Z",
+      "label": "reported_fighting"
     },
     {
-      "id": "65cf877b2b6a2a00abd87847",
-      "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea - The Batesville Daily Guard",
-      "source": "The Batesville Daily Guard",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUmotZTlGb09FWnpPanU3RlJ3bER0dG1xSTE0XzdwVjk0bXNUUjd1cHJGMXFiRTlTa213dWZsMkhuQ3JBVXZaSG16RzRvNjFqR01jQU56T3VrWEJqb09vRng3dkIwNkRtei0xTTFzdC1KUm5WbnR1TS1EZjBTamtUYzdYaFh3VkxQZWJIMFYxblRka2JvQmZ0bGNXUFBzdHdnWDRROVdYM09SRGoySVIwdEhiZ09qbUZna1BfZ0FKcDEzdzlHaUFJMHJGTDR0WWlWTTRYRTUyeFloR0lmZ01aWjE0WXdvdHhla0F3Zkc4VUszbWJ6S0E?oc=5",
-      "published_at": "2026-12-19T16:55:54Z",
+      "id": "2b9ec77c6525da4807a63869",
+      "title": "Drone strikes kill dozens, injure hundreds in Sudan displacement camp, says UN - Peoples Gazette Nigeria",
+      "source": "Peoples Gazette Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX0FubWVJMGFzcHFyYnhIRTZpYktTTzk2a0t5X3laMVoxc08talNxSVFrYjRyYVZYWTluTFNTVkdDMElXTzYxVkhQSmxMVnByWkloUlBJNExIbHRsWkVfeWduLUcxc01JZ3VsODdlajZqSlZId0dsMVJpSGtSNDNKc2R0NnRUVWJVdkJMUDlraXBORTF4MXY1bjhaZzU3YUROM3c?oc=5",
+      "published_at": "2026-12-20T10:52:33Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "c744699f60d0d438eca2575a",
+      "title": "Crimean Bridge traffic halted after Ukrainian attack: Russia - Türkiye Today",
+      "source": "Türkiye Today",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObEliVy1HV2N6T0FZckhxTzlPZmVRLXFvZENWNnFoS0xLTDRfcHBrVm45ajZfekdRZTBuSlBrTDBnRXZSZ1RxY1MzUGhWU0FxQVNJdlZSTEtMNk1zb3htYjRnc1N4S1o4Y2tsOS0zX3RfS19kcGZvaUdBV3VQZEswVUF5bDdJQzdZZzh0YUxmcnI3NFRZekp2R1ZBbEdKY0hVZjNySElmRlZjNHc?oc=5",
+      "published_at": "2026-12-20T10:51:49Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "861b6a083f5e292125b263ef",
+      "title": "Shafaq News..Saudi-led coalition blames Houthis for Jeddah drone attack - شفق نيوز",
+      "source": "شفق نيوز",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUhGWXo5QTY1enh6VGVLMUpwY3dsRE9heHYwNHJoNFZVdUJCVHlwakRUaS03dzMxcjNzWFhDSmFKVHM5RE5wcHNWZDlXSENFSm9FSXFrcUltcUxWYUhMWEU4QVNnUFBrWVdnYnRQNXNyUUF6SjBKOEo1Ymc2SDBLWlRUZXE0UHBjQU9oQlVteWFzZlQyaGJ3?oc=5",
+      "published_at": "2026-12-20T10:47:56Z",
       "label": "threats_buildup"
     },
     {
-      "id": "32be4da9a8390e51fd13011d",
-      "title": "Black Sea alert: Three merchant ships hit by drones, Romania points finger at Russia - Nacionale",
-      "source": "Nacionale",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeTNDMVA0NzkwWjV2QTZ5UkZGdXFoOVdMRWxBY1hha1YyZG04blJKOTdVcU9CYXdEZ2NnNU8zb2tTOFNOZ1RlZVFWVk9hRUtzQ3l5V19oei1CUVJ0Q21MdmlDbHZSQWJDVU1raHdhbjdSaWFqZ2Y4WDNnR2xUa0xpYk45dnc0UjhmbndrV2hFcHh6eDFweEliaWYzaUlfbmJxNkhJ?oc=5",
-      "published_at": "2026-12-19T16:28:02Z",
+      "id": "2f9b9b2931de60c2967884a6",
+      "title": "India-Pak Conflict Created Conditions For Munirs Elevation, His Rise Bad News For India: Former R&AW Officer - Daily Excelsior",
+      "source": "Daily Excelsior",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTnNzYjY1eUliendyYjFlRFdRSWdndmk1eVhydHVkbzBZLXhhZmNVUUdDRjlEWG11SUpzSHZ5cjNqRzVTQURqWHNPRjZCUFNQMUlIN25FaXdFbzJ5Tm9MZ1Rnb1VIdDU1SVZXUHFmV1pMOHZ2aVh5MmVWZF9KYVY1Vl96d29qNFNoa01YdXQ0M3pRUVVSR29hU0QxMmo0WS1zMURnaWNOYkp2aEdJa05mWlFReF9ZTGNEV0o3NHFidGxudU5Oa2laRUJvRVh0c0lDTW5n0gHXAUFVX3lxTE1URERid1h1NDdrZzZ2ZTR6MlJaWndOZm1rN3U5UDRZcUFjeDNJcTRNaHozczNST1phQ0RtT3lld0hRMDNUQUxrdXMtdHBkLVcwcUdLYklyVkh5ZmxLdnltaE1IdFdzMFYwLVh4NGV0Z3hQeWJTUmJfS0FXNHlZN0poTU42c0RRSlFRNzNwalpNYnc1cENZMnJ2QmUtTjZjZ1dKd3Z4clBUTGp2ekJhRF9YMFZoaHBmRnFGSnZ3eGI3NjBVeFJwa2hBSWdhQkdmQ09mdk04SDhV?oc=5",
+      "published_at": "2026-12-20T10:47:40Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "e28a1294b63a0b1d3d514a10",
+      "title": "Ukraine launches new drone, missile attack on Crimea bridge - The Korea Times",
+      "source": "The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUll6blFYMWF3eFYzQlJLU2tNa2xmRVpSY3k5V0MwdHZ1OVhSSlhwLVpmVmlpTnpwZzR0QkNxRVV3ODZlb0EtNGhrdkkxUDJjQThJQmhBSlFESFFubHBiX1ZnUHQ1aFBqUzdJeDhrNjhVWGJuMXVndGNIOG01RG54Q1Z5T05HWTZxSmc1aV9QQzBBZ2lwWFFUV2ZDYzNZd2tWTWY1NNIBqgFBVV95cUxNMzdSMkJCWnkzRFg0S2J5SUxzNnNPbWJHNGdnc1I3VWhCQ2h5UmQxSmZid2RPdmVDTjBFcUhPcGU3RjZRaDgwamdFMTdCTlp4Q1FjUWtGc1liTktzX0hEQjE1YmlzZVVSYnNPMW1kbDZiYVN2OEllbUZtWXQ0SllkX25POTVZMWtGRTdyV0gtRDVzODNYdGFLb09QTUxvdTJJc1cwNUd6blNhdw?oc=5",
+      "published_at": "2026-12-20T10:40:03Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "0b0c4731c16c0007e6e85db0",
+      "title": "Africa news today: Sudan drone strikes alarm UN, Somali town falls - DNE Africa",
+      "source": "DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JRllkb3ZTb0c1ekZRcWtoMHM5LVB1LUFITUM0bDc1X2g2NHctR0VYeXBXQVROeVpYcXN1QkdYSWpHZXY4eGlkdFhhaTVCVUN1N2Fya3ZvbEcxMHYtcWpjMjRWa2dZeUNCbHpsaXhQYXlobFN6?oc=5",
+      "published_at": "2026-12-20T10:39:17Z",
       "label": "reported_fighting"
+    },
+    {
+      "id": "3c3555de41693bf880abedff",
+      "title": "Crimean Bridge Attack: Russia Halts Rail Traffic After 200-Drone Raid - ClashReport",
+      "source": "ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMlQ3eTFWWGQ2NnZLTzBQdUJkTm8xUzdiZDdQQWkyMlBCZW1GX2wwd1FzVWYzS2MzLWd2cTdrZjhLOHVadFY1bjhrWm1VNUtzQ25GNXNTc2J1MWtUd1lSVWYwYnJXdUtPcmZnMVFpZHQzOGhBZGs0NVc4UEZCZDlsc2g1b1NwZ0NuMHdFYmtQV2Z4S21jdklTUjlVSXExbXUwUmdrSi1oVDRvVDUzOFlHTTZjVzFYcEZ5aEd4ci1fd0FHWG5u?oc=5",
+      "published_at": "2026-12-20T10:34:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "e2e9232ad8adc500fff9ec35",
+      "title": "Houthi drone strikes Saudi gas facility in Jeddah as Red Sea tensions escalate - Türkiye Today",
+      "source": "Türkiye Today",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMlh4d0kxbmItdlp6cXNkZk1aSUJfclUxOTNpU2ZpRldac1hfZDVUaWFYVVNMUzVOVFhreV9zNUswMDdHQ0FLVFRuWkdFdnphclo0bkxZVzJzVDZEM196NmNFYnRjeHNvNEdYNERWLThKTDJBel9mMldjT18tRV9XZktlNmxsdzFXQzRSVlJtRno2MHkyTTlBMnJ1X0J4c1NSa2d1aHB0VnY4VXdtZWxMQ3ZtZW4ydllqMnMzTkhVcw?oc=5",
+      "published_at": "2026-12-20T10:26:57Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "4e4fdaf1ba62d7d5ab2b6b65",
+      "title": "Ukraine targets Crimea bridge again with 200 munitions, Russia-installed official says - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdXEtb21Jdl8ySU5Ud0dWb015dmRUamNmdmp5cUxoVVZ5MFd2RmhVRFRJWE16WEtSNHB0ak1xY3VMOUtFSUhiTkpadHN6VHNJQXlnLTlCS2lTYjRYTmhHeVJxSTlmS3JpUlUtdFdyQ2ZzeW5sajJDOWM5VENSZTRHVU9tRlR2U09zRk1aMTQwa1JrMkFTajFFSVhQRXh2T1pNaloyd1dFdVBTcGpMcm9HZtIBtgFBVV95cUxQQl96NVVmTTItVWtnb2ZQRTJncjZ2b0hfSktWUHM4VGQ2ZVRscWl5YU96Q3paWVZ4eXBoN0JpYUZvcmdhV0pHY1hIOGhfSnRYaVExdUFYU0RQNlFkMy14dVZuNHRYWU50d2dWTHBoY1F3LVBsTU91aTN5QVFWS1JEUVk5cXRnak9Ta0ZoNllEZDV0Q1Q3ZjhBUTJMWXAtRGlRRmxhOU4tb0VMQlpqbHB3QnpRRzJSUQ?oc=5",
+      "published_at": "2026-12-20T10:11:27Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "491d5dbbec7593c3c8129692",
+      "title": "Russia launches 2,200 drones, 1,000 aerial bombs and 25 missiles in a week -- Zelensky - Ukrinform",
+      "source": "Ukrinform",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONGQ2cXNqdHRzNXNid213eGd4MWIwRTJVbGxfN2FBbnp0N2RNdXFOUTRCc1BBd3dKSVlmdTNrQTF3QTFxeDdaM2NzSTBQcE1HYXFFYWhlUi1qLTU4bDB0by1mY0FPWGJjeU55LW45dlo0dFJqNjVSSUpBdERtdXd4aW4zQUF0STBWRVNRVXFxQkRTY1pXejNaa0Z2N0JrQXB5ZTJCeW5uOUhCc3RfVmQzUTRnZU50YVQyckY5ZTg3OEtuOURfU0l6S2pB0gHPAUFVX3lxTE1mdXZhTVZRV01aY3QzM1hHVWtlQUNmalVNN2xKZjVMNEgxZXl1bG5KV09IWVdCSGxlN04ycmlvNjdWWGVIdmVubWJvZVlBRXllV1FhMjFGZ0JMcWQ3TnFmZXpmdHVyanpYNDBzbDBkT1Myb0pBZVhZVi01RXR2cDg1dWNZX1VJMmIyYjVBakU5MDd4dnljeGlSZmFsTGxPSUtNVElZZll5am03b2luOUpfclh2Z2dsWFFmcmVEeU5qd2w1aE5xeXVNZnFYNXhWOA?oc=5",
+      "published_at": "2026-12-20T10:10:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "7220b4921cce7c5a635e1928",
+      "title": "Türkiye develops world's 1st hybrid-propulsion missile system | Daily Sabah - Daily Sabah",
+      "source": "Daily Sabah",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNME5PUEJ6UkswZUhfclh6SGlKcHFzUWtTcEI3YjBVVWxvaEFINmNidy15cE1wNXhQSm1qZzRwa1R0V1R2SkFkSmFpeDE3Qy0zOHpfQ3Z4VFRhMEJuRkQ3UnlmRmdLLTZHTWpycUl6MUhOT2w3WUVFWWk1Q1JGTG9yUGdQMmQ5aGROSTdHUWN3Z0xXLTlLY1JIdUVQWTVDWUJPelI1WlRHVdIBrAFBVV95cUxOcGZRRDBvX0xaQVNJUVFaTjVZLTRHRms0WDBJUG8yeV9Dc1Z3OWtEZVlFZTA0azZoX0NMczNPb2pLanVRbzYwWW1oZ1hhTGNwWEw3WTdHWWhET0xxTWZxbDVGM3BqbWFYc3A0amNweUttYWZoQTFEZFZiQTVSeXpVUlFSSzM5b0dCN2FWX1BvQmtFdmFrc255ak83TWFWbzF4SVdvaVB3ZXBlaVBQ?oc=5",
+      "published_at": "2026-12-20T10:08:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "499f8d027f4cdeec36c2755a",
+      "title": "Romania Confirms Russia Attacked Three Commercial Ships Inside Its Territorial Waters - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHgzdXVtM0RJd2s0Q21zVVR0aGlLRG1zaHJWdTZ1Szk1Rl8yQUhjdDBvUGp6SnFEdHBxNVRVNjBpR2prN0g2bEdNNUlXTmtsNFNrUll0NVRfb29MdjA1a1JFcXVRazYySGxZMEdselp4aGZrQlExVlh6VUVEOUtYcHVEWmJkczBDaklySzdURmFYR3hlUWxlNlJyWG5XUDM0bGc0QXdhYl9kaVdwMC1FZDRzbncxRG5QT3g2WC1CQk8?oc=5",
+      "published_at": "2026-12-20T09:52:15Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "c959f31003f2ebe3445d1dda",
+      "title": "Russia Launched 2,200 Drones, Over 25 Missiles in Past Week, Zelensky Says - Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuSWQtQXlIc0hBdjR3V1VlTDk0S185WTJfTzlKeXNsNXBnZ1V0bEN5cklabGFURjVsN2lTQlh4SnIteGg3VFBXRkZSYw?oc=5",
+      "published_at": "2026-12-20T09:50:27Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "12f706d75652ecf6643ab8d7",
+      "title": "Statement by OCHA Sudan on deadly drone strikes in Nyala - ReliefWeb",
+      "source": "ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWVabjVCRTU3YjdyMTluMlpybTh2Wk01dVRPQkM4clQxcTY3amZMUzI0S2hwVk9Ta2dCeE9HX2RDemtQWGZaakgxMmdBU3NrTGYtazY3UW03QVJ3SHg4a0xPRU1EbzBNNnFwYlBBM3U4X0k1N3hVb3FyVDNHOTBnU0V4UEwwanZWVnc?oc=5",
+      "published_at": "2026-12-20T09:02:03Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "54dd43c9cd55b353330e8c66",
+      "title": "Houthi drone strikes gas facility in Saudi Arabia's Jeddah - Middle East Online",
+      "source": "Middle East Online",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXN5QUh5U1hxdkNRdWtYeU1vMWNsd192OG9BUHZwdkFtZHVGdTY2dnF1aG5wcS1STnlwRWxkZU1jbDlKUmRtV2cxeG01cXNLN1FwUmdEaWpHR0hjMnVmaWp6Vm4xdFBncEU0V0JGRkxXVFRkNTVWRFFfRlRSbk10RVc2RnlwN1NESkU5NEp5OUNZdw?oc=5",
+      "published_at": "2026-12-20T08:53:20Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "21b5d0c17d825425fb4cffe7",
+      "title": "Sudan Army Drone Strike Kills 13 in Nyala Camp - Ratopati",
+      "source": "Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT1FPT3RFYlBJRUQyWXlRQi1PdjZISF9iN09lTTQxNnFaR1ZaY3lfam02WVZQaGhLajZUVWhaaF9MdEtna0wzR3JNZzNqb2lhMXpzTWxIOHk2LW91dXk2dGxTX1ZSSDFtTzAwQ0lFUVEtR3MzTXQtZFNQQURJYzJQNFZvRVk1UndpVkJQQlAtTkxhUlNUSHQ4ZnVrTGtlMGprQi1lVUY3RmRsMVNDMXpUR3hzbHFZa3gzSFFr?oc=5",
+      "published_at": "2026-12-20T08:45:17Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "ad5cadc797d2be1f95fb3cc4",
+      "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace - CBS News",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0dJX3d3NDRLb09PRkprMXQtUVB3Y2paOTByVWlJdTNDaU5kdzEyTnIwZ1MxaXpxcjkxR1RqTWUyaVlxSkpBMUoyMXhQN000azZCbG5iZ0NMeG5PSHJWRFh5cXhuQnJFa1RoVjdfVDdWZG11alJ6V2JRTzg5Z09lX0g1Umgzazdz?oc=5",
+      "published_at": "2026-12-20T08:42:31Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "df9b8c9369b01270e735dafa",
+      "title": "A World First from Türkiye: F1 Hybrid-Propelled Tactical Ballistic Missile - Defence Turkey",
+      "source": "Defence Turkey",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjktdlBTNVZ6WGQ5bG91eEFteW8ydVRCcEV4Zzc3bXQ0endxUFFlc2duR1FLQzN6Ni1aMVhOVF9ZQnlLNjhSOVZ3NXpPZGRVaWVUZkVlNm9IZUJjSE5ubk5NTGhpdkk5RjdUUXBWU2stYTdTdnpuLUNJaXBLY2pWbmVOUDhwVktETWtiRTJUMXoxQjNadGNVUHBMVVA5N19EekFtTjZuQQ?oc=5",
+      "published_at": "2026-12-20T08:39:51Z",
+      "label": "threats_buildup"
     }
   ],
   "test_macro_f1": 0.6219205630970337

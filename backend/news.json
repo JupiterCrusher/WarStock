@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T22:38:37.732759Z",
+  "timestamp": "2026-12-20T01:31:40.921675Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -18,28 +18,44 @@
       "items": 92
     }
   ],
-  "archive_count": 3635,
+  "archive_count": 3640,
   "window_hours": 24,
-  "story_count": 72,
+  "story_count": 64,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
     "background": 10,
-    "threats_buildup": 14,
-    "reported_fighting": 48
+    "threats_buildup": 12,
+    "reported_fighting": 42
   },
   "class_shares": {
-    "background": 0.1389,
-    "threats_buildup": 0.1944,
-    "reported_fighting": 0.6667
+    "background": 0.1562,
+    "threats_buildup": 0.1875,
+    "reported_fighting": 0.6562
   },
   "articles": [
     {
-      "id": "7226560ebff3a6716afe3109",
-      "title": "Russian shelling kills two in Ukraine's Zaporizhzhia, governor says - Forth.News",
-      "source": "Forth.News",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jYzFkLWs5ODdGQXV4NU9tNFJianc2dkRYZUFvcm5NYmloS0lKQzEwTk9pYnVfbVFwLVRveUdHbGllNy1MenFLWGQ2TkUwYTZUU3BETklhaWVDMmp2QVBndWJIWQ?oc=5",
-      "published_at": "2026-12-19T21:33:18Z",
+      "id": "2f408ae19831f1e2c2eec2e0",
+      "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters - Modern Ghana",
+      "source": "Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY0FiT0ljbTZkRXNQU2VoZWF0NTdwVmZzOG9WUnFIMjNVVVdPYzVHSThubTd1OUE3aU5pNV9MLWd1Mk81MTFScF9yT3pUVmRyLTY2ajFaT3Z5M19sU2MyM2lCRDF2TjlGWXphTmdKcjFTc2pUeGg0ZURVWVlWLXFKUGNtbEtiaDdDRFd3eDB1YWl1Q2otMnBkazZR0gGYAUFVX3lxTE5oUkd3cUluQlFtSTJCQWdPbVB4QloyN2s5Z1NiZ21kYVg5ay0wQy0wSG42NkU1U3JpU3pMTkNVWHJJWFM5emFzNE9HRno3WmVabFgyUUhlekhha0ZpQ1RCY0NlZ2k4MlZwLWlVRG8wVGtWaXRJaGlQdHNZaE9YMm9sdjh5dTVzMmtfd3FlaVdKSVlRQWNhOWZt?oc=5",
+      "published_at": "2026-12-19T23:33:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "805e7584d8f8bf0e319f2de5",
+      "title": "The New York Times. . The U.S. intelligence community has assessed that Russia’s military spy service was responsible for deadly blasts at a Serbian explosives factory, according to officials. If the explosions are proven to be Russian sabotage, it would amount to an assault on an apparent Kremlin ally that has straddled both sides of the war between Russia and Ukraine. - Facebook",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbzFJOUUzTl9lX045V3F1SXpfNTM2a2NjXzR3VWo4VzB5YnRFdmo1MHdQT0JmVUJrZlVRSENOYzVBR1RLNTJYOGtjUzVFd2RYd1NuUmFmMUpMM2JpRTktSUdRYVI3U2hFMHI3UGpzb2lQNEhkU2thcDJLQm5wWmwzZWhZcEhuM3FjN1phdmJyd1pqY3VsVmgtZmstTlptd2lZZnEwSEtYUmRRbWlwbHl4UWM5dGJYTFpUTTFVVm9ucW5CQQ?oc=5",
+      "published_at": "2026-12-19T22:57:24Z",
+      "label": "background"
+    },
+    {
+      "id": "db9712ee23d8c24c1860d0e8",
+      "title": "Nyala drone strikes hit Dreij camp and Dumaya market - DNE Africa",
+      "source": "DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hZllSZk5aYkpQZzg1QVoteHB3Ui1tVVdzS05ERkFrQ1lxTmNIVnMwWENHa2d1S3lrTV9BZmVkWnowZVJULVo4T21iOFk2SUtHZTJkVzkwY1gxLWVnRGF3QXVBb1RtZjd0YjRGbkxsNUlXWFJS?oc=5",
+      "published_at": "2026-12-19T22:52:09Z",
       "label": "reported_fighting"
     },
     {
@@ -67,28 +83,12 @@
       "label": "background"
     },
     {
-      "id": "e30dc46299fadc498e26e548",
-      "title": "IDF plans Merkava ‘mothership’ for attack drones and robots - The Jerusalem Post",
-      "source": "The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ram80LXNGd2xTcV9ZT1FUT3ptZXUxZG9naEpBanRLU2dwc2lxVEc2bTY1RXh2SUNOamdMdzg4MVR4MTJUWlJBZFpYakxQVm9ObkdTOXBtRk9SQmNBU0pXTDZmTQ?oc=5",
-      "published_at": "2026-12-19T20:03:16Z",
-      "label": "threats_buildup"
-    },
-    {
       "id": "d1384a8f1664e24e8c34b8a9",
       "title": "Manizha Bakhtari: Absence of Large-Scale Armed Conflict in Afghanistan Does Not Mean Lasting Peace - 8AM Media",
       "source": "8AM Media",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUWlhMTdIeGZkSkFmUXJGQXhXSDU5emRWSXo1MXNta3VxdklBeXFsXzl5b2pINUt5bzd6cFhzeG9pYVlxVXcxcmszc19NcVF1Q1VEdzY0cnhkdEV6MWtrQzNiTjNRakZsWnVLalhtRElwSUZkRWcxYXFhMTBQVlZDWWdjNE9RV1FsZDV1Rl9wRVBIU1l5amRCNkdmcGgtUTRRekY2X1F2VndNOTNKSU5fLWVOZ2RYczVTT3c0UQ?oc=5",
       "published_at": "2026-12-19T19:31:16Z",
       "label": "background"
-    },
-    {
-      "id": "222dd2eb9841a325f5b34ab2",
-      "title": "EU Condemns Russian Drone Attacks on Merchant Ships in Romanian Waters - Kurdistan24",
-      "source": "Kurdistan24",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFhscGl1LThudmg2dG1YYVVmZENXa0gwRlYwZm91bFZBcFo5Mk9aNk1ka1hwOWZNNW50eWxYZUdhUlNzUGs1S3dYTWE1b0xFM3dLQkRTNTdBelVZdVZqNUtkUm9YbDBLTlRWS0lyaC1Pc2YyV1h6Wkc0bl8yaDByRXhnUi11NE9QYjdzME5sLUtzbktMcDdIYXViYWdtV1FBVGtpcDJjaGFFZGktWlZwYk83UE8?oc=5",
-      "published_at": "2026-12-19T18:52:00Z",
-      "label": "reported_fighting"
     },
     {
       "id": "f1ec4cc0f4d1379176a35129",
@@ -187,14 +187,6 @@
       "label": "reported_fighting"
     },
     {
-      "id": "274f40aeb26a063211176805",
-      "title": "Two bodies recovered following Israeli drone strike on Lebanon - وكالة سبأ",
-      "source": "وكالة سبأ",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1alZNQkJ2QU9DNFpZSm96SEtSSURxaUo4eTEzb2M0YzJXdTNyeHZJQ3UtOHgzcDNTeGRfMEFjUUl0MjhTLU9UVkNVcnhkMEE?oc=5",
-      "published_at": "2026-12-19T16:20:51Z",
-      "label": "reported_fighting"
-    },
-    {
       "id": "f187b237516e87a22bee0d9c",
       "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit - Al Jazeera",
       "source": "Al Jazeera",
@@ -219,6 +211,14 @@
       "label": "background"
     },
     {
+      "id": "f58665edb8f8737b0c346c1f",
+      "title": "Romanian president says Russia launched drones from Crimea in attack on three commercial vessels - Українська правда",
+      "source": "Українська правда",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0RkJTLVozcEM1bW5KNTA3RkRBck10U0RQSW9WcFRjVklzTVc3eUFySmlERFlFZ25CdVV2NmpaVlBzdGpmUTE4LU1FMXU4UHNmbE9MLTZ3a3lkbjhlTUFfOVl2THfSAXBBVV95cUxPa2tZZlNycnplUHlnakxqNUg0X2xMMUEwLU8yN2ZGU1RpYVhrM3F1Q3NEb2VVaTZjT3RDUllBakM2cDJQWl9sMzJ6eFVoS3dENVdrbURTNkozczh5WHdhcFl5NV9NSmtMSkFlZ3p1WW5n?oc=5",
+      "published_at": "2026-12-19T14:31:00Z",
+      "label": "reported_fighting"
+    },
+    {
       "id": "13e8e448c3ed774ed5eff36a",
       "title": "Ukraine Strikes Russian Shahed Drone Launch Base in Primorsko-Akhtarsk - Kyiv Post",
       "source": "Kyiv Post",
@@ -232,14 +232,6 @@
       "source": "Українська правда",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tcGhYQTlXYjJUdUNPNm5jVDhLTDlSNmYxNjZHNHAzeDdQNHVjak1zbEJpVnU1NWcyMUdUa2hFb1gxN3dJNTR4OENFVmxJXzNzcW5VUXdLRFphZUlCc1gxc2c4Y3DSAXBBVV95cUxOQU16QTY0bEFzS05reWdReFpHemVQM19NN25lLXNhWHMyRXh6dVR2b2tIMERuQXBQMU1FWE5tSmgtWFFfMncxY3dRWTZEUndUanlOMjRzOUFmbnhNYUxFSUlkVnliR2llSkM5eU9jUVMx?oc=5",
       "published_at": "2026-12-19T14:21:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "1cea869800f001a892d8e4bd",
-      "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
-      "published_at": "2026-12-19T14:12:24Z",
       "label": "reported_fighting"
     },
     {
@@ -272,6 +264,14 @@
       "source": "TRT World",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Gak1HYXJNVXY5WW5vc190YkJMME50U2xXa3JXRlFkcnhZeU13SWthb19qc283Um9feFlCQVAyenBRb1ZoWEhsSUJ5djlpbmUwM25UN3Fqb0Y?oc=5",
       "published_at": "2026-12-19T13:53:39Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "be6b36054453366f1f8a7ea8",
+      "title": "Romania accuses Russia over Black Sea drone attacks on ships - Arab News",
+      "source": "Arab News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFZBRDJnSGRXUUlxRjBFb3EwaXNPemU0WHlWcTN0V2ZSX2R4NjZ6ZUhOZDVFM0xjZjZQZEtZb3c1QkdKcXgzVGc2X1hTeXZtQlRzM3R2ZE1nTVNWSkVrRHFLQ0NUNjJlWkJFZ2lpek11dmsxVEpUaUJjdjAwQXVIcktKOVpXNXhQN3ZCU1RTLU1FUm9uY05taGIyVEpIUVBR?oc=5",
+      "published_at": "2026-12-19T13:37:24Z",
       "label": "reported_fighting"
     }
   ],

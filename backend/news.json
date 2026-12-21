@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T00:56:52.406767Z",
+  "timestamp": "2026-12-21T06:42:21.869454Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -18,36 +18,140 @@
       "items": 102
     }
   ],
-  "archive_count": 3761,
+  "archive_count": 3781,
   "window_hours": 24,
-  "story_count": 76,
+  "story_count": 74,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 10,
+    "background": 7,
     "threats_buildup": 18,
-    "reported_fighting": 48
+    "reported_fighting": 49
   },
   "class_shares": {
-    "background": 0.1316,
-    "threats_buildup": 0.2368,
-    "reported_fighting": 0.6316
+    "background": 0.0946,
+    "threats_buildup": 0.2432,
+    "reported_fighting": 0.6622
   },
   "articles": [
     {
-      "id": "3e58f1eb0d2f1d4edd41205f",
-      "title": "Gunmen kill several in shooting as Colombia sees surge in violence - DW.com",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYUdzUXk1cThqZHdvajhCUHJSZ3d2anp4Rk40OFVrcGNuNUszTHFDOXJIR0s5cWdzbWp4am43MVdqNDZTYnZsdWJvZVZ1c2MxNGRSZFNrVWhjUFBoY0RZZHpOcE5SS3dyb0ZjQ3hwNjgteUtpTk1lU19IWkYxV2pXeURPR0NTM3BnYkJjVXJNN2NONWFhZUlzeVUwYktYaExD0gGgAUFVX3lxTE5ES0RNTlFpVEU0Um1LQkxwNkliZDZFN3A4Wkt3UUczbHMwSU9pU1ppb2NRMVUxdFdlQkJoRE1QcDNUM1VVcDdPZkctMGJ5SVNvOXUteF9haE5BWDJDNzRPRVRHc0ZtYWhTZXVFakh2SGd3M2hYU0c0aVBpWktfVmlnZjRpa183TXliM3hvLXV5TGdrVjJUTHVhdG9SMlNGcXE?oc=5",
-      "published_at": "2026-12-21T00:31:45Z",
+      "id": "8ce2dc82e49be404b1267241",
+      "title": "Israeli Drone Kills Three in Gaza as Israel Targets Displaced Families - Palestine Chronicle",
+      "source": "Palestine Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFBsRWJkR1VOeTZYZE1WVkJGcUhvN2ttSjNybFpTeXE3YmpZOUd5N3hNNjRjWDZYNVFsNlpsV3VpRWhiTDBNY21KVnFJMXBSWUZMS28yRU1VVkpXQzZqYS1JTkoxV1owLWcweXJBbmNMZnZJQmZ2LV81SkJ5bTFLTVRzc2NuNkVNd3AyOE9jYUp4eDFVMmpxN1NaS2M0OU9kV0hvQWU4TUhfdw?oc=5",
+      "published_at": "2026-12-21T06:38:11Z",
       "label": "reported_fighting"
     },
     {
-      "id": "2234ea468f1fc78bd4dd72bf",
-      "title": "Drone strikes near Sudan's Nyala reportedly kill dozens; rights group blames army - ANI News",
-      "source": "ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYW9pRHFNZlRMaWFIM21nUTRqU0hVaTh0dUdQM19uZ1hyMGhTbTRPZG1rVFQ4NDBkTFVmcTdmeFJKaFlDRnNwYk1ILVdwUEpwU1d3eWQxWmVKMC1vMmFOV3pwRllCWDNiZGFYeGRNd1lRd2hld2hOSHBFc1dyMkhMNldSQjFsdWVJSVFiYmNlSWhOeUp3RExWOVF5d21HOG8xa2VyMFh5QVUzZzR0cWRaUGVRald3aEhXTU5paDktV0xwLXJySHl4ZjhtUFlxSVZkLWhUTUJwWQ?oc=5",
-      "published_at": "2026-12-20T23:42:00Z",
+      "id": "bef4e4b088c90fea637afefa",
+      "title": "Missing Turkish captain found dead after Black Sea drone strike - Türkiye Today",
+      "source": "Türkiye Today",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkNKWW1Xc3kwbEtnUEl6eEtOQ012TjFoeEVTeGFHZkVJZzhPdHhaUjdlbTZPNDR0aTM0NlE1LTNLYnV5VTFCY21KT2hQQkdQSlRpd19TTTJlRV9qOXY1aHgycEtfczJ0QzdwdVJyOU8xOEV4RWlBdDQ4b2hPaUF6VHE0Y0VQMmxRSG90SUhIV29lR0RBQklaX1VhcXo3b1RGMjhGOFZOQUNUQQ?oc=5",
+      "published_at": "2026-12-21T06:36:50Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "d30e6e547b67794196da64b1",
+      "title": "Kyiv ballet presses on after deadly drone strike outside opera house - dukagjini.com",
+      "source": "dukagjini.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdDNKdWNjQm42S0VHbFBzS1Vva3dETXR4Y3V6Q3pEaC1IcWZIM2NkZF93MGE2a3hFbmt5VkJiX3ltQ3JzZjlpNEdoZGJlSks3bWhkNGs1Vm92NktfY3VrcTJRVkZFR1RSM1JIeW44eExpZ2YxZXl3ZThqWUJPX2o1R3ZCU08zR0Q0MWNFaVMyUGE2VWc2VDJlNFpEYlExUUVXSEJjR2Z3?oc=5",
+      "published_at": "2026-12-21T06:22:25Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "fc808281e772246bc3a2cdb3",
+      "title": "Mali Military Drone Strike Kills 10 Civilians, Including Children, Near Mauritania Border - Arise News",
+      "source": "Arise News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHRJb1J3RXJfN1d4dndKblB1MDFTeEdCLTBGQ1Vja2NsMmphSDZtT0N2NEVHWVQ0TG4wZVc1TGl4QmN2N1RxMzEtajRoX1J4WmtYVTBDOVBoZjRNZGE4MDZFQ3BJTjJ0WFRsTlRHWXREWWFodlVpMkhHTjgyajlCYk44YzhYQnlsT0lPY0NTdFNWQU85aDUtQWJmSXdhX1N6cHRlZ2VRZXJjV3pqZmc?oc=5",
+      "published_at": "2026-12-21T06:21:29Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "03c9f41e5e7e8f2ad519952b",
+      "title": "Sudan Drone Strikes Hit Displacement Camp And Market, Killing Civilians And Children - Arise News",
+      "source": "Arise News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcURHTklENmJDMVBlS05NMnExbjZ1bGR0LXlVNTdTaFh3RW4wOEMwRkoyMDEyc3JHVWRBamU0S3VBRnppOTZYclc5cFdoelFISHF5UnhRd3pEeTItWkRzYVVMNk1mYjREZ3dRaWdIUlRhWVpMT3lzZUFMc2xORzFYWWFBUDdFZGpfMTdBYWZBUkpwT3ZhYWxGT0RnVUIwdF81UHlOem5hUWs?oc=5",
+      "published_at": "2026-12-21T06:21:29Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "9d52b08a36496d7b05e8582b",
+      "title": "21 Indians safe after Iraq drone strike, 19 after Red Sea attack - Awaz The Voice",
+      "source": "Awaz The Voice",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGgtUG53YmpqYkVtLXJpTzFqODRvaGIzQVEtcElVOWprU2FITjlMUnFqb1RtdEtQc2R6TWJpVkE4MDFYWTZlWUdjMmpDeDVCVjF5RjFpSlQ1M3V3LTc1cWE4SzhoSV85Y1hRbEx1QmdyaEY4SmdvamJ6WDFwVGxnQ0NUeWs4bjEzUXZXTUwxWmVla1Y3MVNCSlYxXzF1aWFwRjlQeDJzTFhmZkU?oc=5",
+      "published_at": "2026-12-21T05:49:08Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "02f807195c5e9c2ed5805645",
+      "title": "Drone attacks reported across southern Russia, Krasnodar advises children to stay home from school - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX05jNFp0eFNZSHEtVVVJUzQwS01EZ2JNMy1XZHlkUGxTQXFuSkxuc1NpMXZuMW9hSVRNeE9FR1RTVl9mMndoUnJhWDZaYVFPUnhERmM0WTZvRU1DbTJsTXgzVWdlVzZaTS1NSUIyVWZkTGY5NEhhYWtWMjJSYWkxa3ZtLXdESjMtenU0OTNrQml3eDZUeG9ieHJqV19qTG5HaDVSaF9vRUZ4ZVlzaTF5VzRLQ1pRaHMwR05BaXQzM1pVX1RU?oc=5",
+      "published_at": "2026-12-21T05:45:28Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "fe3e78b360609d3cbd177e63",
+      "title": "21 Indian seafarers safe after drone strike near Iraq; 19 more unhurt after Red Sea attack: Govt - Madhyamam",
+      "source": "Madhyamam",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbUh2TnJqVDFLQXdvUE0zcjhuOUNfR2RsV3pCZExkZ19NNUFLQ1ZsV0p5bmxzUVFFeEVfMFJlN2k1UHFJT3R0N21DdEpNbHc0Wm9vMi1sVldYc0JuZG1hNVROT3NsUUFMTGhxYXZxeE5pUXJGZ3VWLVNjTlZuSzVBTy03eFphalpkS2pVcURoX3V1Z1RXdnJkcWtxT082d3VjY05jcDl2azFaS1NmTl80UHlFTDFoU183Q0Mwbk1ub2QzQ0VfYnJ2MnJicjJQTXNvZ21pMmVwbko0UdIB3wFBVV95cUxQT0JsR0lYd21TVXByUUNrdndlaU9VTnBhNVpoUEZVQ1haQTI4UU1tOGIxN2ZqX0JrSFZFc1lUamo5YS0xUGRzT2s5czFHdkZpSU4zYUp4NGw4dWtwMUlXWEZrUmtTSlpaTTlSd2RMeGFZT1B5emRtVVIxSFZWSF9hRFJOa2lWV201LXlzQVdqcF9tOElZdmdiQkdoRmxxbUVFcXZwRVZqMl9yLWxIR2g5NUl4SExlMkdhNEFnUmEyZHV0dk9fWFFfZ3YyZ1VKWDJfUVRLbnhQR01TTWF2RW4w?oc=5",
+      "published_at": "2026-12-21T04:49:44Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "fc6ef07b5e9b852b1cd05c77",
+      "title": "Bundestag Police Act: Germany’s drone defense must not stop at the factory fence - Table.Briefings",
+      "source": "Table.Briefings",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaklKY0F6MndtV19hbDUwN2FmdF9SNzZEd3h5TnQwQldXU1JHcktqQUdjU2Zvd184QzRKN1FUWVdLNXVrV0RfYWZiX2N1bnYxMmVlNjRIaGhNVmZoMmt5RXhGZGo1RmhPYjJhUGs3VjE2ay1jc1R2QmdIOXJtdk9sOTlOWVZ5b2cyUWZZTEpZN3lDTFJ5RWI0cGUwYTJSNWNLMlVUVU1oUlFrRHRLREE5ZjZLSWJYR0FyTHc?oc=5",
+      "published_at": "2026-12-21T04:42:30Z",
+      "label": "background"
+    },
+    {
+      "id": "2e3357dd34ae3d9155281e17",
+      "title": "Russia repels drone attack on industrial area in Nevinnomyssk, regional governor says - A News",
+      "source": "A News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkUzR05LOENJN2RTX1ZWTHlUeXV5Y1MxcGQtVHlSV1RWbkxmSm1scVFYcmNfUGREZzNYMlRCQWZKT3doTjI2NHdMdEk1Z09KenZrS3VRazFIbHh2QjhGbXlpV1E3NWhFV2V6LXdDZzFCZVRoX0NoaG5xOEI5c2FRcGZnSkdvcFYzRXljZUVaTmMtaWlqY3lyMTB2dmlFTWp1M0hrZ1hsTEpBVENWc042dHRpU2lGSnk3TkllSU8xV0tUWDlF0gHKAUFVX3lxTFB4Um15bHVLRXVCS0NhMlBpVWtBNFNsX1BjYVVuWjlSVGJKY2NPRUpWbllDTVZXeGRMNWxSMGYwVi1Nd3VYNFJlb1ZlU2ljanVtcHl2NUZlTW8xMV9DRzRaajhBcjAtOHBWY1M3NTZuNmVOaW5PVGY1a3poOHlGN29ZTmFKLTBaNEJiVm9lOWtMWEQwcGVZQUdoQzhaUTNfQjU1WWlYV09YMW8yc2ZrclU0X1FmTDRoaWNRRVhkdkdrbnVjcGYyS1FrdGc?oc=5",
+      "published_at": "2026-12-21T04:11:41Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "553324d692793c65741dbaf2",
+      "title": "Ukraine attacks Crimea’s Kerch Bridge with 200 drones and missiles, suspending train traffic - Los Angeles Times",
+      "source": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQVgtemlrLTA0VXZPTVE1Ymt4UmRyYlFhbDk1R2EtRXZhQ0J2bWtqYzZrRnNqTHJvVzMyd1pTbFdra1hoSXdLUkNhcmVZVmlDNGdVSm9RR3dGVktudGlVbmRIcFg4S0lzalpHY3IxLWpPdF9YNnV1OXFZc0xXZGtYczZoZjJRTEVXN25BekhhUlBva0xLMnk2dmctYzdMS25WUXBzOVllbnVhQV93T2NFRy1oaHVXUQ?oc=5",
+      "published_at": "2026-12-21T03:18:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "808b053c7a438bf4c9cb98b1",
+      "title": "Drone strike on football field in Sudan kills 13 - Daily Observer",
+      "source": "Daily Observer",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlWHZIWmNXajRlZ2Fha2I3bzc5TTJIdzFxTW9VMmxxdENXa2FWY2VKQ2l2Ml9PWkwwLVNsUUUtalRFM0VuTWZ2VHhB?oc=5",
+      "published_at": "2026-12-21T02:33:50Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "e91aed588d47da3876e0d091",
+      "title": "Retired Turkish Air Force Major General Says Turkey Needs 300 KAAN Fighter Jets by 2050 - ssbulten.com.tr",
+      "source": "ssbulten.com.tr",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZVdUdFVDWkhPYVZveko3UE5iMlZOMU4waEJIdWJzTjVKZ21WaTc2ZkExdG53anZybEFyUnllbUllRWxFMjUxdFZHZXp3NEZza1FldmwtVnJFeVZRY1pRQ0ltYndBRjYtamJSanFwS1lqOE5IYncyQVMtVGZNbU5hYk52WXFMQ2ljX0ZTUlhTby1ublF2SDJ0aDVFdFdJcUEtRS03TmZwdGF6TlZQY2dZbExIWWg2Vi16Q0F6WVVoVXdQZ20yVjg5ZmNsOWZneDg?oc=5",
+      "published_at": "2026-12-21T02:31:31Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "ee0181e2461697d2b8e5858a",
+      "title": "Drone attack affects two tankers off Iraq as shipping risks mount - Investing.com",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUpCMC1SV3VGdzZFX3loUC1vblRtUExQd25OeDRGY2hoT2gtTVJKUjhBTThoTERSR0tDUXN2THU3Y0xtZFNaNDNDOUxqY1kxUmxDZEFlVkVRbkpackJDaGl6dzFmSEg5aVc3OWJRM1E2Vm1TVk5LbXpfRXdtUmg2RVdiWWFPM3h2SGFnaDF1NTRaWjN2c05qS21peDN4QU5yTm9fWl92T3daMEw5eTI3RzI0d2JBdHVM?oc=5",
+      "published_at": "2026-12-21T02:00:05Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "3700ba8bdc9199cdfa523cd1",
+      "title": "WTI remains below $81.00 despite shipping attacks, Jeddah drone strike, supply risks - FXStreet",
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcEJnNGRJVzFTSkFWQi1aOTM3N2tJWGxwZ29zSGhkdXA5aWdENGxTTzBwNXlBV1FuYjlQNW1RX21nU3FTcEgxYzU3RUZsV2J4cVIxTEcyOFNNaHJ0bWpNOGZkWWIxa1ltYVhlc242ZUtpT29OVkk2eElXLWtVWVo4YmZJZ3FULWZnOU5yRWxsUUlITzVuOHd0SFJZZUdXNG92RFYxWEZXbHVLNTZxS3AzcDV4REdBTnIyWGpHUU1WNmY?oc=5",
+      "published_at": "2026-12-21T00:56:30Z",
       "label": "reported_fighting"
     },
     {
@@ -67,11 +171,11 @@
       "label": "reported_fighting"
     },
     {
-      "id": "76ee82dfb6ba91e01fbb7e40",
-      "title": "Satya Nadella proposes early AI access for cyber defenders - NeoTeo",
-      "source": "NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzNzUzQ1V2pXVnNRZXQwX0FiYkprQmJhMVI3ZmRyN21OdC1jZFVQN1hGNnM5RW9LMEU2Ri0tMTA3YzRtdlN5d0tZVkotaGp1OV9Gb0N4YUZkLUprOGw2RWpnUjFEZl9BeHJqbGZvMHRtbEF5N3V5ZllWWHZfZ0Z1NlR3R1dMM2g1eUdoRg?oc=5",
-      "published_at": "2026-12-20T22:42:30Z",
+      "id": "85bbb44038f19c87c2d34beb",
+      "title": "Zelenskyy Hails Fresh EU, Canada Funding Amid US Aid Uncertainties - Radio Free Europe/Radio Liberty",
+      "source": "Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVlU5SmJyUEJzXzd0bDZMUEQ3NXFyVFNNNE50WGR3bUh3XzJlek9YMnc0SUhJajNQa2ROb2hFckw0c1FMVzlEMFNVbWpGclFHMjRCRlpvQjNvYS1HazlOcVNJZlBQOEc2YmJsQlBfbEZnQl9xZGlZVWZEdTBMOXFSMVVPR2haQkljUnlzMDFPSnNJUTU1QkFz0gGaAUFVX3lxTFB5SEdLTTB0SHpGaVlLcm55empXV3cwT3VYRHROeGt1cTJjaXc5YlJlUThFampia21sdHpmTGplaUVabkVXNVhZcXBvNlN6aVlxakQwSEMzbDB5bjlEQ1Z4TnBWZFR1VGFLdVY3c2FJZ0ZMcEM5Z1lfV0NFMnl6TVd6SGo0MWkyc05Ba2pEWndjd2FiVk40MlA1X3c?oc=5",
+      "published_at": "2026-12-20T23:02:20Z",
       "label": "background"
     },
     {
@@ -91,30 +195,6 @@
       "label": "reported_fighting"
     },
     {
-      "id": "ea1b2939a182375453ce027f",
-      "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYUVzTlhiZ1hISXRPazFncTF4R1p6d0dIbWltcXVCdjc0X0RIWEhyeTg0RzlFaXZ0YlZDM2ZDYnNkWl80dXRZUkpyaXNLUWRQYVBFQW5aSkZPVHhnbnhQcWNxZGdfVjNXMGZiUlFoeGdrV2xWR1ZHWlZkeG1VeXpTYjRiMmw1dW1iblkzempxdVd2M3JNZ09pVGNMaEpLSDl4VEI0SGVNdTgyWHliU3IwajBSaw?oc=5",
-      "published_at": "2026-12-20T20:36:26Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "7a38ff8f8ba2ef427f274621",
-      "title": "Palestinian killed, three injured in Israeli drone strike on grocery store in central Gaza - WAFA Agency",
-      "source": "WAFA Agency",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XS0VYc3N4LWxrUjJBdmRPR0V5U0dSdEF2dkdHenFxdHVJXzhCTThLR0t0RFJobU5QYi1Zb3VIR1daOVh4UlZ0WGpIU05yOUhwWEk1aG1WSQ?oc=5",
-      "published_at": "2026-12-20T20:34:05Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "542247b488d3db1b964374da",
-      "title": "Iraqi oil tanker targeted by “unidentified drone” in territorial waters - The New Region",
-      "source": "The New Region",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Fd3JmLXVNYXRJSnJudVBzYTBOUzRHR3lTWGVCMkR0RVBhQlVudFpyQ1dET0daNlAxZGw4MFBFQVhSQmdkTHROTGNkdw?oc=5",
-      "published_at": "2026-12-20T20:06:42Z",
-      "label": "reported_fighting"
-    },
-    {
       "id": "7ba61cd61f3984e126b80dd7",
       "title": "EXTRA Missile: Elbit’s Long-Range Artillery Rocket Explained - The Defense Post",
       "source": "The Defense Post",
@@ -129,14 +209,6 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMmxSUFoxam5yNkxQREVKZW8zSzFEOW5vdGphR2hqc1Z1NGU1QWdtdjcxbEVvSGxuTW1HSFphRDBHNE9YdjlDY1Y5RUVwZDBlZGE2VWxkUTRuUFRTak9LUC1PVnhsNF80bGFZd3RQSVFuR3BLS2dKcm9xQm5SdDhTRDJCMXdMMFpWMVAwQUVVQldNd2JJWXIwYm15UEJ5QzNaaUwxaFI4Q21mVnR0R3FXZjR1aEFqZC1jbU9ZWERsWHlWajlWVWJSN2hHUkg0SERCYlRxT3hYTTRwWHFWZ0tCSWtCUUR1OUc50gHuAUFVX3lxTE4zOFprblR0Zk1Hbk5MbTFnRUNKYkd5Q3JTTVY5b2gxZ3d2eWxCb3FmcUNtZENjanM3SWRfNldGbk41N1JvVzhYeEdYR083YXkyTmtUeDhuUjhHbVFBdU9veFNaU0RYMHA2S0RMV2twTWpwaHFSVENQTms5Z1Q1NFBhMTVINWwwU1BLcndHSEFKaUpzbUFxY29YU19QREpORVhQc1pCQ1RQZlUtUEZrTzVUN2ZpaXR6dmwzLVFGNHU0NEVQQkttTnM5bnZVUHdyMEdiMUR4Vks5TU5tWFRlYi1jNlN0a0pPYTNTUEZoZ1E?oc=5",
       "published_at": "2026-12-20T20:03:02Z",
       "label": "reported_fighting"
-    },
-    {
-      "id": "63ac2dedd84f106c7f29c7ee",
-      "title": "A Czech planemaker will build Ukraine four L-39 Skyfox jets to hunt Russian drones, while Kyiv still hopes for the L-159 attack jets it first wanted - Euromaidan Press",
-      "source": "Euromaidan Press",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOSXNmU3MxX21Dc2J2a1JuenNaZTZ2bVQtLUVLWFg4SGtyb0dhU2RrVmYzeGNMVjNteno3VHVQbWpvRkx0SGpPRnk3bWtfampJTGc3bUZTS3FRRzNwMVhfaVNLcFdwMFdROHNBeEFkRTl0eC1pZFlRWG0zdXdnWVNGS3RsWlhmcUNDUFNOd1RlRS1QeHh1NEJDdTRGQnZqTGtHWXpJRzVuTUp4M1BxVnJNUzJrVGtuRnlvZVBUTnE1amVOeWtJZ1FWSHFldW8tZ1NjN05CbGtudWRIOGRUaFpRcjd1SENUQVphVko1MDhBaUpBSEt5M2t3RjlXMjNlNnQ2REJVYkRjcjNzRkY1bDlTV2dmOU5NZw?oc=5",
-      "published_at": "2026-12-20T19:57:34Z",
-      "label": "threats_buildup"
     },
     {
       "id": "a3e92ed25f0a6a78f65802ee",
@@ -160,14 +232,6 @@
       "source": "Daily Sabah",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQem9UbXp2SDl0RGc1SnZxYzhWSHRseUlUSTdOQUtZZ0xIM1RzMHMxM1I2cnVNazViMjdOaXJHbWFfb1NhN1VpelJ6Z2xsOVF1dDVQeGd2Q2lXZV9rWDRORGZQLVZxeUJJN1VQTmtpaEo2S2pXMEJhYnpJMUhXZWtKRGptQjdBcVlKejk5d2dmbkV6S3dSYmkycWxzOS1laHZpUFVhMTZlUWlyd9IBrwFBVV95cUxPaklteTFHUFZUVjl2TXZqR3dOWHlLZF9fTWNwZEtoUjVEQTZhOUNRbVNaeDUwdVM4MWE1ZUd5VTVLWHhZeXpGbXBSRDE1dXNHaXdZaGFIaWlXMFl3RG5pOUpTeXdiSlVQOW9xVXU2SDBXRmpOYTh4ZGlhTXViTmNmTEVjQWxKbXVGMmx0NlVTbXM3d0pqVDQteHNWZ3MxMml3eDRGYlMxY0p6YkcyUVFR?oc=5",
       "published_at": "2026-12-20T19:20:33Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "f2a69318a43eb90e5c5ec909",
-      "title": "UN Reports Dozens Killed in Nyala Drone Strikes - Oz Arab Media",
-      "source": "Oz Arab Media",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xWWhtVFR4YUp1UV9aSGhRZHp6Mjlfbm52aFVCdHlhMzhGOGYxTjJ4QVNvLUlLUXpCT2dxMmlmQjgzSWdzVlpUQXVDR2tEM0FYTldOTUZvd3RGMVp5QW1LQTNYS3V6WFBXbWdHcTkxd2hoUlFuakUwaA?oc=5",
-      "published_at": "2026-12-20T18:30:37Z",
       "label": "reported_fighting"
     },
     {
@@ -195,83 +259,19 @@
       "label": "reported_fighting"
     },
     {
-      "id": "d9651c760d2029e3bebdf7ff",
-      "title": "Israeli drone strikes kill three in Gaza: civil defence, hospital - CNA",
-      "source": "CNA",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYU1Hbmg5N2tfY1BlTHVtQUVHWDJFemZRSGZUZVAtcDRzN3lIdlc0X2k3M2ZBS3JaNHJ0bnVBZDBuenBYMktwanNvc2xaVFF5R0ZVX2o2LURPSUZFbEFLRF9wenNmYVgzaUkzcnpQN0JiV1A1Y1JBN0dvYkhmZTQyVDV0a3BlaVlh?oc=5",
-      "published_at": "2026-12-20T17:40:28Z",
+      "id": "7f69442325fdd43394ac821f",
+      "title": "Israeli drone strikes kill 3 in Gaza: civil defense, hospital - Arab News",
+      "source": "Arab News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRnROMFdCR0JsTmlDSVhFX3J2cE5zMjV1a25Sc3cwd0dXeFExb0dfMlhraEttRWR4emFWRUhJMm1ubU90bWpkdWVNUEZPVHU3dm1TVGFUb0Z6U0tSeExGYXo4M0x2RnhGUzg3bmRGVzAxZlJwRXFGM1RFaHplV1pDUTEyRE5ia05ZRGNyQWgwcTRJOFhXZFdsSXJNV0hHeV9LU2llb0F6RQ?oc=5",
+      "published_at": "2026-12-20T17:48:17Z",
       "label": "reported_fighting"
     },
     {
-      "id": "5d9b1e796ebd9dfc4a353d4c",
-      "title": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says - The Kyiv Independent",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNG1wdVV0bkExY2xzQUxHSXdkcU5VdjBBdVVhNlhTeTNtWWlDVi1qLUJyQmVYVmhoZHU4UU83WFhuM2N1Tk9USDFaZ1Bfd0hDd0hwMmRUNEdVaGxnZzd4S3BWdjN3WlRSeDhxdXkwVERiQlpDSnBLV0xKTkNPejl2UmZpejJtZjh0Z1VqYURSNENCOFZfdEFFR2lpQTZVekJwaV9JX1BSYw?oc=5",
-      "published_at": "2026-12-20T17:31:06Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "3da6c073373a8a5e1a7a2d93",
-      "title": "Why Israel needs an Independent missile corps now - Israel Hayom",
-      "source": "Israel Hayom",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNHJJXzROOGxFNjA4XzVtRU42NTRpY1hIUGtKSXdOWXRhWEhBOWdMenFFYzEzTmtUMHBWTUxySDRLRzFtLUpWcF9leWc4d2ZHMW1GSFl2dHVrUldjYTBncnQwMVM5eTh2OS1JYzFkMjVTVlVlYXpMRHZaRTZYY0dHS1d3dHhiQmJQUW1kLTdYNnZENVk?oc=5",
-      "published_at": "2026-12-20T17:27:16Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "5521ca94b24d12bdd7dab984",
-      "title": "Sudanese Army Drone Strike Kills 13 Civilians on a Soccer Field - Yemen Online",
-      "source": "Yemen Online",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wa2VPT01hRldwV3RMcm5iZDM5NEs5LW04dklKNTNvbnp1XzNCSWJKWkdKUlpWRURFWjN5X1NvcnNoLVl0TFRCNFRLRnR1b1g2aDNZ?oc=5",
-      "published_at": "2026-12-20T17:05:13Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "9647c1123bc3bc46c5f77a21",
-      "title": "EU Allocates Billions of Euros for Defense Procurement - Israel Defense",
-      "source": "Israel Defense",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40bndoRkNJeUE0TUYyMDVaV3JBNHB6blRDOVpadTdHaThyUVNYcGFKcnpwcm00b2pjNks1cWw0elpvdzBKcXAyRmFCR1Vkckk3bk91WjBaY0Y?oc=5",
-      "published_at": "2026-12-20T17:00:10Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "2d0518446d5376cef94f7bf9",
-      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmPSAbwBQVVfeXFMUEZGRlpqbzNHVVhtdUY0ZkFxRWtBcWRLQ1JfQ1BwVGlrdmFlYmlwTnlNVkphQ3RJMzA2WWp0dFVqdXJDRW1Hck1FT3QzYkY1azRTeGRMNllneW9RTzFrX3kxM2ktLUwyaXdGUzRVTWJlSkpLOTkxVlVYU04wNEZ0YXNaeGRScHVHQVliTGtMVUVoOWdLX0ZmdmNrUWJfZlZnaDJiRVViWkw5aHFhX1JOMngyWGVXNzRPRTI1SmY?oc=5",
-      "published_at": "2026-12-20T16:56:51Z",
-      "label": "background"
-    },
-    {
-      "id": "2f587e646dbd217648a2d560",
-      "title": "At least 19 killed in Darfur drone strike, rights group says - Yahoo",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaUQyUE5KR2poZkpkcldHdEpCN2p6eFFPSzZWc3NualpMVWtjNXF6YUVJSVFQS0V3TFdBQVZzd0ljWWFlSVFRTFhOZjF2QktuLUdEcTZuQ1dtUExQY2g3WGZlWC10SjY2NDJ3OUZBQXQxNHFrelJ2RGMxdlQ3bkp5Z1NWY05BSkF2Vi0yNHR3?oc=5",
-      "published_at": "2026-12-20T16:48:23Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "0650ad72104a00c41a29dc83",
-      "title": "Sudan war: More civilians die in Darfur drone strikes, UN raises alarm - Dabanga Radio TV Online - Dabanga Radio TV Online",
-      "source": "Dabanga Radio TV Online",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNWNxTWFuRUs2NnZRb21pMHFDME9PM0h2NFZYNk1uLUxiM0xmR2xZMmVrakdGUEk1MWE3QU5WYjVlaDk5RTNGbVNqNm13djQwWUxkOEs3NVdSSUY2WDMwVW9BVEw1alVfYVhES2ZocG5vaVdIbDEtUzR6N1QxdDNZUFJ1Q2NBRDRMdWczNlJRdndiTUVUQUhHMmYxRzhEbUZsdklsbWxrUGFQMzhjZlV5eTJ1REIyVnpB?oc=5",
-      "published_at": "2026-12-20T16:41:41Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "710347dc501b7216d3d3597d",
-      "title": "Crimean Bridge hit in arch, support, structural joint, and rail bed, DM Khmara says - The New Voice of Ukraine",
-      "source": "The New Voice of Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0RrMjlRLTd6X2QtRUJuUmpLREZDaXRCZS1QZ2JyT2JZeTUyanpYWkpBQnY5cFpZQWJFNmVXZWUzOGUtRGdwb3ozQ29VeW1kNmhIZ1BzQzJsMk5ULXJWQTFlalBVVVA5SW1Eejh6NG1IZVA4c0pnellNcTFoUUNUekNiaGg4OFU3TXBzRk42QkVwVkdQU1VwdWtyVHRJbVFKaGxjOVF30gGiAUFVX3lxTFAyMFptekY5cUNwdDFTelphelY1bGo4N0l1RTREcGxDOEo3M3JSX0R2SGI5Z0x0QVNyam9Xa1NEeHhLWmY3Vm1vTWJxUXR5dXJ3QUNEU1BHcHFqTXNzVUU2T3VkZjY3SGQyYl9aZmdvOXA2LXpGN1o0Y0ZQYTBoSHR2UldCNXNXdko5V1VwRm5TOTNGMEY4cGVwX2JTcGNVQ1BRUQ?oc=5",
-      "published_at": "2026-12-20T16:01:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "5c2a0bc8e4300d3fd0a04589",
-      "title": "Mali military drone strike kills 10 civilians, including 7 children | Daily Sabah - Daily Sabah",
-      "source": "Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXp1VnYtUTdWOV9RZjgyYVBzMUFQRjJNRE15cm5VdWRIRERXNEhoU09YMFl1UC1zZGgtUmhzZXlZUjFQWmlaUnphMmRGUHZuS0t1ZkJLRVBORVI4Z21yZVM3NHI0VG0yV0RHOE5walVoX0pOeWxmcmliV1lrLTZSZ0lMNFhvdFhtUVNPci1hV2p3LVFBb2VrcGp2OWg4QjB1dDB4aTVPTVN5QdIBrwFBVV95cUxNTHB3OUNUbGRxLU9zUHZ0c1loUWVDY3A5bl9NaFd4VnVFanhwQzM4Rko0Z0h2WW84N1lydU9tcW5YQjFmamRBTFkwZFRBR3I2azdMQ1pnT2xOZERIYi1IOU92WERNY1VSdmR1WWRoeDFxYjJwU1NDVWtOaXNwd3pJWlVHWDRUQ1hMNUQ4c1BleGJEeGVsY3FVVmdhQU5zV2JubHhJWml0dFJwbzlaVHg4?oc=5",
-      "published_at": "2026-12-20T16:00:00Z",
+      "id": "b91d0a349845d68b589945df",
+      "title": "Drone Hits Oil Tanker off Iraq - ASHARQ AL-AWSAT English",
+      "source": "ASHARQ AL-AWSAT English",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXeHI3TklEbXE5MjFhdkJNY0w4UVBKYkdTWXVmSE5rbndEdjNfWkRrTEhOWTFtT3lVeV9XeENFRlRmZ09CWFlTT3hSX0dVZjlnRTc1a19uQXFuZmoya2NUN0xZV2Q5czFTdFh2SUNHb0Z6bng5Y2hFY3NFaFU?oc=5",
+      "published_at": "2026-12-20T17:37:11Z",
       "label": "reported_fighting"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T00:01:43.763360Z",
+  "timestamp": "2026-12-23T06:43:55.581197Z",
   "feed_status": "partial",
   "feeds": [
     {
@@ -9,270 +9,270 @@
     },
     {
       "query": "https://news.google.com/rss/search?q=defense+systems&hl=en-US&gl=US&ceid=US:en",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=defense+systems&hl=en-US&gl=US&ceid=US:en"
+      "ok": true,
+      "items": 100
     },
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "items": 106
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en"
     }
   ],
-  "archive_count": 4075,
+  "archive_count": 4092,
   "window_hours": 24,
-  "story_count": 45,
+  "story_count": 56,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 9,
-    "threats_buildup": 5,
-    "reported_fighting": 31
+    "background": 23,
+    "threats_buildup": 32,
+    "reported_fighting": 1
   },
   "class_shares": {
-    "background": 0.2,
-    "threats_buildup": 0.1111,
-    "reported_fighting": 0.6889
+    "background": 0.4107,
+    "threats_buildup": 0.5714,
+    "reported_fighting": 0.0179
   },
   "articles": [
     {
-      "id": "e58a184e183765f8690eda20",
-      "title": "Israeli drone strike on car in Gaza City kills at least three Palestinians - Modern Ghana",
-      "source": "Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOamc2dWxrX1doTkZQMV9PNVluLVV2aTZIS1hadnhKOFJDVzEtSnZhMlBRQlVqWU9GOTZ0aENySllIUGdNbDJ6VG8weXQ4SUFTdGFRVnFfSmhhUk9kWWVLaUVTNHVxbjTSAVxBVV95cUxQNEh4ejVqdy14di1LR0JyQ2FfVFYyNGJqQ205UnFtd250N1lDM2Z4TXNQWjBQYTFHT0lmM0MyUnZycnRDQlZySDMxS01vbmhaaTBhN2pDWG1pQTQzMQ?oc=5",
-      "published_at": "2026-12-22T23:30:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "1f36b12e17db2ac0af0e84a3",
-      "title": "Iranians killed in Iraqi strike were IRGC members, officials say - The National",
-      "source": "The National",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNEdsdmRRdE16ZldUU1FNaW5xX0dYNVNkSC1ETkpQNEZMQzJjQlE3MER4elhlcHhTOW83TFRydEhTVzRGalpfdlpVZkZnNkpwZjJqdlBmN25ielN4RU9MZHgxVVFiT1I5d01aUWZCLXFqalFTXzE0X05NQkV2a25mcExfV25MWFc2THplaFVZa0lDUzZlaVNLX1dDaFVkaElYbXdrdDN3Y2hLQWlOWXRKRDJrOA?oc=5",
-      "published_at": "2026-12-22T21:59:14Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "0bc80297e5bb7cb051090178",
-      "title": "Russia ‘ordered drone strike on Serbia explosives factory’ - The Australian",
-      "source": "The Australian",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ29UdVhOMzNQMjdrOUVZRDJDYTNheTlmQXNtWEFMcUVvYm5NaXFQQTR0cW81MVNidmtNRUNCN1JCOEpqMmVseER0djFsS3R5d09GczVOQUJvU0d0d1pIakppRTR3Rk9PMm1nMGpFY1drQVRrTlBUOURCa2tvZmFXNF9sWFFTLVh2NDUwTkNMblBhNzljYjBWamNYcHRjXzdXVmVsQ1R2UERNUTZHUUVfNGFfaHpxbjh0eW1LLUVLM1VHVHJnYzZsQjdMdEotT0Rud2dXV1NB?oc=5",
-      "published_at": "2026-12-22T21:43:15Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "0d9813784eca9cec381350fa",
-      "title": "Iran blames US for deadly drone strike in Iraq, vows revenge | The Straits Times - newspaper - Magzter",
-      "source": "Magzter",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT28xM1RZaEVNRHZLcTBfZ1AtSDRkUmxONEEyV250WWRaQVlmVDZpS3VqQ2Y0OFRIb2FzcGhZT2gwUnpMa3QtaENFdDlJQlZtaGtWdnllSzFfMFFWeWpOejY1ZTl6RWljSURfRC1BeXlXdE50UGFMemJPTlMyd2dZT21jYVVQNURXM05GaV9od240dW94aTA0Ylp4cmxGdWppWUVQc2cwV0hQaUR2OEN3YmdrZUFuZFQ3cWU4?oc=5",
-      "published_at": "2026-12-22T21:00:14Z",
+      "id": "e06f433a7f8b96c03559d2a9",
+      "title": "SCMP warns Indonesia risks inheriting Turkey's geopolitical troubles if it buys S-400s - ssbulten.com.tr",
+      "source": "ssbulten.com.tr",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0hZQkh5VEFaLUNCbjFrWFA3VG54djJYNENzVE9MNWdlSkhKeEJGUm5KQ2xUdXRsZEpHYnFNQno3OFpyRjZSZlBMNHY2Wkx5SGhSNXpHRzZJREF3VklCcDBLYmxrQUI1ZGpXNFRqRF81M3Z0ZGFTZWZLMS0wdUdpS1NKX1JSUEhIRmNUWDY2Y0g5Sm9sLUdMZ2VvVEhiRzhPTDhFczNvdE5GRjlZYXlaV2VTdzJVSzZXUEJaUU9FRW5XaHhmX2lnOA?oc=5",
+      "published_at": "2026-12-23T06:11:33Z",
       "label": "background"
     },
     {
-      "id": "f2611eedc0d22e530b181116",
-      "title": "Outcry after U.S. drone strike kills 3, injures others in southern Iraq - WHAS11",
-      "source": "WHAS11",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaGRRc0NzaHZEcDBYTGYydHlTVldIZ1JnTTYyYWRUUC1ISUNIdkpuZTloak1feEJpQnROdXAwMG50dFJkajZkcTNzV2Z5TDdmZHlrREJsY3VHMDFqSkw5TXJzZ2FQZEZNdWtCN2xQYzJXY1ExTS1Qc1BjLVd3UWJDM3lBbTVUdFIxS1RCejBweFdrTExoX1NmTlBacXZhcS1XMllpR09DRlR0Q1l5bWx4cHNqRTZJcVN0R2ZvakM4MmdLbG41YmdIWkpCa3lVRHVoWExHZmlRS3VYNEd6d09URG15R0ZDMGhOMWtnTA?oc=5",
-      "published_at": "2026-12-22T20:46:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "4237e9873239c2e73ce6db6a",
-      "title": "U.S. Drone Strike Kills Four in Iraq, Reports Say: how 11 outlets framed it - NewsCord",
-      "source": "NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS3FFQXljNW9BYjNqa1pnTkxrb3RWQy1kUm0wXy1SVndqUzFER3VaSEFwellEeWRKNE1GMjVJcHpycHZQR0Zyb2hxR1JiOG1BcnN4czlSY19qelU1UzZySDNrb0l5T2htaURIVnFudDJQOTlJTklJcjd1RHJJVzFDRV9FbkxpYU0tcEk1M0pmaS1vUTNtMjgyNlc2Q2liNDE5WVE?oc=5",
-      "published_at": "2026-12-22T20:38:40Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "f1b56351510b471881c3ef5e",
-      "title": "Iraq condemns reported US drone strike as Baghdad increases pressure on Kataib Hezbollah - FDD's Long War Journal",
-      "source": "FDD's Long War Journal",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNXzNfVGVsNXZDVGs5T1RRalhsNlBndnlrckJXNE10VzZHSW1WQmkxejlfbmp5dThvQU5RN1dnNHdwSE1fTDJ5MUY3V0dzYmR5MkpsMDJwVC1GbXhxVnoybkxtbldGVDdrajRqS01iUVJwaTVKU1NtdE1semY2dWU4Vi1nZFNuQWpwM1poelhSVVZlVGxPdk90V0VTNHU1VGpVVnF3WXZTalluV3dKVXFmc2RnYzJ3YVZPQkFzQ29GTHc5N1FMdDFUMVZLel9NMkxMTUE5UnVjbw?oc=5",
-      "published_at": "2026-12-22T20:33:24Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "0143630837786630a1ae91f0",
-      "title": "Iran Vows Dhi Qar Drone Attack Will Not Go Unanswered - Kurdistan24",
-      "source": "Kurdistan24",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uc1hIVmRaeDFqQ2lDbkd3RUhva25IdnMzck15OTRBSlloekxUcU9lTUpaUE1TZERKWF9pNkM5SDhzUnZCandYeGZVdm1GNGlZOUlDdV9B?oc=5",
-      "published_at": "2026-12-22T20:30:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "20e3df7d57dce631a516cbf2",
-      "title": "Russian FPV drone strike on Zaporizhzhia apartment kills 55-year-old woman - Ukrinform",
-      "source": "Ukrinform",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWdsaW51Vkd4VWFVVUZ4VWVTTzk4aE1LaVNIVERRZ0Z1NUVFRnl4aWp3OGhObEk2VndIdkpSU0xySjI0dzAyVjF0dWctVkJIT2JweE5sU09Bdkl3Sjgwc0daZkpXNnBaWEVMX1E4bTI4NG1CbmhjV182emI0UVNjRVZuTXRJVGNrQjJsQUFCdWpia0Y0c0p3QWNUYWZyYU5pdG8xZWFCektKZ20ybzlta2M3aWVYa1Q2dUhTQlB2WdIBxAFBVV95cUxNdktJNUtYUlltMnl5SmpHeENGZkRaa1BJNWxZUGtTQU9hVkQzQXp0aUdxMG4xUFRfZGdnYUwwdUJSNlN2TExfbXlkX2d5RzhJaGxoVzc4ZzMtUmhtcXF6clJoRWpVdnJIUVFJQkt2aUxDU1I0ckFtUVdQN0hMajI5Yk1ObmlUZXVjdjBfelYzWGlZTWdXMTlkZ3VyaXNneng3WVg0S1pORjcwcnR3TEs4czJJNXJJdElfMVVFMlhWbWE1TlFm?oc=5",
-      "published_at": "2026-12-22T20:17:08Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "c972bbfa1ac74ce54b838629",
-      "title": "Russian FPV drone kills woman in Zaporizhzhia: UAV hits apartment - Цензор.НЕТ",
-      "source": "Цензор.НЕТ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFRZa0FVUlc5bjB0Y1ZjVmx3RWdyV1R0LUdXWndUUEpGakRIWXVBeGh0RFRPN0FKcWZkMjZsUHN3bWs1SzhwWGlVSEl1X2dQRVZZM1hNTTlQUXhheG1QNzJsckNJbjVueUo4MUpmQkU3WW1OZnZlVXJneDlRMUVkNVlIME85amZBa2VmcU5BUGJUYzdyVG1rUEtBd0tEZ19y?oc=5",
-      "published_at": "2026-12-22T20:14:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "0783d449de25c1172e58e47a",
-      "title": "Drone strike in Iraq kills Kataeb Hezbollah commander and 3 Iranians - Times of Suriname",
-      "source": "Times of Suriname",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVGdYN0txVkNNNXR0eVZEenFObnBVLVJMQ0lpcURoLU1qb3ZvOXhRR1pUeFprRmpOUEF1SGNwZDVFUXdjN2FfeklGaVNqRjFHQ1VGYkRRWmV2Ujh2SU5lcURPR0x4dTc0MXQzQVk4LVBHTHVadGxVVV9aOWVFRHNKVm9WUGZsT2pSdlVvUFlta3RFRlM2dTZHWWtUSjVLMjJEbmpaaUt3cG1VUQ?oc=5",
-      "published_at": "2026-12-22T20:01:57Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "fca8cf8c2797865c78ba3e0a",
-      "title": "Iran vows retaliation after citizens killed in Iraq drone strike - bdglobaltimes.com",
-      "source": "bdglobaltimes.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2Z0OWJCbXd2ZnFPWTVQS2tjd2liRlRFemRmNzRDb2NHX2lBWnYybVFqa3JsWUVQWFJmaGVhS2Q2aXlGNEFkWlAyUDBaZ2ZkcTRMdzN3YUdPTDVuQUhwWGVfWG9VZ19aLWZsc1hqYTJvRDctN1RrdlR1em84NlFfdQ?oc=5",
-      "published_at": "2026-12-22T19:27:13Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "26605004366d19b953a52100",
-      "title": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
-      "published_at": "2026-12-22T19:01:37Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "a8990b6f708d9fc306904cf7",
-      "title": "Israeli drone strike kills three Palestinians, including woman, in Gaza City - PressTV",
-      "source": "PressTV",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbVJFUVRMNVZQM3pWRFQyYmRmM0RHbl9KUEtVeHZBcVV5cUtlYkRCYUh0a09hdWZzaEFCVU90c1h5M3EzcVZCa1VFbmRTVXkxTU41aGdFMnRuX2ZGZUp6alNjbzkzcDYxUml6NERLb1FPaVhFbXI0cWFlUWdOSFMyMm5lS2pWRlVxQU1rSkt1cDAzMjRqdG9HS3htUmNmMHNuUFBWMnU2NUl3MkRVVHM0NlFnMjJrMUgxWVMyVTl1WXZGLV85c1VMeUJvaUxHcnVLOHFkekN1M0hYaGozandjcnlhSXE?oc=5",
-      "published_at": "2026-12-22T18:40:37Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "422706d66d5f8c8ce8b5d59e",
-      "title": "Russian evening drone attack on Kyiv injures 3, residents rescued from building - The Kyiv Independent",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUhRbnJUMmtNbDFhOVZvelE0Mkc4bnZLT01nc1ZEQXFaNnUzSjZRYUxKQTB2Y09Kb3duc1I2YldtMGIzdkVRY0RRT0tZb3Juem1lc1pHZnVRcGRwVXgzazdWVkhzVTQyZkxGc055TFZBcmxNenAtNmtuWGFFYnJhVGNqak1XMEhZRF9IOWlJcWtnREtDNEJuQVhCeGJJZ1lzMFJVRHNtTkFlWVE?oc=5",
-      "published_at": "2026-12-22T18:23:29Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "9e91bf85102c13e6a44a7003",
-      "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes - The Straits Times",
-      "source": "The Straits Times",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZjJJaTBoNHYyMU1Wa3VHempRNXdycjlTbGhXVjJpSGRNcFROenlKRXJDYm5pVFpNSDhxMUgwd2tZM09DblpNaDlqcEdrdFVQb0t4djZfdmt5eTU3d2tQcHZKVTNDVmt6X2taaUUtRjlxRDI5Z0NwMTlVdVpnN0tHcVdYR2ZpR3RFaTNqS0JBUktpVDRhVlJUVmNvdTVlV05GZ2c?oc=5",
-      "published_at": "2026-12-22T17:51:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "db6cb289f731c700349083fe",
-      "title": "Deadly Iraq Drone Strike Puts New Pressure on Prime Minister Zaidi and Kataib Hezbollah - Latin Times",
-      "source": "Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DWEZaYUZBdTVuNi05YmxqU0xkcjltRjc0el9uT1VVT0hKbXpLWmo2TUhacWJKWWhHc05iSHhfX0lSVnBzbWxxUGZGaV9tTlRtTE5wb0tmQzJ3QUZ2cl83ZDZxeE1CZkFFR1QtaXQwWFRjejMybWxGLVVpWFlaVms?oc=5",
-      "published_at": "2026-12-22T17:13:50Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "5e97b5a387bee916253363a0",
-      "title": "Iran Vows Revenge After ‘Terrorist Attack by American Criminals’ Kills 4 in Iraq - Common Dreams",
-      "source": "Common Dreams",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwYjdkcGRzLXdWV0VxSnpBM2pTYjI0YjZQTTQzNm1YUjFUenVTbDRRQzkyYTU0dDVnNHNtRmtBOTY1WUdLMU9qMTVZMEF2WTZ6NGVyWW54ckp4aTFCdi0zT1pR?oc=5",
-      "published_at": "2026-12-22T16:58:45Z",
+      "id": "c20699cec9947457770f47c7",
+      "title": "Sanders warns Trump seeks illegal war with Cuba after Iran conflict - scanx.trade",
+      "source": "scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZW5sT25hakI1QW9lYkJFN0IwVXZvdGZ2Z0VUOXZicV90NkdxX1FoUFVwMk8wQ0gtQmt4WmV4UHN1eWJ2Y2ZmOUJzc2FSVGNPUm1vZi0tNDBqUUI2Vk1mbDZPdXU4T2I5ZEhjRm82OFU0RFpnTkhFT1Nxb0ZvM3lZWUtDc0x5Z3hOTFM3eklhV3BkT2xiTlFmMl9FLThHYWVzVFZFNjBxSzBhSFhhR3ln?oc=5",
+      "published_at": "2026-12-23T05:50:55Z",
       "label": "background"
     },
     {
-      "id": "4c5f2c4af231d0a206dcf625",
-      "title": "Kataib Hezbollah Names Four Killed in Drone Strike in Dhi Qar - IranWire",
-      "source": "IranWire",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZklmbWlkQUZMcnVHQ0NZYnZuUklzSnBIbnF0b0RMRkc4YnJlODVHMU1wWXA5RUhzbmptVmxZeW56STRYcnhVbjNHT2hvaEJDRlU0YkdNYW5UZkJGZHNXVlNUMnJvS245aVFQTWZpaXRPelZhRHM1T2REeTRFTmwxUXFWSHRWTTRaVHFSajBLeGJPQkN2TGN3eVlzd0FNcVk?oc=5",
-      "published_at": "2026-12-22T16:29:31Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "a6eaa0d48254f9f2f28008be",
-      "title": "DCCC damaged by Russian drone strike - The Architect’s Newspaper",
-      "source": "The Architect’s Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRUxQak1kc0tlWXRsbFdCVWxaTmxpbC1IQnl5emtCa3BYbzlBd2tBS3dBdnU3X0d6RU1ITWoxX3NwakNEU3MwNFRyQUZ2RUlxYi1takQ1ektGRXFwUTl2NzhENXZHeWFySmJ5NVlJdmpLS1hsMnl3S1RCNF9IQ3BDZXlaU1JsR1hzMWc?oc=5",
-      "published_at": "2026-12-22T15:56:24Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "b65f27962870979097d8d84f",
-      "title": "Iraqi leader tells US not to use country to attack neighbors after lethal drone strike - CNN",
-      "source": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wUFBNUEJpMG5aUDEtaWZrNndXZDlLYkNQN0Rtejh2U3F0eDJ1elZZWGNOazNSSDM2X0luek9TaHBBbmgyMHFvMkZQVzdTZFZ5cDJOcXZDY050eVlWTDlUS21vQ19WSEI4ZU9NdDJpLVdRUDhOS0JuVWZtOVY?oc=5",
-      "published_at": "2026-12-22T15:38:22Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "49361f368092186e806dc7b0",
-      "title": "Tehran Blames U.S. for Drone Strike in Iraq That Killed Iranian Nationals - Democracy Now!",
-      "source": "Democracy Now!",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSHlrV3UyMFJNOV85OGNhR1Z0TUlpVnpUTm1wMmJoal9RMEF3UVZuQlNYVHY1VFFBdkV5Qm81ck55TS12OFM5T1VENUN1a0UtdXlNbFc3eTNXcXNyYy04SFpFYjNPOF8zOWxVeXp6NUxsNzBsUHpKNVpVUmVhNmZtX2hjdi1nVUJsRVdKQnBEVDIzdHJYVEJXTzdiWGFOcGNxRTk5YXVsYV8wbXJ4ZkpIb2FFcVVUUE93QUk2WDN3?oc=5",
-      "published_at": "2026-12-22T15:26:11Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "ea0b7e1b91667be34b414a0c",
-      "title": "Iran-US conflict: Will tensions escalate again in 2027? - DW.com",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSS10SG1VZ1VFbXhrcDU5NDZnVWVydWRLRHFBMzlMNEZOalNLa1p1cUpzOGg2Y1M1aXVDSGhmRXV0dE15NnJVVmNudERfYmYya1BKZW82b25EcHZ6V1ZVT0ppcG9XcjBkWko5OWV6ZlhrS3BSTWtjLWc1eDdrRjNmZ0ppcHh2R0R0Sm9rRHZvVdIBjwFBVV95cUxNMVRNNS15Y1lpcS01cmd5U0VCdnZ2QXMzd0RqcW9WRm5GRlNneVR6WFJnSEVDc3pjbUI3RUJ5UWktLWpTTEtPRUY1aUFkNmRnRGVrRzdyVHBHYXJranZ4Q2VnQVNJUm9wTDRBb1lmMlBvMWlhWDl5dVNFWjNaX3hFV2U1TENXbVNUdGZPR1lLYw?oc=5",
-      "published_at": "2026-12-22T14:43:54Z",
-      "label": "background"
-    },
-    {
-      "id": "cd5c6d37a27f5d65aa0fa50f",
-      "title": "3 martyrs in an Israeli drone strike on a vehicle in Al-Jalaa Street, Gaza - جريدة القدس",
-      "source": "جريدة القدس",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDJ6WVZWVUVpZmRDd09sR0NVcUtYd2ZybXh3bDZLa1Z4VXlQQ05fcVpLQUhFTXNwTnFuUmkzbjFTV1Z6U1lzd0J0MWhiLUVqc0N0T3dncWVYSzZoME5OZTctM2xPdkkwRy04cFNxUVhKWmcyWEFuTzZFbzh6X2VvdHROU2F0cUpDNWt6d3JfMk1vcHk3UDZ2aEViTFJRNmJLZXVaMGRIN0ViODV0?oc=5",
-      "published_at": "2026-12-22T14:39:23Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "173900a296020435dd5118be",
-      "title": "Iraq warns US against using its territory for drone strikes - The Jerusalem Post",
+      "id": "c86e64bf7b5503b0c6373f07",
+      "title": "A 25% VAT? The price the public could pay for the defense budget - The Jerusalem Post",
       "source": "The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ibFB2SHFGVGlVV0Z6UUMzUTRLdHJjdVZoUlNQZEZOdlhCeFp5aFhyd0xqQWRZN0xwME1YS3N1QzhBdGJqZWpDTFNmRkl0UFh6aFR6dXhmd0c0WVV4?oc=5",
-      "published_at": "2026-12-22T14:15:11Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "c4b38264fbbaf88d3fab06c2",
-      "title": "Drone strike in Iraq kills at least four as Iran hits Kuwait base - Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHFTWHo0RFRVYmF5aFMwQV92REhCUkFHNFQ4cWk4MFczSWFKSGQwQmpzSzEyVGdOWVgtWHJURlY1UkhpcFhhRmhzZDR5OTBoM0ZQN1hDQVZCZVdRcUd4LTJMUlQtcUo3UEx0REdLRmtNMHZWSmVLa3JXcW03SHl6V3JoanEzOE1FYTRyeUI1dnEyMjhvYUwtbkl2eDQ3YV9xVXBv?oc=5",
-      "published_at": "2026-12-22T13:44:12Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "b25ecd098e463dd9e7766971",
-      "title": "Israeli drone strike kills three in central Gaza - Yahoo",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUWFvN2d0NVk0cnY0RXdweFhYbzI2OGFDSURzamtGMDI2WlM4RFZqRVExQ2NPRXZVN3lZTjdSUWxnT3NWVm91OXE5ejNRdGNYM3N1WFJRMlljYWxaQWYtOFZkZEhxX01mTjNkQ2VnUmdHTDBDQ0RpUFJNUVRDQ0ZIM0lKSFU1Q3NDMWlLbWlmeGE0UW8?oc=5",
-      "published_at": "2026-12-22T13:36:01Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "f49f4cca1346357d6258dd37",
-      "title": "Three Iranians killed in drone strike in Iraq - Financial Times",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWTBCTGRrRWw0RmoyTnEzanlYZmNXQUViZWNqSTUzczNOdm1IOS1LbTNXcFdHTGJnY2dxOVo3UkhwV2toQkJ5cE02d2ZmN2M4OExITVZPejh2blR6NXZLVVBEeWVjV09xU0xGWF9PU0t2c3dsNFlpci1rTmpWcmNrcUxJUGo?oc=5",
-      "published_at": "2026-12-22T13:18:02Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "0c6200f5daebf28bfc2cd9ad",
-      "title": "Russia claims to have evidence that Europe is preparing for military conflict by 2030. - Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlRnLXNSYmE3dG9qUWpxMF81SVQ3eGtGZGhyQjg4MW0tdWJPRFlfX2pyMGZYQWdHN25lWWZOUjJ6TXByOGtYNjI2bkplTmU5UWpXR2dxcGl4Ujh0WjBGLXBZTnFFbnJmZzBHa09DcnlnUFc1VXJFalZpTDNMbU9LaER0dnFocTFDaUFsQWh3UksyQ25nQk9WbEoyeS1PWHBn?oc=5",
-      "published_at": "2026-12-22T12:59:19Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU0J5aU9SS2VwSlZMYWVOUHBPTTlGMmMwWkJSNmoyZjJheEFQZmg2QzlSWkJZQTZBVXVxSHpfdVAwYmdHNlYyN1lRYlpJdW51YmQwa0gySEFSX2s2d3VDYnhVVHFHY0FxZ1pTTk9PMlBsa3gwdHN1Yk9VRGl1MjFHdmRhUy0xZTQ?oc=5",
+      "published_at": "2026-12-23T05:30:00Z",
       "label": "background"
     },
     {
-      "id": "54c29d5c317ab736ef08b9b9",
-      "title": "Bodies of Iranians killed in drone strike arrive in Iran - Al Jazeera",
+      "id": "ca910fe86a84739d32184020",
+      "title": "Top 10 Largest US Defense Contractors by Revenue - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUFhQMWxsSURHQTEySEo1OXJTMzhmVHFVNnVoc3hDYld2dkJCNEM4bG1tdnNZWng4VGlhYl9SZzRrVzU3RWUzMkdHNllhZDZpaXQ1TjZpSUJiR2t2M3RpVmozS0M1U2hTR01iS1pMNHBSX3hWM0tFZlVqTzhHS1hjVWRmazY?oc=5",
+      "published_at": "2026-12-23T05:00:00Z",
+      "label": "background"
+    },
+    {
+      "id": "d8a82844af073821e4967f9a",
+      "title": "Congress Passes Bill to Ban Prediction Market Bets on War and Military Operations - The SOFX Report",
+      "source": "The SOFX Report",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWGtnUzktemM4alc4NFI2alVvVW95dFJQeHN6QXU2dS1EUzlOUXZOdzc1MGl2QS1LYXRkeXZwVl9kZDVxZFdIUnBERDNBd0VtbEtBdzdVbXVYQnJLNDZnbWtRbXZzbFRIbU1wbUpOSDMwVjZsT19qbXZNMDFGaHJtd2wwRmg3dk1MMkFJZktMUHN1OUZBSjZucklIT1ltZnR6czd4U3lB?oc=5",
+      "published_at": "2026-12-23T04:23:48Z",
+      "label": "background"
+    },
+    {
+      "id": "714740c39e687f51765b62d3",
+      "title": "Roketsan continues development of Turkey's first medium-range ballistic missile CENK - ssbulten.com.tr",
+      "source": "ssbulten.com.tr",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPektTNDhJdVM1MjdHb2xwTUtPblNHaU42WUQwX0ppWHVRS24xRUdyTHlQb0F3QkItbGhnUXdDc2ZCYy1tSVZQQ2k5Vi1OaExuUlJFTzZwaUx1T1ZxU3pXVFJQTHZyaF9hdnhVZUcxSWlMZm1Zd0NNcVBOWHhjR2FqT29SQjZOVkNmcnB1aUJ3S0RUMmxpUFRPU1pxMjV2Tnp5UWF4S0JBVmxtMlFrMXhMSWMybHlXOFpnVXVESHllOW9ZRmFmY3E5LWVn?oc=5",
+      "published_at": "2026-12-23T02:47:26Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "83a17daa373c9050fefb4dd1",
+      "title": "President Zelensky thanked President Trump for the air defense systems. - Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQalZRY1ZaZ1NYWHVtb3FhMlpuRXhrRFdoT1FBMnQxeXBGSDFSY2FvcEVKRFFMQklFSFNxMnhEVUxHNVZkam43NlV2TDFxS1hta3BVanpTbTJheGxtZWI1U2FJRzVoWFZsNnlqTExhSHhsa0RMZDF1bkNENnpRWEdYSlZCYU1JNEFEcTFvSkVnVlRRRHQxR0xHcnRCbXNVZw?oc=5",
+      "published_at": "2026-12-23T02:00:14Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "d7550e4f1587d1807de3bd01",
+      "title": "Samhyun Wins 4.6 Billion Won Defense MRO Contract - THE ELEC, Korea Electronics Industry Media",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TWFQ5b2Nsd0FBUElhNF9DbmtZYTJtUGt0Z3VFMk9yNDdZOHJiWWhTQTd6YmNSN0V0X2V0UXIzZS0tdGdOR0liLWtRNl9HWkQwcE1IQUNwbmRkUFRHd01yclBtOXNidTg?oc=5",
+      "published_at": "2026-12-23T01:10:03Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "398eab9c48d204a0b09a595d",
+      "title": "SpacePro Pursues Direct RAM Launch Tube Exports to RTX - THE ELEC, Korea Electronics Industry Media",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlcE5VQjZHUUpTYm12QTRBSEQzQ0ppRHExdGQtMWF1M0tyNWc2ZGZ3aTV4bEZXVXpoVG81d2lkNS1qOW56cWNLcGZ5TWZ3OTlqazNzc3IzemcyMEQtcXhGRklvXzNKUnM?oc=5",
+      "published_at": "2026-12-22T22:42:32Z",
+      "label": "background"
+    },
+    {
+      "id": "bf27090a348ea863c6768241",
+      "title": "Raytheon says Egypt will field NASAMS, the air defense system that guards Washington, D.C. - Defence Industry Europe",
+      "source": "Defence Industry Europe",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN2ZES05kWmZERTNPY2ptSmwxTnFYUHhITXB3UWRaemFtOVd3VERtNTlrcl9RZVFncEhSS3BoamdPRVpuRjktY1JNZUlNd19QX0stZ011UzNMWUstSjUxVUFzek9FV2Vlck1vVHNkcmJrUmxaM0RicGljOERnZEtFREdoOGFubVFZZ1F1U3BhMVFYSUV0VDVaakljNksxb0RNUFZPUzh5bFhuZ2cwTXh4UFhpTER5OFE?oc=5",
+      "published_at": "2026-12-22T22:36:08Z",
+      "label": "background"
+    },
+    {
+      "id": "39e1dbb1297d3d45b1478776",
+      "title": "EU pays Ukraine €8.37 billion to help fund drones, ammunition and air and missile defence systems - Defence Industry Europe",
+      "source": "Defence Industry Europe",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMGM2Y243anJsVzdiSzhRSE5KUmtGd0hBZmxtb2MzSG9JaHVjOFNmcGo2RFZxaERFcVpPWE9KNXhyckVrVXdIdlpZM1F6M09MTUtmOHFzanRuRlE0WGpTLUpvNTJFRXhPWmQyZzYweFBQMnRCV00wVzlsakJvZVlsUVplWkhQMDNOdFN3M0ZZMUJqRXZraWpYQkd2T1Y0OUVzNXZPbGF5TG5rZ0FFWi1ZdjZhSEtiaGVFS0VwN09MQ25VZXM?oc=5",
+      "published_at": "2026-12-22T22:19:42Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "5e61aeba0618dd380483c81b",
+      "title": "Dutch Defense Manufacturer Uses Ukrainian Battlefield Feedback to Improve Drone Systems - Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93eVpUSG4xc25JMEdEYTdYUjNkMTRqSHlTT3ZaaWw3T0Vld1Fna1MtOXhQZVVNY1l4QlA2VVFzTEFZRlVma3RJY3Z4WQ?oc=5",
+      "published_at": "2026-12-22T22:09:42Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "00721e020ce00e83aa3cebb2",
+      "title": "Ukraine Moves to Build Mosquito Air Defense Fleets Using Radar Armed Sea Drones - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZDZCOUUwd0drRnhkZ3B5RDJoS1NyTk9BZU52NGdIdk1VNGZfbVZ0UHVkQ25hQ2NidjZ6TG1JSlQxb2hFbWd4QjRBdkVpa2x5b0Q5WVJpUmxyQUpzTzBVekpWb2x3eWc0bWVSMGJSY0Z2MDJTNVBEZnV0ZTdac2ZzWTl0d0NHRWlXTDVlcFp3bTRtX0tEZ0dPY2FOYUlhc3gxaWpVMUxFOVRkNXFNd1N4NkttUm1STnByemRnUm5XMEt5X0hk?oc=5",
+      "published_at": "2026-12-22T21:12:58Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "62514c4cdd81b87fd1194cf9",
+      "title": "Dutch defense firm trials unmanned systems alongside Ukrainian troops on the front line - Ukrinform",
+      "source": "Ukrinform",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWtaLTRsd08yR0RCclBocVZMQmx4QXN1YnBvVFFsaC1hbkFJVG80TTVfZUo2WE9Zd0R3SEVZOEFSX2hPc203d1J2OE9janpQMzQwdHNvTTluQXhnMWxKZzNXcE1vWjE1bldIQ1ROajd1c0RNSy1DV2ZDcHhvbHRrZVRYNWFpMldyMkJUZ0dzWENYTF82OUlEaG84RnFzd2RNNkdyczJrWG8tWU9nX3dBQlNQSTYxelI3UGNPY3F4X1psekxlVnBCMTZsS1dzMWdSZWJB0gHYAUFVX3lxTE1wc0pRS002cHc3eE11bzdkeGJVbThfWklvMmJuWXZ5RmJIaExiM1pMTWltTldSTTRKVHpoSC1UdGRHckliaGU1ZjBic2RFZjBpMFhmdTY5Xzg3dm1hRk53eHV2VnZHZmMtQzU3VXlKbnpsSGpUNE83SHlkYW42VUZJeXl4STZxdUpRcTMyb2hGRkJoZHZFdEZDOEF5UERkWEpHWjNnQ1RHWk1OemhVWm1lOFM2UHpOeFl4X3JybXlNempGX282MUpQVUE5UktoZVpUa1FCeHVkbQ?oc=5",
+      "published_at": "2026-12-22T20:03:00Z",
+      "label": "background"
+    },
+    {
+      "id": "8baceb4a8481e9882bfc0a4f",
+      "title": "Patria to deliver CV90 MkIV IFVs to Finland with BAE Systems - Defensehere",
+      "source": "Defensehere",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQmRnVHpOUmZMMjRINmpJUndzS2VBUW5CQm45c2R2WU9ITG9seFNjM2lrM3ZSOUtKdWNpN1R4SDM0aXA5dC1BbnhaUFV6Ymhfb3Zib0ptdzA4aHBRYmJqZ1dyU1I5dFBBcklDSDFzLXgtQVpPTWoxTXc1djFvdXJwWUZoNUFFcW83?oc=5",
+      "published_at": "2026-12-22T19:22:09Z",
+      "label": "background"
+    },
+    {
+      "id": "66e331acc45758c6a672174c",
+      "title": "Zelenskyy spoke with Trump about ceasefire and decisions regarding air defense systems for Ukraine - ukranews",
+      "source": "ukranews",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVzdKUng1cVFGa0w1alVYMTNRLUU1RDRFX3NPRzEwQzVLbFNJandLaE1uRDV6U296NWhJNFhDSC1aelkzMWMyVmxWZzM4S1hwVUVWckJzUEl5MXJmZWhsYnZtZ3R6czNGaTRWVXZFeGFmUzFob2kxRnRZMi1kN2Z1VUdmbjA4LUlyMll0R2FUZVExUk41Uk1EaFlhMUpCWkZwSmdoRDZLQTV4Z0xrUHlGLXZVTHNoVUFadmo2OW9FRkxFbEc4blRPQjNqenBkYnZTV0840gHYAUFVX3lxTE9sMVA0dVRYSzNvZmRGNW83ZjRlUHAyWHBVNS1PT21lQkI0eG52emhDLVF3Vnd3UnpKUDB0OFJSUU5hbXRJZ0hXNWJjem8wVXZjdDBEV1ZHLTUzRnpad1R0M0IxWVVHVFAxZTMyRHBPWVo0aHk5ck1kSUY0YmM2UVRJVnNZNUNON3RMdmlMOHhURzBNdzVKc2FCZlRSaFJxQW1tOXBvU2tITlVaZEdaclVYYWpfMlJRRnd6eEEwWmR2WF9VY0phSGdDQVowQVVSamJxbGRQaHlCQg?oc=5",
+      "published_at": "2026-12-22T19:21:50Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "bab02446a652d63f9ee28809",
+      "title": "Iran missile threat underscores Israel’s reliance on US support - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3cnB4MHBnMXVQX184X0Z3V1UwZ1J0Rkp6UVMyZlh2dGI5WWZtWTFSS1llTXBIcy1zbW9PYUFGZlZQcGRMT2ZTdXZ2NWEyOEE4V3J6eDBfV3FvanU3?oc=5",
+      "published_at": "2026-12-22T19:10:13Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "86d91b84e118663f1474dadb",
+      "title": "Eurofighter Jets for Ukraine: Italy Is Preparing 12 Aircraft — Bloomberg - Мілітарний",
+      "source": "Мілітарний",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdUVfeDN1dHo2Mll0YTZmd1JmUDc0b0ZSaVR5am1sYW1Oc3VYdU1YcjhkRjhGRDd3eGR6dVlHbmRVdERfOURUeXJ4TERyeU9LQXhNeEdPZ1VNSFVXSU53bjRqbklPRU1KNmRNdl9jaVdIelE1YUI5MmlESmRiaDdqaWl2eHEwT2lRTl9NelBtVjNuOWs1SUZuODdDdlpDN2R4SjBN?oc=5",
+      "published_at": "2026-12-22T18:10:57Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "e55f84b1c3941814817e1a8f",
+      "title": "Taiwanese Frigate Displays New Domestic Vertical Launching System - USNI News",
+      "source": "USNI News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORng0TExWMjRxYTNZRTFDUWZhTVBtUFJQeF9ldE1Wb3VUUGJ4QlJWV0FQR3NJbmtDUXlXMTNxN09DR0NnOGduU3FTaGFlOEdpeUM4ODJvUTdNMGQ3dGg0TG05ajl1ekV5YWE5M3A1eF93X0hMbTZWQ1BoYkFTYnpsci1HbTF2eW5JMWxwV1A1VGNJUlpDMGVpTVM5MUJmTk0?oc=5",
+      "published_at": "2026-12-22T18:08:00Z",
+      "label": "background"
+    },
+    {
+      "id": "18f68772820ccb5c22c68fd4",
+      "title": "Quantum Systems Adds To Series D Raise To Support Expansion - Defense Daily",
+      "source": "Defense Daily",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGtOUkpzZVZEenBkajl3ZGRWb0thbXFCclNNTFlTTDBkd2RSZ0k0d09QNS1iTnBtNHNRU0VuaDk2cnlnSS1RcE1MNDlvZm0ybEE1Y1ZoX29uOGR4ZWEwSG5lTEw0Y3J1b0FoYUhkVG5XajlJVFBJc21nV2xHMTdtRVlVMUNfYXEwSE9pVlczUl9EUlFLaV95T1hlaVVtRFNfbTE4VERhOHU1S2gt?oc=5",
+      "published_at": "2026-12-22T18:00:30Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "be397a6bc6ec23cfe52d4e93",
+      "title": "Zelenskyy reaches agreement with Trump on supply of missiles for air defense systems - Apa.az",
+      "source": "Apa.az",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRnVPd0xiWDJ3cXN5VmpoZGloNm9nZWJGYXF2Z252UXFVUE1aaHJQSlJ4TzFLSFMtdVZYNk1Ya2pzWWFYSGJONXJKZlQ5WFJEc2RJSDdjWHltTmtMNkRzY0xmSzA4Q256VDM2d1I5YWFoTFdMVnA1bDVvV2gtbkpYV0dBbHp6ekg4WTZBUTJ4VlBPS2lKXzhhMDZSZVFNTnNrOVN3VHpWY3ZUMWJRd2thbEYxOW1qclU?oc=5",
+      "published_at": "2026-12-22T17:49:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "bb6776e4e07288edaffc6420",
+      "title": "How Surface-to-Air Missile Systems Work: The Foundation of Layered Defense - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVcyc3k0STYzSkN5NnE2LTdXakczdlEwOU4tUlMxMVpfTS1CWWhjTmdkd1VwUWgtd2hfMTI4RzJid3NoTDlvUXI2Uk5JdE03MXpPcTV6ZjNHeGJtUmJNSF9uaUY5Sm5uX0I5Qms1dnQ3V1dIdlVHSDg4ZGxqa2lKTXlmQnF0OUZ5VkZyVEpfdFc0M2lJSjQ1bV8xcHN1ZDVBSXZnR2NMY1J6WXFR?oc=5",
+      "published_at": "2026-12-22T17:22:00Z",
+      "label": "background"
+    },
+    {
+      "id": "067dd97abd65aa60da44b101",
+      "title": "Finland Selects Atmos 155 mm Howitzer for Coastal Artillery - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZzN1d0RpS1hsYk84Tl9yZmRxa3RuU0pFbnRsbUtFdTktcm1idFdlNnd6REU4dEtWSzN2M3NDUVpPQXp1RGpQenlxcVlULWhrLTdBdE9RSnFUcEZHMWtsNm5yS2JJZmQ1aXRUWE5qLWdxQzIzZ1hxVVYybURyX2NISmw0QlZnQm9lMkxoWVRlR0dfa0k?oc=5",
+      "published_at": "2026-12-22T17:07:15Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "c4f1768a8f24ff5d803bd4a0",
+      "title": "Lockheed Martin to Develop C2 System for Guam Air and Missile Defense - Israel Defense",
+      "source": "Israel Defense",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83aGQtNkFSUDVodG9rSGtyNkloa21QUnRhZy1GSlhUUzFsTVV4SmgwazNlWENZN1doM2xPX0RfbGY2UG1feldyeWNESmJGZGZ3ZDI4OV9nSlU?oc=5",
+      "published_at": "2026-12-22T17:00:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "73520179e8571b694d01548b",
+      "title": "RTX vs. GD: Which Defense Stock Offers Better Growth Potential? - The Globe and Mail",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWHJKMnVaclV6RExVYVFESjJoZ05OSWhzUmRERkt4MTktRzdVc3Bqd0hNVlpabHVUVmhxS3dmbHU3X2wySXBBbGowSTM4VkY0NW5NNkJKU0lfSmlZN1pRTllmeXItQ0NBejFfQ055OEpVSmRGOExhX01QRjV4VDNFWlBaUHQ0cm91ai14QllsMXJ6X09Bbm5ha1lTTUpYUlNFal9XVWltOEVrLWE4QTFpNkpZZnFzRmMtbkVqN3NmNEpLVzFualo0aHAwWi1OcmxGWXljZExaOWQza0FQ?oc=5",
+      "published_at": "2026-12-22T16:38:11Z",
+      "label": "background"
+    },
+    {
+      "id": "33149a69260696cf79135d39",
+      "title": "The Road to $11 Billion: How Quantum Systems Became a Defense Technology Powerhouse - Dronelife",
+      "source": "Dronelife",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuMDZZcVVxZkJic25mMlVvQjdoZ0gwU05XX2xvb3kwQzZKTU8wRWRtYWFJR2NSUEtlNDlPbktMUXFtNU9wdFZxTE93TFR1aU16YVJrTFNCSGZsQmRWWmNRa2lPWHBkRnFucFpKSDVCdDZvUW1TS3pVcUd3?oc=5",
+      "published_at": "2026-12-22T16:38:02Z",
+      "label": "background"
+    },
+    {
+      "id": "f9a65f6efe0eb81b6bfef7da",
+      "title": "Raytheon awards GM subsidiary $23B defense subcontract - Homeland Preparedness News",
+      "source": "Homeland Preparedness News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXdIS1lsbFVjc0Z6UWtzS2Q0V2EyQVNNUVJaNWpBd1JPWl9uWkxUdEo1dXVSMWdHTlVGRXlIS2ZhbUV2R01YZGhadkhrWnM1QUdIODhqZWZzbXlidWVySV9ra0RrVWE1b0FFZy1neGgtVkJjSDhaVFR2M3FKTWxsTWVyN2ZUUVgxWlZNSUJfaFcwWEIyMjlEdXphLThmUQ?oc=5",
+      "published_at": "2026-12-22T15:59:20Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "0e2dd5f5d4dba07149565cc7",
+      "title": "Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units - Defense News",
+      "source": "Defense News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbGNtcDUyVUVvald6dGN1ODMzbmxyV3U5aEdyRWtUS21Db3UyeUdmblFRVHhOdFo4NGN6VXhNaDR6X3RhRFpZMGZXS2JNR0tSRnZwbVRtVlJkMXZqUUZfRU9BRjZuOXRNTGxBQl8xM3BGUVY0Z2Z4MzhsdnpZSjZRZFRJTmFzb3dKTUs4b3dFYUxyRXVBZUU2NUxzeGcxa09CX0lDTVZNRjU3ZDFtOV9udklwd2ZzbnJEMDBVVWJfUQ?oc=5",
+      "published_at": "2026-12-22T15:48:32Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "98b8bc393e3a5b13fd620e15",
+      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia - Al Jazeera",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTGJXQWxtVzJ2U1lGaG9GVnlQOUZXeEVNeFctVEhfdENIYk1zRTd3SVB3SE9WLTVZSjZBeVE5MWNVUktKTS14ck5VXzhJeWw4RnFNck1QQUh2ZVFjVUJFbEhCOWhnVkRrUkdlRnFkWGlCUk5NUGNqZUVYV21LRXJZZFdZZmZuYzB4Y2pvaGdidWNaaTVtc09TSUxMbEdYeTRnSkxDbmUzbDlqcXJq0gGyAUFVX3lxTE56VGR1dFlBRGJKWDNHMklBaGxHTzJjUnBpaG1OOUhidUY0Wl9lZmdaZmFPS2NCd1lCdGw4bGlEU2s3bk9KM0tmaEt6MzQ2YnlCbnhYQkJidTFoczlpOEp0Y2FZQ0h4dTU3Wlg1ZnY5Ry1IYl92Vkp6aWdGOS1mWHBWMFp3WjBYallXeUZkRDRDcVZscDFDall0YTVTYXdTbUI1RUZCX1NPRjVIYTNVa29VdVE?oc=5",
-      "published_at": "2026-12-22T12:13:01Z",
-      "label": "reported_fighting"
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNlFPVURSOFlHQUt4T0JiTGREWUNsRGZhSm5qS09uQ0tRdDVVYTBMYU85c1dUWjRFWUxrTlhfLTRfRGRYMzE5eHV0UDZaTHM3NE5PX3V3dWo5QlMyYm5ZTTlpZVp4OHdIa3BUdDNGRUdIRnQ3X3d1ZVE5Z0p5Tm9FYmtSZXZpVklPc3ZFajFhR21xb1hndWlVUVJxakw0M21SS0FMOE82SdIBrAFBVV95cUxObTZrd1kwZzNBNldDREh5bGJacmZ4ZXZxc2wxUi0zS2swdlIxa3RDbXZqTTR3WUdNWnRkWnNaN2czU2RVTjQ3b2lVS2xnc3J4Smp4TFkzMUg1ZlBZTXlHYUNGdEFqNERVbFBfWmtCV1dFQ0JzMHFpR09jZk4zTUp0R0FPUVZ4SFUtbjFINjlwMUJSNk5zbDlGNUtqU0UwQnZycUI5ZG0zam1JQWdR?oc=5",
+      "published_at": "2026-12-22T15:12:45Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "67070b27e421279c63476a28",
+      "title": "Slovakia Plans to Procure 40 Turkish Sungur MANPADS Instead of Polish Piorun Systems - Мілітарний",
+      "source": "Мілітарний",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWHItT0hFVGM1a25aR01Ya2ROWGp6QVczUjczMDd4MVhRX2RIM2RzZnhtYk9GQXZXMXE4clZpd05VSHptMGl0MTg2UTFUaF90WkxFeHRlNlR0b0lPSWdVWE01dVdhUHp5ckJvYmpFSldfRUlNSWxDSnM0QmliYXV1UE9BMFhxMkp6TVR0Z2MtSFpvMzJLRVY5alcwbWRySXc0RDZmeTVZS2Rwc29BQ3ZOXzBFMC0tamM?oc=5",
+      "published_at": "2026-12-22T14:50:01Z",
+      "label": "threats_buildup"
     }
   ],
   "test_macro_f1": 0.6219205630970337

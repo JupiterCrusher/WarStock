@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-23T14:30:03.328627Z",
-  "feed_status": "partial",
+  "timestamp": "2026-12-23T20:17:58.219345Z",
+  "feed_status": "ok",
   "feeds": [
     {
       "query": "https://news.google.com/rss/search?q=military+conflict&hl=en-US&gl=US&ceid=US:en",
@@ -9,269 +9,269 @@
     },
     {
       "query": "https://news.google.com/rss/search?q=defense+systems&hl=en-US&gl=US&ceid=US:en",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=defense+systems&hl=en-US&gl=US&ceid=US:en"
+      "ok": true,
+      "items": 100
     },
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 104
+      "items": 103
     }
   ],
-  "archive_count": 4132,
+  "archive_count": 4192,
   "window_hours": 24,
-  "story_count": 49,
+  "story_count": 83,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 7,
-    "threats_buildup": 4,
-    "reported_fighting": 38
+    "background": 16,
+    "threats_buildup": 20,
+    "reported_fighting": 47
   },
   "class_shares": {
-    "background": 0.1429,
-    "threats_buildup": 0.0816,
-    "reported_fighting": 0.7755
+    "background": 0.1928,
+    "threats_buildup": 0.241,
+    "reported_fighting": 0.5663
   },
   "articles": [
     {
-      "id": "f1d8534a35b0505ad369f86f",
-      "title": "‘Iraqi livelihoods a red line’: Al Zaidi orders probe into drone attacks on tankers - The National",
+      "id": "355f47cf0448fcf1ea72dae4",
+      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc2JSX0NmMnRJbUF5T0ZPUm5haURWMVRfVTY2dGV1SFByYUlsSFJpSUJKdDI2RDlzNW5ncVBUOTg5ODVGbW9fNFkwZnJ4THBhcnMxWTR6OVJMenpLQ0V4bXNQYVJxc1B3OFZyeGhvb3dqWkdRVjY4VlZ1UDdXalY3QnF3Z0xnN0hZT2VHYlJkNGw4WERSMkppYlN1Y0Z6UXRFUXRsVGZWQlZFWmpsYlVkR0ItX3TSAboBQVVfeXFMTWVDSG1sUkZGM3ItSEZwcTZGVFo4dEdIV3ZNRmpZc0QtWVpkVWZ3RGlzcklYcVk5cWh2ejVaSmVPVVh1ZVRjTllodEVlaHA1MTVCOW1wWVZvOHBxUUZEcEVXV1NZTnFRQWZiWHBmeVdYM3ctb1JodmxlSlFzc0tyNGtBclA4eHVudzJzd1ZjT3JETF9DT0F3aDBMcUJ5TWpDSnZPbWd2bF9PVU5DVU9xU29SODd6XzRuYzJB?oc=5",
+      "published_at": "2026-12-23T19:58:40Z",
+      "label": "background"
+    },
+    {
+      "id": "f30cd534e32651faa3b6ff12",
+      "title": "Photos show the aftermath of deadly Russian strikes on Ukraine ahead of Christmas ceasefire - Ottumwa Courier",
+      "source": "Ottumwa Courier",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcG1HUDhfaTZYbFhsRnN1bklrYUwwcTdBZ2lxR1BodXBxNmgycDJiTnlYWFJPYUhOUWt3cnZNS1ljWHQ5UEVQX1owbmpqN2JWUnloOC1pV00zRVJYN3RvQUx2dzRJZXNjbndiOWF1TVBpTUY0cE5CWE1lSnAxWXBVTm1QcmVwVVd0QXVYQlVyVGdza3NnY1NvQmplelN6MG16dDl5YkNVOXpJTDJKX2I2UWFUM1FJeEVRQzVoSUxucURkdUl6TEhleXhxQUVfWWxTR0tJSmFJM01wMXREdEozMkJQby1QLXNheGg1ZjhnQ0Iyc3NQOHNqeDZ6RmFCREFKMTNSQ3NFZGIxQUZkSTUxenlLV2xsV3JPMFZJ?oc=5",
+      "published_at": "2026-12-23T19:55:29Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "f469ea7de15fac2d17a75362",
+      "title": "Canada summons Russian ambassador after drone strike hits diplomatic building in Kyiv - Türkiye Today",
+      "source": "Türkiye Today",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR2plcTlweVFQSDBhWFRva2piem1pTlcyTkNrYmR1VGI3encyUTZBR1AxelFNQzJWSFUtZ1FQOXU4d2V3UC10MWxtN0o5aUNwUWtORWVXTU5oaEhjTjk5eVFQX1lnNXNKM0s4emFXQWpzNmRPc2JyUVh0ZXozWjl2NWdkMUVzUWg2RG9raDZXRFl3MGxPOTRQeUxUanhTcV96by1OY0MwMjloeXpQS21acGVZX1phcVdRSldYQ3VqZC1MX1liQzhz?oc=5",
+      "published_at": "2026-12-23T19:50:45Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "556f0eb74c1349f7c486ca42",
+      "title": "‘This Cannot Continue’: ICRC Condemns Drone Strike on Kyiv Headquarters - Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiRHprcU1UQTNaWDlVVW9GU0p5UmJlRVd5XzJBcUNEbF9RaTRUdmdxNlpQdzQ5SDlQYjdoNkNaLWFOUzNtRGhSWnp5WQ?oc=5",
+      "published_at": "2026-12-23T19:45:47Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "4994062f799aebadf317855c",
+      "title": "Canada says Russian drone strike hit building housing diplomatic staff in Kyiv - Toronto Star",
+      "source": "Toronto Star",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFJ5aFRlYmVEVFNsdVh2LWlnOWhZbFdGWUVYMmVKM2gxRXRhSTNXeWZldWxKd3NEWnlBRTdTcVhndDBGVUx5UXV5bldrR0NPQnZzNC1CSU80WktPaHBUVDY5M194dngyeDZXenhHcFZfdU1xSWlHbmhxSlg0UGZVVHhZWmx0M18zRU9yWWFmeEdYYVVmejN2MnNQcGhDUy1fTnpIb29GVGl1V25MbmdUNlkwS0k0d0RZcUN4bUJBVzEyZ1lLUUlmS3QtMU1nUE95QWNMSWRfZVpCRFI0N1gtNWdjNmNSc2tmVGlFS1RR?oc=5",
+      "published_at": "2026-12-23T19:40:01Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "ae2e3c7e4e5e7c7fe371a074",
+      "title": "Aftermath of a Russian drone attack in kyiv - The Lufkin Daily News",
+      "source": "The Lufkin Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR2diX09YejNtbllpTHB5M0Uya1Y2UC1JSlh2ZFUwWXBveDRyWUdib25VYjhqdzcza0x3MGZEaUhRVE80MGdadjlla3kwdDA4dnRoT1lPSldmZ2w5cDRxVUgyQnZIZE5kYkZqemFTeUJNaUdpd2V0c0d0OXJvTE1lVGs5R0J0Z0oxN0dON3ZrOGxqNXhaaEtRMkFEVnNSbTIzc3laUkZrckhuQ0tsd3g3WEM5Qk5LdGNRQ1p6bkZiWnhLLU0tVE1jWkx3czByRG1PTldtYnVUYUs?oc=5",
+      "published_at": "2026-12-23T19:13:33Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "459bd39bdc5084805f0108bc",
+      "title": "ICRC ‘strongly condemns’ drone strike on Kyiv HQ - Arab News",
+      "source": "Arab News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjAyTWlDSTZJWUlvR1N1aVFMdE84bi1IdjNBWHJzVHVWY2hTbU9idFZUVHdneHF5R3phaG14U1lxbWdSMTFZbnpoMjN0STVZMmpvOU8tbDdqZjhzVWVkajVBS082TWx1SjNIWFZLejB6UjZLV2hka2diaW5TdjZvdGVZYnhSbWRjb1cwRTFB?oc=5",
+      "published_at": "2026-12-23T18:58:47Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "ff2a60c67fb0b935374a68de",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches - BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QklpT2dhR2JGa3JHLUdjSEQxaFkzNVFJeHZCRE1QejUtUDhkSnZGejFDRFNSeGtNaDRVTTFkZFFweFQ1S2tHNW1XMU0xMEdleWdqVzBXZkNHSXM?oc=5",
+      "published_at": "2026-12-23T18:43:15Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "94510fae8d2a03c1ccb021ab",
+      "title": "\"Reprehensible\": Canada Summons Russian Ambassador Over Drone Strike In Kyiv - NDTV",
+      "source": "NDTV",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV3ZxMHhKWVA0dmNXcjhTX1RlcDFiYlZoX1c0cEIxdXl2cWt3TktYUm1PVUhUc3JXYXVDTGpNUmFWcDN1Tk9HR0YzWmlfYVJQYjdLcTBqYjBRQUMxZy12bk9NZkhNekJLdHotQjU3QU1xS0ZJNlV4U2RSbGJNSTBleVhZOFlOdXZSdmhSTmlfWWdLQjNKeWRXaGNhOEFtWTJlODlmakRrdVZHNG9xaHpSdFU2cDLSAbwBQVVfeXFMUFhOM1pZdTNKdG5MRndGX1R1OW5TV2lEbi16MmluSUwxTXhiTzl6a1Vwc192R2tsRkxlT2w5ZE9iX2t6VUtXc2RRUDUySm5hakFMeVBWSGY2TVFRMGlCX3YyOEdBTldPSWJabFhGRDBuOE1zVE1HZUVIY3d5ZWdNY1ZwVkhCa05Ia0taeWMzdUlhYjdiQjZjMm5ER2dIZFdyMFIwUUZ1TWZiYUhiM09UZW9hVExHVWQwV1ZveG8?oc=5",
+      "published_at": "2026-12-23T18:32:34Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "20560c709cc9f5eef4189ebc",
+      "title": "Red Cross Office Damaged in Downtown Kyiv After Russian Drone Strike Leaves Two Injured - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdFVCUHVMOTVFYjNRWWFGa3ZHTUx2MjZ5cnd2d2dxZ2Nma3NTMnhfeHN1Uml5Z3ZSVUQyYmh4QjMxd3A4eF93Sk1OV2dNRG5nMEJ3UWd5RndsY2ZxZVd4WU1wam1Id3ZkbDNjY2ZJNURNNVQwaUl1VU9PdWFQOWFUMHR2S1U3aVcwYW5jb0lSLVJXS1BPTG1UeXM1Mm9yM2I0M2ZvcUZOalp0RGtIUlc0RlRRSkFtd2RxSmxjZGNjQ0hqUTBMQXJVc21lNEw0MEE?oc=5",
+      "published_at": "2026-12-23T18:26:53Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "a0f1fae21ad5ddcc11a05fd9",
+      "title": "Russian drone strikes spark apartment fires across three floors in Zaporizhzhia, leaving 13 injured - UkrMedia News",
+      "source": "UkrMedia News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYXpXekFsbnRlWjQ2UW43cFEtNW4ydDl2ZmNfN3ZNUEhyRVRVU2FoUjdJTGZieW1PM1Q0NGNJUnhwTFgybDliSXlOSHlZQW5PbGoxZ3hMeEFvMjVDWExNQW9VMnBhMW1lWDRWMUVtTmU4aHJVVmZsWW1fSXBHTlZ4SjV3?oc=5",
+      "published_at": "2026-12-23T18:25:13Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "dbc65f3cd78859eb981a7b9f",
+      "title": "17 killed in hourslong Russian barrage on Ukraine ahead of Christmas ceasefire - The Times of Israel",
+      "source": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObERJdHFoRFZhY0UxcDN2QW13VHJzaVVXT1pMZkU2NTFQRWl0ZWpqcDJFdVp2REdPNUZ4NzBSX282NGttcjVLbUNhZzhraFFsTmI0VWxsdmVPYXRPcEZ5ajhoekQwUjhLRXZXZlBENzlNWUI2SklsOUNkbHhCMG05aVVuSzJ1MDBBdmxZWk92dEpIeFFTQXBkb0RQSXpLMElBQjJIRlRjbm9nejUxdkHSAbMBQVVfeXFMTkZERWo0SVQ0MmhEaWV3VlNHVzdXcnRHYmpSR3lhM0lWRDRJSnA4NXJSenVoT3FId1RkQnptaVlwOEY1Z1o2X0ZLWGE0eGRzT1lKSnRRQzV5b2g4UVpSTXo5YVN2bmpTZEk5a3RLSHQ1SjQ5elM5bS01bHpyZjd0ZkFmQUJnb1lfZl84UC1qQlFXLV9PNU1OeXZpTFR5b29kbU5DOEt3UzVUNTV0ZHZfT244TmM?oc=5",
+      "published_at": "2026-12-23T18:00:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "b418a05a8eccf63e8df11681",
+      "title": "Two injured in fresh drone attack on Zaporizhzhia - Ukrinform",
+      "source": "Ukrinform",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGN2Sk91Ry1LbkRSYkJmVUlNY0NMai1DbUpDOWQ0WEJ0ZXdVUjBVdmh4dzhPMG52WFFvSkdTc0pxVWVKZE5pS0NUTnNXanAwU2xYajl6dEllYTloeEdoamRnYnlNVXlxck55cjE0Z3FEdzdKdXprUTIyR0N3c0ZXR3p1SHRKcHFPd0pBS0tYNndLcGRUWE44QUNoX0xwWE1h0gGmAUFVX3lxTFBtd292TmlPdkFlMnZNc2labERpMjBqM195ZEM3SW1nVS00ZDduVzRGenB3aV9fQTAtT1ZyQmFpbG13Tm1xMGs0RC1ndnFfbDE2eEkyVU9GcDFPMVI2UWpUODZZTG1uMDBvelpuOWU1TGtGc3pTZUg5UzdxUzctVkd1bks5NjFTY1VYOUZqUFZjRFJGTXp5UW1pUnJkazFqczBSbFJXbkE?oc=5",
+      "published_at": "2026-12-23T17:40:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "45ea01ab009ed37e45e4ca49",
+      "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms - CBC",
+      "source": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWpHR1gyRmswbXBvWnJBTTVPSmNyTy14Q0Ewbkdvb0JqZGVReFhrOHpLUUM3WHVlRVRiRU1GRm90d0ZlYTRJa0Q3em9MaVlpemRmMDVjM1hFOTIwYl9RR2ItQTJxRnZ6SU43d3NNUk1hOXdsUFFHS05qS0lGNEQyZmp1U1RWZmJMaXV3OGp0cUZDQQ?oc=5",
+      "published_at": "2026-12-23T17:25:39Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "b00db529c924abf3507c7352",
+      "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv: foreign affairs minister - CBC",
+      "source": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DdHFEWkVOTURZdHptOVF4ZGN3djNWclhBY3dBV1pNMjhUTUw2MnRlOFZ0YXhaalBkRjJ1ZnN1ckhZR19mOHdTOUMzTnpaLVVSM0J5UzlDZGF5UQ?oc=5",
+      "published_at": "2026-12-23T17:24:57Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "4438a955dc5a95d502fc4a04",
+      "title": "Poland builds mobile air defense system - Interfax-Ukraine",
+      "source": "Interfax-Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42VnBCa1JBVEhOaXVnSVA2VUw5YlVQWTRCdFRfa25EVm9aQkdJNktIT3FXTE1acjVlTHZ2Z1lfMkhMcl8wdWtRZHVzUkJRQVZFTW5KcWxaeWQ0QUxqck5Zel9R0gFnQVVfeXFMUHF2dGQ5aWNwSTZhYXFuaC1Tckt1UDZwRXVsbEx5U1FhbWRzQXRvSVlCaFR4NnhlTmdUcWo4ZXVvZWxkRUh3SW9JSlJ1UnRuaWxLbVBUYzhoTS1DT19UMnlvYXJGQU9OYw?oc=5",
+      "published_at": "2026-12-23T17:21:26Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "b0c67348fd64678f73708f56",
+      "title": "Canada says Russian drone strike damaged diplomatic accommodation in Kyiv By Reuters - Investing.com",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN3dyQ085TGYxdnNmWm1QdGJEV2dSbHJEYTE5bnNoVlpNWXp2Vk9CdHlLQkxSdDJrQUhMZGo0WEljdktCWG95VlNxdzBmSzhma3dNd1AzZThmUEFIbVQtWDRJdTN1dzBfMlJVYjg0cjZHVks4RGhoWDYxMkNGV19yMGVoQWhOVzBxTXpZOHJzRDZSNjgwOExLVzYwTkdVWUlESlk4Z01RVUpmcG5ydmI0NVcyUkNtanpGdDE5Tk5neHc?oc=5",
+      "published_at": "2026-12-23T17:17:48Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "e9d2e1b4af24f55ed0167e18",
+      "title": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says - National - Global News",
+      "source": "Global News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV3dBRzdmdWhKZG1ueEZVX3czMlF2eEhaMUdTWjZoc3M2RHdDdWM4VUx2Vk9xZkVQVXJCWVZJa1NZWllSQ1FESlZqSzBxSm9KMlB6b1h6YkJJaWQ4Q3M0SHFMd2ZvT2hZV1dZZFQ3dnRhMHdHR3hCNEctZWdlOVdMZnlUb0pzVnFOX1RJd0RIWTIyQQ?oc=5",
+      "published_at": "2026-12-23T17:09:10Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "6bad8209932e265fc010a002",
+      "title": "Bulgarian Defense Firm VTIC Hires Van Scoyoc Associates - Legis1",
+      "source": "Legis1",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfUEVUSHB6UGlzWTQtRXZKcko5VENJYjhDVUYwdUlJa2Z3bzdFVzBKRVNQMF9kYjloNWwzNnRySlBFWUdtRGlCRmVvUWZzdUM1RU83S3dPVl9uOXp1UXVfcUhaN3JjXzhXbVV4RHdvNnJOakZYMkg0?oc=5",
+      "published_at": "2026-12-23T16:55:09Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "b959f1fc9369361b24c5de20",
+      "title": "Russian drone strike damages Canada accommodations in Kyiv, foreign ministry says - www.marketscreener.com",
+      "source": "www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMFZnSXFTUE5JbGx2UWFqbXc5WUoxbGxjOFZwYVVwY3lqS25ZemtWREpod3JxV05QSmFGbVUwZ3ZPVWw5LXFTSnBTWkNtRnBpcTVYaktzQUI1azFrcl9GTTczT01nZmtDMVBOWVE5LVdVMFBBTHhULXpEV2FiRjYwTWZ5eUdEZWpkTm13UXgwdlZlbTRaaTljd0NpM2ctcl9IbjlfVVVoaFpVNUVmM2xxYWtBdGhwa2xoRTZnSHB4bXVnYlVMRjNSamVZTW85UQ?oc=5",
+      "published_at": "2026-12-23T16:32:32Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "9a9bf13e83f9f36d1c1ac813",
+      "title": "Türkiye to Sell Romania Another Warship and Anti-Drone Systems Amid Russian Black Sea Attacks - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb2lhWEJqTU0yOENwSlIyTmtkczJmb2RrdTg2NDBmdnlzYUxCQ0VmMHJZQ1E5RDdPbXpxOHJTak0xRHVkZWxpWkh6U3NxM0MtbVZ0SC0yUmdlVnNzaS1Sc3NjQVJiUHdUSXhqcVpkT0hVX0F1UVpaeGk0bHQ0cjg0Wk5waG5SZHFMY0wwcGN5OGRLLUdkV0kxb2ZFa2dxalFRXzdaOWdGcVN5bEpWa1RNRFlfN09Id2ZtTUFIT0l4N2RtdndSOW1xVU94UQ?oc=5",
+      "published_at": "2026-12-23T16:22:23Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "7f43b101f7f81acddf89119d",
+      "title": "IRGC vows ‘harsh, decisive response’ to US drone strike on Iraq - thecradle.co",
+      "source": "thecradle.co",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0FJWUNXd3VOOWIwQjZhRnloeGlhcmhkeEc5SW42UzhRd2dxOGRFZTc3eUxwcVZYMzVKYzlzcFFDa0JMODFkMGY3aFJHdHgzYnUwMUtDVWQ2RGJKWTBoNXVRY200TGxKY1hHNzJDblctTHNITTFGQ3QwOUR1cDdmak04Y19LNG1wU3ZQVWd6UU5aaEpz?oc=5",
+      "published_at": "2026-12-23T16:09:11Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "2638541f1313b2d6d0b2d545",
+      "title": "Russian-ordered drone attack likely cause of deadly Serbia factory blast — NYT - The Times of Israel",
+      "source": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWFlhdEtqaWpXYXFOeVNrVjlJNExlTjQ0ZlhMbHN1QUM1WWczMndHU3NyY3pmX2RQbU9NQkEzUG9Zdk15azFuOXItT0xKclFhMF9WZ0F0ckNZY0pacWVZaFRWRktmSWlHU0xCSFY4ZERHR0JFX0MwT21fNkdPa2p1QTAxUXdxY1F5MG9BNkIzZkFIZmZOcnhqSGlEaklvZ1RDazEyZHZpWEQwSEXSAbABQVVfeXFMT084M0pjNTNMeG91V3hFaEZPZW5nVWhOWERXZ2p0RXJnZmxDUUVzVmlSTDFXNmpaVUVjQS1OMkdFMFN3blQ0V2tpZWNQUnFVQkJYby1pbnE2MlhUQXE5MTFkMDVyT2RJdzMtQjJKZ1czZFUwbGdWU2Jacl9PdkNzRnJsWTgxQnA4elNNRW5lUzhUdkNqMkk1dmVoSzRoS3RuYTNkSlJEa1Y2Uzg4TXdOUFQ?oc=5",
+      "published_at": "2026-12-23T15:40:36Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "64b46ed3eeced2198f53d2e9",
+      "title": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child - Ukrinform",
+      "source": "Ukrinform",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQa1BrOE1yYmdpQ2VWMnl0aklrcnhJVGV4REp3c0hfUWM3ZHNxRmExYmVDNi1XVFp6d05VeUdfaEVMSVhMUlFoRFhnS0RnUVpOM3gtR0E4RmJpQS0wZTk3NTBmYVVSUVpLTjRIaWJkSWxkUS1ram1FazFhUFg2R0VHMUVpTlZHVkJLVWtoM05xcFpZbzVrUGFHdGRDQkpyQXZGWmNJWkc0eWVacEhpMkI2bVpWTjZwek1hTkFhN0JTT0syS2RmTDRUR0xPRktmaE00NGxQd2UxVEZTV3hBZndaWE16X2fSAeoBQVVfeXFMT3lLSzZUNHR1WHBNa3M0U093VkF6WFplNTZjLVBwWDJPcEVhWDRfN2JjdnpIc3ZJcFJxZkRSM3pkQ1RJbDQ2VzZpMHhYb2RZcVczRGlDdXpNRFI0ckRteDgwNWw1WWpXY19qTEtxZzB3VHV2VTlJTVA5VHQzVVFDdUIyNFpyblcyYThEUXF6XzRyczRzZ3FSTGNhaVJRV0JIRGp3bjZYMGFsMzJHS1g4dkdVZUwtT3RRalpWa1dMNGtUNWdDMVNGWEdsbl9TRlZ6ZXhHcXhFT0ZXSVYwUEI0bU9vVDh5cmFUSWdB?oc=5",
+      "published_at": "2026-12-23T15:34:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "74d14eb8cde88fbec18f5e38",
+      "title": "One killed and four injured in Russian drone strike on Dnipro - Українська правда",
+      "source": "Українська правда",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMTVNSRElEbmk3d2JzSlE0VVA5SFBrV3N2TzJZb1ZHVWtkVE96dzVVY2JmbDBrTV9YYlRVU1cxaTZueVRZemV1M29iQkZkeEpUdnNmc21hRmFvZjh3anZYQkMtcGzSAXBBVV95cUxNZzZuWHM3X0wzNHlFbm85dG50dU5wUGYxZFphWWlreWtvZHRib2p4eFJrcmFXTDRFZ3I5SWo1d3BSdGpLeE51dTcyWGE3VVZEaUYzZVJiczE3c3p3aFRDWFlkSzlWa2JNUWY3T2dEOTl5?oc=5",
+      "published_at": "2026-12-23T15:01:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "d66668d8c6a90782a5d4e60b",
+      "title": "Russian drone strike sets cars ablaze in central Dnipro - UkrMedia News",
+      "source": "UkrMedia News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42aTFkUXVGOTVqWkEwbUF2dkVnTGRZUjNCazBGQ2dWRU5aQ3hOakNMN3RjcVJSX2hOVXVjSzNlNFJJR1FNME9JWXNlSV81bXNsOG5PRGRVclhxVmttXzlLb3dXdnZjS1dCdDJTUFZUSGZyQkFQUFRxVjlxLXg?oc=5",
+      "published_at": "2026-12-23T14:32:21Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "185d1bd4e67d8823c6df9e21",
+      "title": "Africa once adopted Europe’s practices into its military, but that could change as China aggressively imprints its influence across Africa's defense systems - Business Insider Africa",
+      "source": "Business Insider Africa",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSWtVTG4yakdkeXgxR01TWW9Jb0ltYnRDcXNGYXUwNWtKUHZWYUNRWFVHaXVFZFhyaDlMXzhGYTJZbk5iTjZQRERTb2w0WHFtR084alRBMnA0dE9oN3V5cHFtZWwyM1YzWkRqMmI4bTBCd0lnTTAyWTV4QTFuRGZwdkZNdXdBZTRlYnpBQU5iME5oZnQ4UEhYZ0M2MWFLaFBHYjk2MnN6M0JQMFd1eDB2WEFYWXJBb0h6b1RNeGd2UWNRNU1JRnFHTHNsQkltWmM1emR3?oc=5",
+      "published_at": "2026-12-23T14:30:02Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "6f68f69c7179f8b18a2491a4",
+      "title": "Woman killed and her one-year-old son seriously injured in Russian drone strike on car in Dnipropetrovsk Oblast - Українська правда",
+      "source": "Українська правда",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FMFQ0ei1IdThxT0FnNDRMNGw1UHB5LTMtNkxJdjBHVmZDTkxjVDRoYVlIcGY3SHEzSEFJWXB2c1dDM1JSNGZmMzZLcFYwTkdQc0RYTl9hazA3NnVWTVhoSWFISmbSAXBBVV95cUxNaEtZV0pabmZBMzdTLVJQYXgyVjc3cGRiSnBfMGl6aUVDOEp0M2pqcVQ3dk5pc2w2TVo3QnJWak95UHA0MnVwaktNZnlJMmRNbUIzOVRJSFBtRkdGamljYk1IMGtKekJmb3dBNFhZNmZj?oc=5",
+      "published_at": "2026-12-23T14:25:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "7b532c251936417feb31de66",
+      "title": "Russia Targets Kyiv With Around 30 Ballistic Missiles as Ukraine Faces Patriot Interceptor Shortage - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZTZlWHExazZBZGpIN3JwRXVURkN4TDJSQVNQTlVidjI2eUplcHpPMTh6dDhMZjhtb3J4NjduR000cDZqWTJabVZzNkdTamJKNUw0RFpVZVlVQUp5dmRUeTlXanhlSEdhRUpWZ1RLQWJkQW9tUC1xeVZKZWx1WFRoeWlFa2ExVFZ5VGhnWkZEeWdUeEVwdS1NdXQ5M2ZqRV96bTFHWGd6LUNyUjhuZDcxaHQ0eGZ2R2FBNXJQTjg3c0VCQVFJVE1TcVZ4anNKamNvUTJNU2Fob1BXU2s4LThR?oc=5",
+      "published_at": "2026-12-23T14:10:05Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "28ae08b1b87b08759b38cbd3",
+      "title": "‘Iraqi livelihoods a red line’: Al Zaidi orders inquiry into drone attacks on tankers - The National",
       "source": "The National",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUnV1dDlXNFpFd05VSGV1MFB3ODBycFZGZzdyY01KNjJWdUlEbHRtTERjUnprZVNXbDZZdmxpUGVzVU5HSUtURTdrVGExdWJuelZ2NTNIbFk2TkhaenZYRzh0Q1NMSEUwbGg3Q0JZT29VUlZ0NlFLRnBEazZDSzNXR3VmMUxXUkw5TGp0eHZTYjZYbjlSdFhlenBNc1JCN2RXZGc4NzFTU3JMRjRWUnJiSm80MmFFU29ZWUJ6WlVRSkRsUmdnZ2lNUXdiUDVTNjR4dmc?oc=5",
       "published_at": "2026-12-23T14:02:36Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "1997f3a24b8c8f53d6a66036",
-      "title": "How the National Ballet of Ukraine Is Pressing On With a Premiere in the Wake of a Russian Drone Strike - Dance Magazine",
-      "source": "Dance Magazine",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vc25mamd0TnFUQ256MUtVNzF5ZmphUElELVk2UWxIcGQ2eDJaN01heXhSS2NaVlVkNWg4dG5NanFKV0pWTGV5dGhVWmRSX1lqZ0RKTlk5X2NaQkZXUVFsMFVwNEI2UlRybE1UOUxXQzk?oc=5",
-      "published_at": "2026-12-23T14:02:27Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "523d0a534d93f8ca884ba3a2",
-      "title": "Iraq Drone Strike Kills Four, PM Warns US on Sovereignty - Hoodline",
-      "source": "Hoodline",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTGlfdnU2Q20yQllXS2ZWd1BPeXJMdkVrRGIyaW0yckFNTFFGVXRZOU5xbGh3T3h3WFBGclg0dDVWNFVJZ1UxU3ZfUXNJNHdQaHpKUW5BWlo5WldERmV0UFUyaGZiVW9sVFBQUnB1c3hQYjVBeUo2V2IyRERuRjBTLVRqMW81V0dPVERac1JqNzlKQWFXTm9HcnFUQnprMEdNSXctT3pfZDU?oc=5",
-      "published_at": "2026-12-23T13:57:30Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "a3e8c735c64543d9b6bbb083",
-      "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-      "published_at": "2026-12-23T13:17:47Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "5b26b6f1a3ac68b38254225d",
-      "title": "Russia Launches Heavy Missile And Drone Strikes Across Ukraine As Christmas Ceasefire Looms - Arise News",
-      "source": "Arise News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTmNreWdrWmZBbVlINy1TcHJ5eElFQWVpUUNQOWxodnFtM3I4bjJITTg3YlVDMmdHZGlCMlFGaTlvV0g0NjUxbDFlenV4ck1FUnV3eTFrY1FpUm1FYjVvaG5zTzZ4Q25NR2RhckZfbUgtOFl2UjdwQnE4QkY1S2xrN2ZTSS15TjhFNnR2Ti1nM3BwQjRQTWlqeE5iR3JyOWVzVkc1UUE1bHRnYWdBY3F0M095WQ?oc=5",
-      "published_at": "2026-12-23T13:00:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "4bf15453cf5045ff7510bd80",
-      "title": "Rep. Jonathan Jackson urges President Trump not to enter military conflict with Cuba - CBS News",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2pFYWFvNXV5LXEtR2xpRHRXaDVsekZvaU0zbjhXSEdKVlZGNFVvOVZqZmlyVmlUbjV1aXI2Mk9HRGtBcWdfYXRzRERBM3BBOVFNaTR2OG9HME5MU0tQUURjRXc2aWk4YjNPUHQyTktqRklkR2hvSHA4YTk0QWRZTDVXME9sS1pxVkZPaF9lWkRZUnpFd3lBRGdPbG92MW5yUVFublFSclZSQQ?oc=5",
-      "published_at": "2026-12-23T12:33:00Z",
-      "label": "background"
-    },
-    {
-      "id": "2dcea04a7dbd958e057feef5",
-      "title": "Zaporizhzhia struck by Russian glide bombs and drones as jet drone hits apartment building - UkrMedia News",
-      "source": "UkrMedia News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTEUyelUxVS1tOE1OZFlQRGtETHd4bUJmbHZvUV9XdTdBdjI3Y1pVY3V0UV9WMHZkeTRiYURBdW8wcHVReGllTHl6UzVmMm5QVlk5VEtjUWZwSUgwQ28yN1lFa2liWDkydDZyWVVlOVk4eW1ON1RTUGt6VGEwMlRGejhReGVoemdKSERR?oc=5",
-      "published_at": "2026-12-23T12:30:19Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "e53b0084df8df02d4827a6f4",
-      "title": "Bandarban rally calls for end to armed conflict; organizers allege attack - bdglobaltimes.com",
-      "source": "bdglobaltimes.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORG00UC0xTmNBVk5hSVM1a0RVSzc2eFZJdE9BZ2Z6ZjNOSTFvZGlDSEhTdzNjMkpKd215UEhPU2VrWHRfc2dOZF84OWkyMFJxS3Ewc3lCMXN1OE5sTjVfdVNLUnphdlB3Vks5Mm42dHFYYk5YUFloMm5fcHFCZ2E1WElvSkJOZW9uNXdMVUpRdHJMeFhjOG9GUUlEVQ?oc=5",
-      "published_at": "2026-12-23T12:28:03Z",
-      "label": "background"
-    },
-    {
-      "id": "38fa9e8f5fb0e36b7cdecc0f",
-      "title": "Dhi Qar drone strike ends Zaidi’s Honeymoon with Coordination Framework - IraqiNews",
-      "source": "IraqiNews",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa1didW9kZFlTNzV2cVhJQmxvTkszUUhETjduUmZyc0tJb3VIZXdvN0xwQkExUmV3RWtFZlJXVHB0SndKX0h6YWI3OWUzNm5Gc2hSMkZlNWc4UGJlQmQ1WmlSNU1VVnpuNExVREVfZGFtTGhXbklobUp0bjAteEpNMDBvSi0ydHNiV2Y5ZXJWdmg1X05Cell1LURhSFFlc3Nic0ZCc0VmR3pGMUkwYUtjOW10RQ?oc=5",
-      "published_at": "2026-12-23T12:02:04Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "1cc5ba8732f2fa6d37a3212b",
-      "title": "Ukrainian Forces Strike Russian Drone Hub at Donetsk Airport, Destroying Vehicles and EW Systems - UNITED24 Media",
-      "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLVhxODdpZFJSLWJyaXI2MTF3ajdMTENPNkVpQ0puZEg1UGxTVDNoODBWREY4dWRiOUltY25sSnVINWdpMk45LXExYU15RTJSVGZFamRmem1tZFdUR3lPVElhTTRRYjlfSVlVd3dmd3lZczA3b1F6Ti1fNmxkOGRWanItcGtKVHNITUc2cUMzemhYQlRTdmhqekowZ0d5R3pIREhZcXAxakJMZlNJMDY3ZTVyaFc4OHFJZmU5S1BWLWpwbnlBUE52NFF2WlE2bEhfc1lJWER6SjJwQQ?oc=5",
-      "published_at": "2026-12-23T11:52:23Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "ddbe42bc10892bdb24cdde91",
-      "title": "Ukraine's 3rd Army Corps severely wounds Russian general during Operation Vivaldi - The New Voice of Ukraine",
-      "source": "The New Voice of Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0NUUDFJVUxpYTR6SnhnejlqeEtxQUdSZGZld21FU1ZLUGlSYlBpd2kzYWlQSElmLU1HVmVuMzJqZUJ6dTBLaklGdDVZT2FCUnowWV9RUVpDQkRDOVc2YkJ4QldGV05jVFlwYzBUNTRjTHV1ZFV1MkhQVzJNN0ZZcC0tYXN0cXVmLTZHS1FZYzRackp0OEo2azd2M3BWRzA5R1lacy1RUU85czAxQkxN?oc=5",
-      "published_at": "2026-12-23T11:39:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "a9995c9e29ac4a04db951507",
-      "title": "Russian Invading Forces Close Damaged Bridge Over Domuzla River in Zaporizhzhia Region Following Drone Attack - Мілітарний",
-      "source": "Мілітарний",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZklXVWU1WWhVeFk4d3p4RFlkYlNSNmdoRFl2SUE1M2laNXpNWHdfVE9MYWFDQ2dkZDJtUjhuNGZJejFSbUtJVTRVVlBwVWktNWRhVFJOMDdZYkUxTlBWSGFxeHItXzAwak5wVFVyTENJWXdDVWVDNDdyWTAtbTdZVmJ1VzQzdTUyaUZDODFiU0MwNnl1Ui1jbExiZ1NYMWstTU5qakd6ZzUxNy1jck9xQTNWNVZVU3c1NGsyU3ZkZG4yNGlWdlFkNFh3QWdZLVZlQ3dCM2cyUGc?oc=5",
-      "published_at": "2026-12-23T11:32:15Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "f9a79992066bc8caca09d19f",
-      "title": "Putin's Christmas War Machine Unleashed: Massive Missile, Drone Attack Hits Ukraine | Firstpost Live - Firstpost",
-      "source": "Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPanlzTDJILWZ4X2RyM2poclVnNHBURjRkWVpTdVJBRG9HYnJPVkcwVk9sa3hwUThacnVBenVtWDR0MjZXWkJidEFOUTlTZjBCYXZITGU5R0wxME9FdDRnZ0loemN5LTRvRDdiUjBxbHNOSkpFanZ5SkpLQjlGWXJrdTVqSjZ3ZzJHa0xQbktSbVlDa3p3ZkttaWNGcnhleHg3TWhPSjZ0c2pSemRWSEVRQmF4djlkMnNqMXFPZFo2dWdFZ1AxS0J5ZThyWkdSQTgtcGs1a0RXV2xkUDFsVFExRGxBUmRvd1hwVWfSAe8BQVVfeXFMTmVOb1UzdjhsRnlid2E3VXB1WVNvQ2hkTHNFcGRlN3F3SzE2ai1VS3FBZW5EcExRTmcweFRVeXBBNHBNNTFXODg4U0dld2F2LVM1Nzhtd1RNa2Z5NGhrQmRGVDE3Vmc2T1cxeU1MZ1ZmTnNZOVlHVVp5QzZiQTdtVkJrSWtkUWw5amQtbFVEcHJ6dmF5OVctMkxRU0pfZjQtSVNYZ2JVWlhPUmVEeUk4N2xnOEdnMmo3RDJsNG9vaEx1dWxCUVFUeVQtM3phdkF3b1ZyZXZXRHhDY2hfQU1vOHN5X1pxckNRNW5iOTFzclE?oc=5",
-      "published_at": "2026-12-23T11:10:07Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "6be0c74bf2ab15087ab4baa0",
-      "title": "Russian missile and drone attacks on Kyiv injure 11 — which bridges have reopened to traffic - Головне в Україні",
-      "source": "Головне в Україні",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRmszeEpsSlBFS1ZaTXc0bU5HTnF6YWZVYTAzMHN3R3N2dGQ3OVozSFFCZ1NsSlVJZDZhTFR4bXF6X2VIaTB0TWRvOUlBLUdOeWUxcTNrUHFJZTRGWjRCQ3VVSG1TRS1rSVFDYWprdXhWUmFRdXJtaVNuVHpoaWF3bGFzXzREVDRTY3BYSFJzX0FaM2l1dEhaekp6Vnd1QmhxWUdnVmlpNnZmbEFEa1FJcF9tcGpGdGloek54UTJuYjDSAcYBQVVfeXFMUEJmNjJuOWhDWkt0MDdpbGpYZ3A5QUNjc0Fud2w5bTJCOEo1YVBYcWs0MW5fb0o2RU53QmxCeFh4U0V5T00yRFF6UjBjY2xoaXhKZEJUT0duMVR2TU1qYWFEMTF3WjgyQlA4bHFJMXFlVmdrUWV6ZWtSTDhZXzBKNEJrU1NjY3RWakRkM09BZU41RzV2LVc2YWwwTzl6QkxmR3U3bE8tMkMwVFhjOWNpbzZWMWFrN2dqNnlETl91NnFkRWpoOGpn?oc=5",
-      "published_at": "2026-12-23T10:49:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "230f21d6a49f7ced5d261d11",
-      "title": "Drone strikes hit Moscow, Tula, and Kaluga oblasts, halting flights - The New Voice of Ukraine",
-      "source": "The New Voice of Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbXFhd2psc2ZsbHFoVUZwbnk5RzRYek1vQ1VpUGRZdWk1SENkOVh5Z1NnNWlmVDRkTXNVY3Q2M0hDUF9ZU0J0ejZZTDFOOFJQdnpXMXJsV2RkOVBYUVZOSmxqYnlwbVVzcU9VZllacXRsdlB1ZGlSM0s0ZHl4aHE4b3gyOHZ1MUF6RUlKeXVySzZXOFhIeTNucURfaVB4aEZKWHFoX3dfd3jSAZ4BQVVfeXFMTWlPZVIwUnZoMkxnQms4ck4tei12eVRrSUxYYjhpU0RBX3pmNHMyUUJkVTB3UG9vOTYxNTBSQ3BEMG5FMThFYzZjNlkwdV9xVFdjdmdYWDU5OUNiYURDLXlHWjdoVmo5ZDRNeUl5eHEwSnFreE8xR25NUVJwMENsZDVWZVc2VDllMTBWMDVSelo4aXdOZHpxWURFRHR3LUE?oc=5",
-      "published_at": "2026-12-23T09:33:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "75782ba4332bb870054649cb",
-      "title": "Iraq to Send Delegation to Iran Over Drone Attacks on Its Oil Tankers - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JRTROMEFXSnJmOWQyTkZGQngwQ0lvbS1tVTI1aFRDTWxGVTg2dUYwQ0FjLVYxbFBpbDM3aFBzV3FVOS12N0ZRYmhyWG1zZDZaRkJhQ3NHVFJFYVBSRGhHNi0wT01ncUVSd1kwWTh4SFI?oc=5",
-      "published_at": "2026-12-23T09:22:46Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "dc1108a507fa72872d82a832",
-      "title": "Gold fever ignites armed conflict in the African desert - Laodong.vn",
-      "source": "Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLTY1N3k0UDRYeWRYMldrZlFwaWU4bkpTbDhhdmRhYWF1T0E1REh1cHFxNkFCeUNUcU9Lbm1VZ3NwaE1JN3dqaFF4bWVDU0JnX3V4bVdpdmw3ZVZVeEI1V0dPWm9XcWZkX3lNNjF6a010RkNXeXF2RllFdEI5UF9QT0RnU1FySElJMGFQNHFnVU8tM0szMGtLR2NkNFBQTk0tUHVDeEV1RmFQZw?oc=5",
-      "published_at": "2026-12-23T08:57:42Z",
-      "label": "background"
-    },
-    {
-      "id": "4e4835cb0906bdbe0d5af1fe",
-      "title": "Russian drone strike damages civilian infrastructure in Vinnytsia - Ukrinform",
-      "source": "Ukrinform",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMnFLVEFNU01IZk1GOWdvdkl3X245YzNIR2FJYzMwMjdZcWZtWmJRNWJZMWVZTUdFVVg1MGl3UWM0ZkRiN0t2UUl5cC05dzFNMjhwQzBHZnczUGVGQjkzWTVyZnpxSzZYRHFSMWZxUW5scDBuTmMxZEUxWWdLcUFqYlZ0Z3J4bjRaZkFwYlpVMEt3UC1iU0pXTGw4UkhXd09uRnJMWUF3UzlaY1pRUTZwNHlWcmxWZ9IBuwFBVV95cUxQRlJpQWNubjBVc0ZGSFRLMGhyNG8tcGZoZXBFaFJMNDBMT3pCX2JZdW5LVkJPZnRTOW4zRmU5U3Axa2NWaEFlV3UzcF9TV1BvUlRQN25wNnowSFJSbjZ0aTluVEdlT0pfRTZORXhXRGZOTzdseVFIY0tNUHBCalBoLVhCQXByWXgyUlF5bVBSZGFnOGpPZVZ2RGlmc3FIc05rdFljWk9HNDBkTjFfV3NVdDd1TkxQLUpTazVN?oc=5",
-      "published_at": "2026-12-23T08:28:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "9dd25b851694cc5558256271",
-      "title": "Russian drone strikes petrol station in Zaporizhzhia, killing one person and injuring two others - Українська правда",
-      "source": "Українська правда",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqa1VodGdaYlhjZy1VM0Q3RFJRcnNWa2tTTHJYLTJ4NVEwTjM3ZWEtaXEtXzFvUVBRQ1MwZDBjMktvd0FZcHV4cmFjbXRqRHlTLUJjbHktSmh6S2Fqc0x4T0RUZTHSAXBBVV95cUxQQm1oM3NtRXBtUDdlWjJLd0d1UkRvNjJEVXZjUVFxcVp2UVczT2FKeVdvTnJTcllMVDJ1QVBMNEhnb2ZmeHFzbHpWUWZLQlMycDNKVGdhbFRKNV9uX0trR3dQS2hLRkhrbDVXXzdybVYt?oc=5",
-      "published_at": "2026-12-23T08:22:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "292aac73f0b0c47ac5ec4d98",
-      "title": "Western intelligence suspects drone attack behind explosion at Serbian defense plant - AzerNews",
-      "source": "AzerNews",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuOGZSS1U3RHVEMEllRHlHaVRmejFrTW1VbmdTdlU0V2RMS1dOcmNQaTl5bkFmR0VEdWFuS3VkVFc0Q1JGMG9HZ01Ob1I5N2E0dzk5UQ?oc=5",
-      "published_at": "2026-12-23T08:13:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "2540ac105433b6a39e25d789",
-      "title": "Video. Footage shows Ukrainian drone strike on bridge in Russian-occupied Kherson - Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbklFMlJOdTlzMHZuXzRnNW1uQlpqMnVPMEVQa1NPem9YUXQyMTRiY3E5RVpLMGNqb0otdnA4dUtiWTRBYWhLSHZMSlpIczQ5bXZuSm9MOFJ3bnpZbzctMGstdEx2NkVhRTFHR2JBNnd3eTR1YXFmQVpfV25iMUEwOUMwLVB2NXNxbW9OZE5rbkV1bzhtS3J5OWtnYlNiMDRSNzY2MFdSVUFEam1vdUR1LUNKMG1lMzg?oc=5",
-      "published_at": "2026-12-23T07:50:34Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "0699599ebe4fb24d046f90f8",
-      "title": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
-      "published_at": "2026-12-23T07:49:03Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "8d7cbc7b40b114f50bc8e716",
-      "title": "Russia and occupied Crimea face massive drone attack, Moscow claims nearly 900 targets - RBC-Ukraine",
-      "source": "RBC-Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeURKdzcyNjFILTQ1SlRQMlprR2diVU5WeTlfNjJTTDhzcmVtcThDTzNiX0ppd3ZUSS1UODA1S2tHUDc4Yk9hZkZBdW94RHJQanJZNzA0a0lXRVJqR21hWktEck1NenIteTVwbldod3YyNnRUVmdnRnp5cHA5amZ2bWJJQm5mQVZGOC1KZkJmYkM0N0hocmMyMA?oc=5",
-      "published_at": "2026-12-23T07:40:57Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "d2240e6e48fcf707cb81f947",
-      "title": "Iran’s Revolutionary Guards Threaten Response Over Iraq Drone Strike - Kurdistan TV",
-      "source": "Kurdistan TV",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wRTJDSFhYcDVnU1FCaHNFX3B5UjUtOUdiRDM2bVZ2aHotRXdFQ29uV1NEM1VKd0xqWmFJbmFGZzFaZnF4M1hvdFhaRzFLRl9XeWMwZTdKRms0bTA5?oc=5",
-      "published_at": "2026-12-23T07:17:02Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "835395ec0854081f416d3ae9",
-      "title": "Tehran vows response after US drone strike - China Military Online",
-      "source": "China Military Online",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vVzZKUHZ0ZU94a1BZUm51a2JwOExmdTk1SExjSFZxa18xc2g2U3ZFcGxUZUkwMGZpbmJ1TE11cDZ5QXBrNktEUktNNTY0ZjlMZVdqUGJiYXVIQjJkZGhnQQ?oc=5",
-      "published_at": "2026-12-23T07:04:45Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "5d0697babfc66cceb84d7e69",
-      "title": "All five main radars were inactive during US drone strike in southern Iraq: Report - PressTV",
-      "source": "PressTV",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOejFtcEp2eXZhTXZZamN3dTNZY1Z0RlVfZ0FCRXpEZlFKUGxuazhkcUZkNjNnRTdtcU9yWEU2V3dmMWtZTVhJeW8xTzZ5aFlmTWE1clhhd0RETmRFVkVscmRaaF9iSFlfOTBSb0xxT3J6Qk9tME11TmVPRjRkSnYtTFZSMnB1eTB5QWViU0xjVFhtcW44ellfUlVuU0h5MlhVRXlFOFpqejJyd0NBZ2dmemNEenNEY0FnbE5ST3NsNVIwS2dydEtvV2ZVaFpJaG5UTHlSTjZMVzNyaG5EOEx2WQ?oc=5",
-      "published_at": "2026-12-23T06:42:47Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "89166d182f509954bca0e90f",
-      "title": "Iraq Drone Strike Fallout: Iran Fires on Kuwait Base, Baghdad Orders Inquiry - Around Prague",
-      "source": "Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUnpkRmVuMloxQnhLSnVWd1EycS00V3pfZlV0TmVwcTVKRTZ1ZXEtS0dyVlE4b2t3MGdtY1BZT3NydzI2Sm5UdTR0YXBkdXAyQ09zZVBJY3NfcXhZckhVQ2lqTDRvWG9INjF1b1poRm1vcUtqUG9xSnZXQ2NZQ29OQzl3a0duMExjUzhab2ZGMGg5VnFUc3VPTTFVVDNWYnZCckx1WkVfendJMTY5aXpwRFln?oc=5",
-      "published_at": "2026-12-23T05:55:11Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "c20699cec9947457770f47c7",
-      "title": "Sanders warns Trump seeks illegal war with Cuba after Iran conflict - scanx.trade",
-      "source": "scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZW5sT25hakI1QW9lYkJFN0IwVXZvdGZ2Z0VUOXZicV90NkdxX1FoUFVwMk8wQ0gtQmt4WmV4UHN1eWJ2Y2ZmOUJzc2FSVGNPUm1vZi0tNDBqUUI2Vk1mbDZPdXU4T2I5ZEhjRm82OFU0RFpnTkhFT1Nxb0ZvM3lZWUtDc0x5Z3hOTFM3eklhV3BkT2xiTlFmMl9FLThHYWVzVFZFNjBxSzBhSFhhR3ln?oc=5",
-      "published_at": "2026-12-23T05:50:55Z",
-      "label": "background"
-    },
-    {
-      "id": "67fbaa882d91ca4675b162d6",
-      "title": "Body of missing tanker captain found after drone strike off Romania - Baird Maritime",
-      "source": "Baird Maritime",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWWpzX0pudlNTMFZ0TTI1bWRKZldobWJkZzJ2TWphMEdpemlZVFdWWW5Vc1h0dGJSSFNqcEVkSzUtb2JwcDAtTGVBTlhVTXptNmktcmFjc0ZZZk1UMkZiMlIteFQ0TXFEV1hUR1BYQmdYSElreFZ1UkYxSVV6YnRfc3VIaHRyVThuTjlFWmVFSGNyM0JleWtQdGY0cXZiQUk3NjdBTUtTdDZNUdIBtwFBVV95cUxPYi1DNXdlcGk3NUNDblN2UHBNWXk3N04yTHcxVUpOY0FxWHpMXzkzSTJXMnlPWWdFb1o5NTVUMTJNYzVjVklyN0U3bTlGT1dsZXZRc1oyS090QTZILTFGMGl0ZmpONXZIMXBiZGtDMENyOVh6NjJjNHZSZ01lRmdNd2NndlFvMnF3VkNPUmZjODNsMWNQMXgyZExKdzhMbGtvMjg3NFowWUduY3hSNmdZb3pJQUJ4V1U?oc=5",
-      "published_at": "2026-12-23T04:31:27Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "ea56764e5a4e206bf1e91cf4",
-      "title": "Israeli forces kill 5 in Gaza, shoot dead a 16-year-old boy in West Bank - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTjB2TFk4bThzckJpMHBBVmhrcXdFVHRLZnBYVHByZTNUaUM1Zk10b2Y1YktUcG94c1NLNE92RGZPWFRUUmczSkxvYVJRQ1dXbkNpV2ZTVHpCbEwxajlLVFVNU3dTWktocy1sUGE0QjR5NmwwTjFUVkJmcUhEa1N2Y3ZCcHBnZDhKNmfSAY8BQVVfeXFMT2RIcjZmN2pRUFFyRHVGVDVvd1lRb0pMd3VWazhWN051dVYzdVp5VkdDQ2ZiUkRPOGdzaGtCSEswLVVmQWRrejRtb1BOV0MyWTBRa2xSNHJkTDdUbG5oYnBCbWRvSlUzXzFucC1UMnc4WXJuUVNoZ2U0WTNjRFNxb1Z4SU9OdDA3NWQ2bVJ2bFE?oc=5",
-      "published_at": "2026-12-23T04:23:15Z",
       "label": "reported_fighting"
     }
   ],

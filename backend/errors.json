@@ -78,5 +78,10 @@
     "timestamp": "2026-12-23T14:30:09.657046Z",
     "error_type": "news_feed_partial",
     "details": "[{\"query\": \"https://news.google.com/rss/search?q=military+conflict&hl=en-US&gl=US&ceid=US:en\", \"ok\": true, \"items\": 100}, {\"query\": \"https://news.google.com/rss/search?q=defense+systems&hl=en-US&gl=US&ceid=US:en\", \"ok\": false, \"error\": \"429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=defense+systems&hl=en-US&gl=US&ceid=US:en\"}, {\"query\": \"https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en\", \"ok\": true, \"items\": 104}]"
+  },
+  {
+    "timestamp": "2026-12-24T07:05:49.936622Z",
+    "error_type": "news_feed_partial",
+    "details": "[{\"query\": \"https://news.google.com/rss/search?q=military+conflict&hl=en-US&gl=US&ceid=US:en\", \"ok\": true, \"items\": 100}, {\"query\": \"https://news.google.com/rss/search?q=defense+systems&hl=en-US&gl=US&ceid=US:en\", \"ok\": true, \"items\": 100}, {\"query\": \"https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en\", \"ok\": false, \"error\": \"429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en\"}]"
   }
 ]

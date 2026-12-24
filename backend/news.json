@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-24T07:05:46.810356Z",
-  "feed_status": "partial",
+  "timestamp": "2026-12-24T15:13:21.670990Z",
+  "feed_status": "ok",
   "feeds": [
     {
       "query": "https://news.google.com/rss/search?q=military+conflict&hl=en-US&gl=US&ceid=US:en",
@@ -14,249 +14,265 @@
     },
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en"
+      "ok": true,
+      "items": 102
     }
   ],
-  "archive_count": 4224,
+  "archive_count": 4292,
   "window_hours": 24,
-  "story_count": 28,
+  "story_count": 85,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 12,
-    "threats_buildup": 14,
-    "reported_fighting": 2
+    "background": 28,
+    "threats_buildup": 18,
+    "reported_fighting": 39
   },
   "class_shares": {
-    "background": 0.4286,
-    "threats_buildup": 0.5,
-    "reported_fighting": 0.0714
+    "background": 0.3294,
+    "threats_buildup": 0.2118,
+    "reported_fighting": 0.4588
   },
   "articles": [
     {
-      "id": "a2b10a1e272422a165e7c2f5",
-      "title": "Israeli defense company BIRD receives $60 million contract from NATO member — Jerusalem Post - UA.NEWS",
-      "source": "UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc0dleVl0STNFYXpCWXluUzZGaS1US1Z1Q0pNMWQxejU2d0xHUnpmazNzeGdEUVF5S25SOGEwWTl2R0VkaVZMeVVSM1hVeTBCUGdQRzNvNHZkVTJDazQ4Vnhvc0VOR3hQYXJiQ2IwZ1dqdzByYTJEYUpZT0tjMkx5RzZxQlhjTXpaYm00bWNKOUxZc1pQZ0w0MjJoQUo2bWZGT25mbUhFY0UzZjlOSnhYUUJNLXhKdmM4WThaOEgtYWkzaV91MkE?oc=5",
-      "published_at": "2026-12-24T03:17:07Z",
-      "label": "background"
-    },
-    {
-      "id": "96c663878c3f8b936793f9ae",
-      "title": "BIRD Aerosystems wins $60 million NATO contract for special mission aircraft - The Jerusalem Post",
-      "source": "The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZVVlEYmM3VWhWS05CWXlIRUVLd3hqQTdZN3A5RTBhVjJKVVBER1d0clZtT0lrbVdfWkVDQWk5QXExcW9JUUw1Q0NDaFRtTUNwQ1J1aHM4Y1hmOGNf?oc=5",
-      "published_at": "2026-12-24T02:53:57Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "1a48fab66826e22825189150",
-      "title": "Indonesia Defence Budget 2027: Anggaran Pertahanan Explained - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JWFM3TFVWa2R2QkJfaTVxMWsydDhIcXhfaVdZN0JYNDRTX2pkR3NDdG5HUjZGY180ZEJSTlVWOVhOX0UxTjNadk9pT0c5TmN3Mm1haUgxS2hPcVVyblRmOHQ5NXlDRVJF?oc=5",
-      "published_at": "2026-12-24T00:30:00Z",
-      "label": "background"
-    },
-    {
-      "id": "b9dcd009de1e71a781043e66",
-      "title": "Yandex hid more than 230 military sites in Russia - Прямий",
-      "source": "Прямий",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVp6LWpUZVZRbm1qVnpzc3NOamN3Z2U4d29GUzNsRkJLR1lPNHd4dG95dFdNc2pScERXUzhNUy02dlowR21TV2lTZ2lGdWNhRFpLaHhIYXNnT0FIMEZFUTlTQU5idmtwVTdGcTlvU1JWOWZLUDRWalh3Y1ZOS1NzbHViMGJmOHMxREszLVVTNDBJbWFDdEU3ekZ2bEkzVzc5XzhkXzlYWktkRE5Id19uSlFYdnJUdEZnY3c?oc=5",
-      "published_at": "2026-12-23T21:01:19Z",
-      "label": "background"
-    },
-    {
-      "id": "d1b1c7cb9c2c871140b85657",
-      "title": "Ukraine received another €8.4 billion from the European Union for its defense and is allocating nearly 60% of the funding to drones - Zona Militar",
-      "source": "Zona Militar",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWUJwaEdQZUpFUEMwdkxpZXU3d05XdDBIMUhlTk4wekVMRHR3UGgyckxmR2JId2w3b3IxMjBnRkJsYUF6bjN0T0xBcm1OdUFJTE4xWG8xd25UU3hBajVycnFhbFZlS1BQRWdObWRkZ2p5R2U5OTc1SmZNczQ0VE5FYjA3RC1xYnVSNzJVelpRLUhEWTdNR3NRczdEam1JTzJiQ1A3cTdrTzZFYjZ4NFBiT3VkS1BlUnRlT2pQejI2SDAtcmk1cWxCOExHcGY0LThxVG9rUDdXSGpUSllsS1d6QlB6Q0xTMTR3SlBjX2IydWJqU3pMOWo1LXhKMkVXZDBDeGNSXw?oc=5",
-      "published_at": "2026-12-23T19:05:00Z",
-      "label": "background"
-    },
-    {
-      "id": "4438a955dc5a95d502fc4a04",
-      "title": "Poland builds mobile air defense system - Interfax-Ukraine",
-      "source": "Interfax-Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42VnBCa1JBVEhOaXVnSVA2VUw5YlVQWTRCdFRfa25EVm9aQkdJNktIT3FXTE1acjVlTHZ2Z1lfMkhMcl8wdWtRZHVzUkJRQVZFTW5KcWxaeWQ0QUxqck5Zel9R0gFnQVVfeXFMUHF2dGQ5aWNwSTZhYXFuaC1Tckt1UDZwRXVsbEx5U1FhbWRzQXRvSVlCaFR4NnhlTmdUcWo4ZXVvZWxkRUh3SW9JSlJ1UnRuaWxLbVBUYzhoTS1DT19UMnlvYXJGQU9OYw?oc=5",
-      "published_at": "2026-12-23T17:21:26Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "6bad8209932e265fc010a002",
-      "title": "Bulgarian Defense Firm VTIC Hires Van Scoyoc Associates - Legis1",
-      "source": "Legis1",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfUEVUSHB6UGlzWTQtRXZKcko5VENJYjhDVUYwdUlJa2Z3bzdFVzBKRVNQMF9kYjloNWwzNnRySlBFWUdtRGlCRmVvUWZzdUM1RU83S3dPVl9uOXp1UXVfcUhaN3JjXzhXbVV4RHdvNnJOakZYMkg0?oc=5",
-      "published_at": "2026-12-23T16:55:09Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "9a9bf13e83f9f36d1c1ac813",
-      "title": "Türkiye to Sell Romania Another Warship and Anti-Drone Systems Amid Russian Black Sea Attacks - UNITED24 Media",
-      "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb2lhWEJqTU0yOENwSlIyTmtkczJmb2RrdTg2NDBmdnlzYUxCQ0VmMHJZQ1E5RDdPbXpxOHJTak0xRHVkZWxpWkh6U3NxM0MtbVZ0SC0yUmdlVnNzaS1Sc3NjQVJiUHdUSXhqcVpkT0hVX0F1UVpaeGk0bHQ0cjg0Wk5waG5SZHFMY0wwcGN5OGRLLUdkV0kxb2ZFa2dxalFRXzdaOWdGcVN5bEpWa1RNRFlfN09Id2ZtTUFIT0l4N2RtdndSOW1xVU94UQ?oc=5",
-      "published_at": "2026-12-23T16:22:23Z",
+      "id": "f87520dd41049048918d66db",
+      "title": "#Video_News :-Sudanese drone strikes target Ethiopian military positions in Amhara region’s west Gondar, local official says watch - Facebook",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc1dZMk9DdG1saXk5SjU4RVZWcTNnNWtVSUZCOTNqZ3gtTk80SWtDenhPSTZucFN2S2E1RUhBcXlVTnMxbWNyM0Itck91czhYeVg5c010Wndjb3AxeDh5clFDQmN6UHVmb2JEUnJEa29MMmo1R0xveWZhMi1QTHZqRGxxUThZSk1rVXNZZVZkZ2R0a3puaXlobmhYS1pKNXZHNW41RmY0OG1Ib18yUVN2Ry04b1lraTZYc0ZPMTg0X1VKWGxrY3ZtTF9BOEdtMVM5R1JvZVRhNXNJWUpoLUZv?oc=5",
+      "published_at": "2026-12-24T15:00:04Z",
       "label": "reported_fighting"
     },
     {
-      "id": "185d1bd4e67d8823c6df9e21",
-      "title": "Africa once adopted Europe’s practices into its military, but that could change as China aggressively imprints its influence across Africa's defense systems - Business Insider Africa",
-      "source": "Business Insider Africa",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSWtVTG4yakdkeXgxR01TWW9Jb0ltYnRDcXNGYXUwNWtKUHZWYUNRWFVHaXVFZFhyaDlMXzhGYTJZbk5iTjZQRERTb2w0WHFtR084alRBMnA0dE9oN3V5cHFtZWwyM1YzWkRqMmI4bTBCd0lnTTAyWTV4QTFuRGZwdkZNdXdBZTRlYnpBQU5iME5oZnQ4UEhYZ0M2MWFLaFBHYjk2MnN6M0JQMFd1eDB2WEFYWXJBb0h6b1RNeGd2UWNRNU1JRnFHTHNsQkltWmM1emR3?oc=5",
-      "published_at": "2026-12-23T14:30:02Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "7b532c251936417feb31de66",
-      "title": "Russia Targets Kyiv With Around 30 Ballistic Missiles as Ukraine Faces Patriot Interceptor Shortage - UNITED24 Media",
-      "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZTZlWHExazZBZGpIN3JwRXVURkN4TDJSQVNQTlVidjI2eUplcHpPMTh6dDhMZjhtb3J4NjduR000cDZqWTJabVZzNkdTamJKNUw0RFpVZVlVQUp5dmRUeTlXanhlSEdhRUpWZ1RLQWJkQW9tUC1xeVZKZWx1WFRoeWlFa2ExVFZ5VGhnWkZEeWdUeEVwdS1NdXQ5M2ZqRV96bTFHWGd6LUNyUjhuZDcxaHQ0eGZ2R2FBNXJQTjg3c0VCQVFJVE1TcVZ4anNKamNvUTJNU2Fob1BXU2s4LThR?oc=5",
-      "published_at": "2026-12-23T14:10:05Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "dc11a2a55b2d3c022636d1f0",
-      "title": "Turkish Officials On Trump Announcement On F-35 Fighters - MEMRI | Middle East Media Research Institute",
-      "source": "MEMRI | Middle East Media Research Institute",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQalRrX2hUdDZBQXctUGRaakRRUzg3YWdyWUJQSVRHeFZoMVZIMng0UEFndzJITTNIZWxtZjFoT2djQmxQUEhGSjdnald2OUZCRmZEcTdXRjhqRE52NXNJZVdBVmF4NV9LQkp5NHg0N1hIZ2xCMDl4ZGdqT2wxM3R3RldWVjNITExPbkhfU252Rl9yejNibGZjR3JEeS1JbEJGQ0VaemViUk5YRFEyM1JVNkZ5U2hTTE5BeTUw?oc=5",
-      "published_at": "2026-12-23T13:51:58Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "079bd39c972ac4dd49f48aa3",
-      "title": "Ondas wins $60M NATO member contract for airborne defense systems - StreetInsider",
-      "source": "StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOWdCc1hYRlNBOEVSbnBNcjlwdUNYeF9qMzJNN0s2YUE4eGpNNnFMSW9XMUZNaEhYcUkxYzFJTXA5T0dodGN4TVNISUY5WXFkTHhUQVJMOEdDOER2bmJRUG5pVkh2dTZLSHdvb3BpaWhJOFNJcE50b2hsa0dSV21mdDNVYjFmWlpvWVI4LVRudXQyNjNBQWxzV2pXS2k3NFlNanIwbmRxU3MwR3FLZ2YtWkdncVlIeF9rMEhlOGRvMHpYRlNQ?oc=5",
-      "published_at": "2026-12-23T13:33:12Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "23f6612ba8b1ff32b1d54640",
-      "title": "Cyber incidents linked to Microsoft vulnerability hit Lithuanian defense servers - Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUldpUkJHd2xwbTQ3SXdDOVRNZUZTalczUVFvcUplbC1qQW1mQUQzbkFyVXFRQzVmZ1cxOFA0cVFhQThMR3I4OXB2MGF3QTE2dUUwUVdhWl9UeVhQZjhQTGJKMTVWZlFhQ2xMb21pYVJiQU9Sb19XWHNWSV9BSUJKZ1AxcTU3a0RqYWhQcjNKWEF4Vnkwc2hORko0Wm9UZjFNNk1qNUIyNnI5VWtON2ktQURlaTg5Qms?oc=5",
-      "published_at": "2026-12-23T13:25:46Z",
+      "id": "e4547fc1b0965eb27ce1dc0d",
+      "title": "Russia Strikes Kramatorsk, Zaporizhzhia During Christmas Ceasefire, Accuses Ukraine of Violating the Truce - Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyQVZlX2ZnYWdGdDNsU2ZvUk5zQks1WWlla2h2SDVpbC0xeVZGMWRFVDQxNk1LSDYzT3JrRXBDRENuYWZnTk1PZmduWQ?oc=5",
+      "published_at": "2026-12-24T15:00:00Z",
       "label": "background"
     },
     {
-      "id": "488533e9815c3ab3321e8ed8",
-      "title": "Denmark Orders Additional SAMP/T NG Air Defense Systems and Aster Missiles from Eurosam - Overt Defense -",
-      "source": "Overt Defense -",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcXlwaG5EOU1hZXhnVEtkQldGS2pGOGNmVFJ2WjNKMVNoM3RuYmhabkZZT0Utd1pveEZmR0FERWYtSEdoQm43RG91by04c21EbFdjSnNSM0dwY1Q0U05VM1hjUTFIbGdCZjlNOGhmVlhvblJ1UFVvU2k4YXZMVnpFVmpQSUdXajNwNm1fMUFLdGFOMU1feFExTzlVU01rMy1uLXRrUVc3aGNsYkVMTDZ0TnRhYWQxQ3dsaG0zN0Y5TVJjbFB0SFVn?oc=5",
-      "published_at": "2026-12-23T13:00:35Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "1e84cbcf9297a1307b2f6f90",
-      "title": "Turkey to Sell Warship, Drone Defenses to NATO Ally Romania - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclphU2RGcHdURWxhYzdGSW1zNWV4UlhaV1B4b0lpWTlNa1REc2Z4SmU1TGdEWFRJbUZpSWhsdjZvVzZrcnlidUxVakd5UWRZTnlZbVBnTnY2YThGejQteFJNTnVheHlCSWEzckdKa0RTVUJXY3oyd0pJeEJhLVRFcDBBZmMyVmc0R2dtX1JnN2hTWDY2V3hFQU1vQXFDeGNuQTNzQ20zZHU2TG5Cemc?oc=5",
-      "published_at": "2026-12-23T12:47:34Z",
+      "id": "76a9b514503a9c9e73ce631a",
+      "title": "3 Aerospace-Defense Stocks Capitalizing on Growing Defense Spending - The Globe and Mail",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPendMTzVhVnJabE1aOXlaandSS2JIZzFKU1dqNHpaX1A1OElWVUEtSkg3NFdUdVBGNThKMUNycVN5MjFodkhTME1OaHRQY2ZhWW5MSHBBTU9YOTRQYWVoQ0NRM19yMnFGSFZteUVlVGNYVlcySDVnWHNGVjBUM0lZYzRzR191ZlBkWUZvWXdQQ04yZUpwUS1sNVc2QWpPeFdPSGhybkNVbDFRVlYtZlRJRE1qQVd1TUt5MlByTnA3Z0EyZUF1VmtiUzRpUVp0b1NFLThpQkJVdGFjc00wTHlicmtOeHg?oc=5",
+      "published_at": "2026-12-24T14:15:03Z",
       "label": "background"
     },
     {
-      "id": "ad2d6dfb36968ed4c36b338f",
-      "title": "Ishchenko: West Seeks to Draw Russia into Another Conflict to Undermine Its Economy - Военное дело",
-      "source": "Военное дело",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVWpqZnV2VVNaNFhzNkk3N2FSRW1QaU9MSW9RUkFtcFRMSC1WaDJyMWVJREFnZUJyNjFSY1pRTzE4bjc0ZXRJejZWUGgxcGtPV2FMSEIwdlpPMHJQcHNGRHVSaDNBWmZ0ZDI2Uld5VUNtS29hY1hRY3g4SWZ4aXZnbzVNOHlhNUtJS3RObXhYemkyUjRIZHlLOHpKazJfRVRNbmdvY3phc01TZkM3eXRhTU5SbHptYW04QjRqVG84M2U?oc=5",
-      "published_at": "2026-12-23T12:40:03Z",
+      "id": "b2baf7da7dd1dd500d4cd123",
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire - Boston Herald",
+      "source": "Boston Herald",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS2UtSEViZVEyM19DUUFXMlQzc1g4U29mNUltNGd6Nmp0bXlJRmFvWnZOSW05M2p6MmlIVUh4eV9HdDREWFJNdXBMOXJaVWNWajJFeG1zMlN2eV8yQjZROTU5dFNWM0JTY1paWmNmUE9wSHl6cDNDOTVLbU5QUGMtWA?oc=5",
+      "published_at": "2026-12-24T14:13:19Z",
       "label": "threats_buildup"
     },
     {
-      "id": "4bf15453cf5045ff7510bd80",
-      "title": "Rep. Jonathan Jackson urges President Trump not to enter military conflict with Cuba - CBS News",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2pFYWFvNXV5LXEtR2xpRHRXaDVsekZvaU0zbjhXSEdKVlZGNFVvOVZqZmlyVmlUbjV1aXI2Mk9HRGtBcWdfYXRzRERBM3BBOVFNaTR2OG9HME5MU0tQUURjRXc2aWk4YjNPUHQyTktqRklkR2hvSHA4YTk0QWRZTDVXME9sS1pxVkZPaF9lWkRZUnpFd3lBRGdPbG92MW5yUVFublFSclZSQQ?oc=5",
-      "published_at": "2026-12-23T12:33:00Z",
-      "label": "background"
-    },
-    {
-      "id": "e53b0084df8df02d4827a6f4",
-      "title": "Bandarban rally calls for end to armed conflict; organizers allege attack - bdglobaltimes.com",
-      "source": "bdglobaltimes.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORG00UC0xTmNBVk5hSVM1a0RVSzc2eFZJdE9BZ2Z6ZjNOSTFvZGlDSEhTdzNjMkpKd215UEhPU2VrWHRfc2dOZF84OWkyMFJxS3Ewc3lCMXN1OE5sTjVfdVNLUnphdlB3Vks5Mm42dHFYYk5YUFloMm5fcHFCZ2E1WElvSkJOZW9uNXdMVUpRdHJMeFhjOG9GUUlEVQ?oc=5",
-      "published_at": "2026-12-23T12:28:03Z",
-      "label": "background"
-    },
-    {
-      "id": "a4075e4b411a7cdeead39825",
-      "title": "Poland to Purchase 46 Sajna Radar Stations - News.by",
-      "source": "News.by",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qcEFiUHRFMVJQSjRadXpMY28xRDBodm85ZjFXdVhCd2RsM1JxeW1qbmJ4RjBuTDNSQTc4d3FiWGlXaG9PVzhkS2x0b2prd2prZmFSb0hCTUdqZnhocTR4LWYzNC1JWkFaZTkwQlVuVWplZG45bkRpZjY2dlFJVDA?oc=5",
-      "published_at": "2026-12-23T12:23:11Z",
-      "label": "background"
-    },
-    {
-      "id": "6a75ffac5f892ea657997485",
-      "title": "Boeing (BA) Defense Division vs. Commercial Aviation: Revenue Breakdown - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYndLVW0yN2EyNWsxVG1EbjhTUC11WGlPMHdldHY1SmtVVWVuaXBpRmRZZkJzLVJnZnN2TGRkT1B3UmtuNHhFUmRZNXQ0dU1oNUhWRUFVMDVKSEN3Q29DZXQ1TmVUTUNPNXZhYndTZV9oV2FIRzlFN3VpMmJKTllKWVFR?oc=5",
-      "published_at": "2026-12-23T11:22:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "2c878c10bbaabee05056e278",
-      "title": "Politics Of An Inherited War: Women, Generations And The Persistence Of Conflict In Balochistan - The Friday Times",
-      "source": "The Friday Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS2N3UGQyTXBWNTdDR25oclVjOHhvMzNBUU12dlltZWRJNzNYN0lKbWJjVWR0SzB0bXVKaHlUcElMYkEySkpyNTFRb1lkXzlaazE4bWtKdkVVMmhkNl9oNFZOcHVwN1pOM0dRYmlQZnRSbzZTejNEVEw3emZyUVRBVnNFMlVTdlYtanJWdld2NElOWXBFUGxYWHhTdXZKZDJ2ejZwTmJ6cDZibGVZY2tGU2hkcmFMdw?oc=5",
-      "published_at": "2026-12-23T11:08:06Z",
-      "label": "background"
-    },
-    {
-      "id": "ae99bd28da66db05ff8235d5",
-      "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume - Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmpqbXhtczd2dFk1MUNEOXJ6RGpPN25XSDB6MC1JM3dxYjZGaFJCZDZvbFEtbkNyR3JPZW5oYy1ISEp6TkFwX1NQQmpkazlJYW1RdURNS3h4cktRVGh2clBQVEFfVldOZUQtVDFsODBnaFA4dk9zelVOMDllX2pheHVPYXhORHVSZXc4bFNmUDJsVE9Ud2tlTUNqQVdKVF9PYzNBbk9paTFEU19fZjZpa3FVVnVic2FjWXlDWnFXTGpwV0VT?oc=5",
-      "published_at": "2026-12-23T10:50:36Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "f30ce199ac151a851dc4b950",
-      "title": "Ukraine Receives Final $8.9B EU Defense Loan for 2026 - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fQUNoQ3NWTTZ0UHpiSGNRVHRFSGhoUEhIZVN6MW9aem0zQjhpTGRBbno3ZlRNRFRBWmxuVjh3b3Fkc0daQjg5dHN3anVEQzRhaDgydEFEQkxxOE9HM2oxNHp2T2V6Vzh2UTVFMXd6Y0l0bUtPWkhFZTU0WTYxZw?oc=5",
-      "published_at": "2026-12-23T09:46:16Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "8796bfa9b24a4552bdaa1819",
-      "title": "Swiss Army Orders Rheinmetall’s Skyranger 35 Air Defense System - Defense Mirror",
+      "id": "c124eed324e5c962c4d3784e",
+      "title": "U.S. Army Awards Raytheon $692.4M Contract for Egypt’s NASAMS Air Defense Systems - Defense Mirror",
       "source": "Defense Mirror",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUk1SOEs5bFJEY1VDNnF5NUJCMU5IMEpDYlEwWXl4REs3cFNkVVV4R3dkdTF0WXZCb1NOR0dIV0lRdTVXa0VxZ1RtLXpGZ2FKbHhRRDJiTWwwZHloYmplUXJCUEZvV09LamNGOXZoS3pvekNlVC1RQXJjTTNoRHNjYjhxN1ZfUzgzdURwZnhiQ1ZBWk5OSHhaeS01bExieHpoclI0NA?oc=5",
-      "published_at": "2026-12-23T09:14:35Z",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUzJIcDB0VWxjNkY5aEVpdUlmcFRxbmROYTlzVUlGZkVSWVh5aFVNejFtTzY5YVJ3b2JCZkdJNnJYbGt5b1o3eU1zSTlXM0M2eWQ2bWZxeHBVZVNUczQ4aGNTWmFmTlFYRmN5aHlXNVpPZFBhOXVZbWlrckhueE50VFFaTTJiNmFXQ2RDR1B3d0N2ODIycDNMYU9aT3BTUTE4aHhzcWRSVUJ1RDhtbDBKSDZjNGlMcHd3RjNFVA?oc=5",
+      "published_at": "2026-12-24T14:11:01Z",
       "label": "threats_buildup"
     },
     {
-      "id": "dc1108a507fa72872d82a832",
-      "title": "Gold fever ignites armed conflict in the African desert - Laodong.vn",
-      "source": "Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLTY1N3k0UDRYeWRYMldrZlFwaWU4bkpTbDhhdmRhYWF1T0E1REh1cHFxNkFCeUNUcU9Lbm1VZ3NwaE1JN3dqaFF4bWVDU0JnX3V4bVdpdmw3ZVZVeEI1V0dPWm9XcWZkX3lNNjF6a010RkNXeXF2RllFdEI5UF9QT0RnU1FySElJMGFQNHFnVU8tM0szMGtLR2NkNFBQTk0tUHVDeEV1RmFQZw?oc=5",
-      "published_at": "2026-12-23T08:57:42Z",
+      "id": "7bd1da96d82f306e393ca54d",
+      "title": "Türkiye Begins S-400 Transfer Process, Eyes F-35 Return and Ship Deal - ClashReport",
+      "source": "ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdzhJUEVsbWRaOURuV3k5SjVDbkZKZWFLWlB1VEJDYlVZLWxJTlFVZndveUZWLXVUcFNUVklLeEdtbXJRS2Rmb2luN3B6S2libjBYcGJEYWRrQWY2cXB5SWJOeTViaU01Wm0yalJkOVljYXpDUWxWU0doWTNSWnVydlJ6R2owU1hKUEhxNHdTNjlCRkJYYTFQREVEQkZtam5GR0t4NFRMYld3Zl9Rd2FueFA0LXBualJYNmRMVkV2ekRoRThURW1CSA?oc=5",
+      "published_at": "2026-12-24T14:05:00Z",
       "label": "background"
     },
     {
-      "id": "4b56a81fc7522ca4421a08d2",
-      "title": "What Does Otokar Produce? Defense Vehicles Guide - Envanter Medya",
-      "source": "Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QWlk4cExzUmdNUU5FTTFPMmlqS3pzU1FJS1Q2Umo3U1RMbEtldkxyZDd3QWYyZlJ1ZXlTMHZJb0trdlpRT0gtdTVKNzFlb1FhMVJ2U05NSEhBbVlBemtHOTExbHY?oc=5",
-      "published_at": "2026-12-23T08:10:00Z",
-      "label": "background"
-    },
-    {
-      "id": "dc5a7a7a9bf4cbd6cb7a1d9e",
-      "title": "BAE Systems to trial Fortaegis hardware-rooted security on defense platforms - Military Aerospace",
-      "source": "Military Aerospace",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVmViTEZLakl0OGljT205NjY0QTNwYjVCa00wV1F4b2dvMWNLamdmQ1VqUjlSdW9nclNCSVBmYjVzRGJEMUhQQi1iVDhxdVdaQTVMZHdwenQwZGVzdVZ2YWtYejJyV3ZqUk9TUXU2Vk5rNTE2dlFOSkdUS0lzNVNGUkRnU01tNHZjdm1WU2J4Um81Z0I0YW5FeUh5dUlUVlpIMGhqWDNDRTVWTm5vYmFjMnZPZWpGUk4yTkhRUEl1U3pXSEdNY2tzbEwyWF8?oc=5",
-      "published_at": "2026-12-23T08:06:38Z",
+      "id": "f8fa15457bd343f7640d0151",
+      "title": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire - The Detroit News",
+      "source": "The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVVBoc001Mm1IaF9nQjE2QnBpVTNvQ3lHUU5nRzVtS0RMbUJkMGRDRWQ4TFNBbWR5eDNVd3F4Q0NlLVdaLWFReWd2S0FWdng4LS0ydE1qYkhpQmVud01ncDVOeWM1RTBjaFN0ZmRZWlpTWnNSZkg2cWc3QnhrbTlWT0RRVENPSVplQXFFczRtUF9xNEoyc1BqVmJzdFVJYXNCekcxT2Q4TnhuV0ZrVWxPelotVl9SeWRSSnpPTnJIRWlwdXNpcjlWYTB2TlFucEdqV2xRNWt1cGhNTmd0QlE?oc=5",
+      "published_at": "2026-12-24T14:04:00Z",
       "label": "threats_buildup"
     },
     {
-      "id": "4d7cb70f1421bcb9f1d853df",
-      "title": "Daily Update: Russia Loses 1,899 Troops, 41 Artillery Systems and 1,696 Drones in One Day - UNITED24 Media",
-      "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeGw3UU03X0ZwdktUUWZFcnJjVE41RjRWYzBCdWp0b1BaVlhmcXUwNUd6LVBaMjJkVmtwTUo3S0RLREE5LUxCaE5aM3otWmJjVjI1OXA3Tk5SaDZIYnZTcnFoQk8tX2Zra045alg5ZEU1SDNIZjFUazc2dm9YMldGVzU0elR2R2U3OHhPemtPdVJrOXdjZGdNVUdISEJZYmZ5Tl8zQXZCTFNfTUZCZlhxUks5S2dDWUF4dUY5YWFZOTZfLUk2OEZ2em1qNFA?oc=5",
-      "published_at": "2026-12-23T08:06:25Z",
+      "id": "64e93a0097090348d554b763",
+      "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmJRR1FicFRaZU5KNUR1eV92UGRHNnNZX1A4Qjgtc2FrLTIzRXRaanV2Q29NMEYtOFoxaWRYVmlTcmdoR0pUdHRUNTExUGV5T3p1YkRNNUF1clBFQkhaSjhBZjExcWJBeHhnN2NzdUFsbnEyNHBZTFRfMEFUd1ZmamtFdmhVVThSbGVZVXg1Y2MyWEEtblFZNm42dmZJT0YxaDRPc3d3N3pfYkE4M01kXzY0RWNyZTlYYlHSAb8BQVVfeXFMTi1Rd2l6SEJnOFFwR2VpVkdpR1ZQc01JbVBGOVNjNk9Ca2IwRkZ1QU03eGhfdTcyTV9EbF9fRWxEbTBTNWJ1ZUkyOXo0SUg4cEpkdWlDOXFhVmFMeDV2ak5aemxLeDE0M19Dd1dYZkUxaVJSY1V2RmFJVnBOb0RVVW5OeHpHYWE5eWQ1QWtwSDFSb2FQVU04NDlhVC1DX2RXcEdzMFdFOGE0cU8yd0VlVEpYd2FER0VheHc5YjBhNFk?oc=5",
+      "published_at": "2026-12-24T14:01:49Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "b53a3738acbdc2eb4c9bd5d8",
+      "title": "Russia breaks Trump-brokered Christmas cease-fire, Zelensky says: ‘People have been killed’ - New York Post",
+      "source": "New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZFRvQ2J3TjI2dWt2RWc4QS1tWDd5QjVEY0tBU3ZOYU5KejdLcHZHeEQ4akpxeE13Nk5sUDVYSmEzREtvYkFwN2dQb0M2WFlldmJtSUgxTmh0cmdNWmVJRVZJeFY2ZTNSaGRrem1ULTNsYUZCMDJLakZfcGZtVk90YjBOZExfeHpQdENSTnV0cHJGdzdaX1BBV2lSaXA0MlE2S2hjV2RzNjllNUxfbW1feFpSTE5QVHRHTzduUE1NeF9vaVFzdnU4SQ?oc=5",
+      "published_at": "2026-12-24T13:58:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "6056d6ab57fdcc6a385fc020",
+      "title": "Drone attack kills 12 in Sudan’s Darfur: medical source - Arab News",
+      "source": "Arab News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQnZSaHo1UHpsUjF0Qy1GNW90azk0X0ZhM1g4V3hsYmFvY1k3ajVLTXpYTm0zV1BvZGd1TVJIZ1pwOUNmdEJ5eUtRaVFrLWZIU051U1BtWFJyY19GeGJyb1lvanJhbjRxb1NPczBfcHh2TVBQY2ZWeDRaak84cG5IcVhQd21mWm5zRVk2bDUxZHBSMURzYzhad2ZNcjNsT1k?oc=5",
+      "published_at": "2026-12-24T13:49:31Z",
       "label": "reported_fighting"
+    },
+    {
+      "id": "df8dc0f65790d233228ed1be",
+      "title": "Estonia Receives all 36 South Korean K9 Self-Propelled Howitzers - Defense Mirror",
+      "source": "Defense Mirror",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2l2cmhKMklmOXhZWWFSZGF1MzRRNmZwVTFWUE40bl9sNlJlenhHeTZ6ZkhnZUo1ejJDdldDMHY2M2NSY0pocE5HbF81a0xBcFR2VllfMkM4OTZicWNXUFkyNkljaVR6Y1lEMWNJb0Y4dUY1SW5JVHJlR0g1YlFXYUdkamNhbHBkRGw1eWctZUhOVWQ0NkthVDhXVXZlRTVEeTRj?oc=5",
+      "published_at": "2026-12-24T13:46:03Z",
+      "label": "background"
+    },
+    {
+      "id": "c8d11431e0124042c99ce6af",
+      "title": "A US-brokered Christmas truce begins between Russia and Ukraine - The Press Democrat",
+      "source": "The Press Democrat",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaDd0SjhpZ2NXUm9aT0JUdU5rUVptTDE0ckY2Q3FhSjN0R0ltOG1ZZEtyMVdnMUg5eU5wUjhQM0J0WHFwRHRFQ2RzWjVqZWhPVEtDeS0tSXgzN1Z6U0FUN2xsQ0hmUTNYbjlZZ0dzZnRtclpyT0RQZDJqNnRwc2ZUTV9n?oc=5",
+      "published_at": "2026-12-24T13:29:17Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "e9f1bd461768e129ce5be077",
+      "title": "Russia and Ukraine begin Christmas ceasefire after deadly wave of Russian strikes - National News Desk",
+      "source": "National News Desk",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNMFByUXdkbURiVVJ3aXBDQ1p2Q2YtRWRITGtfQklTdmtvVVBjNHRaUTVmcmVIWkZMWFh2QUYwVThMT094Y3NjZXFxQXV5cFlrMldqcXVpdXYwQkVqaTd4UGlXU3NnUW8wVWJqOW12NDQycTlSWEg5b0Q0VWpWMC15eXphZjk4TUdYemp2ekNHUVNWYnk0NWFpcllGZnRubkZqb0pmY0ZMSGtaaEpKdUFDOWJYd2IwTGhMSEJfS0FvZHRjQ2tMQXUtR00zQXYwVUFrekZMMGtvczgxeVZZY1UweUo5b2hNRG50T3Z3UGItNUo5MHJuWk12X2JnRXE0MTlnOUZIMGZmbjZnam8ydWdtS1Ftbmw1YUh3NzJxVnhn?oc=5",
+      "published_at": "2026-12-24T13:22:36Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "7032a0982f7332a63cb46f5f",
+      "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20 - CBC",
+      "source": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NU2hPX3R4cUFOY2Ewa1lnUk14Y0NnSUpCTzdzWVU4a3o3dTd0YUNJVWRmZ1Z6bC1INjc4dENKWkN5U3l0dDg4NEtqamtBZldESDZ1VERHSXVqYk1mOG5ia3JISzVaS1k1WDJfRWJ4UVJkclN5OXhGQVBB?oc=5",
+      "published_at": "2026-12-24T13:03:56Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "196ac32beec0f176a56f262e",
+      "title": "Ukrainian drone strikes kill two, injure six in Russia’s Rostov and Bryansk regions, governors say - Goa Chronicle",
+      "source": "Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1ZFanNHalJkbnhsakVPN3pMNzczdmZnZlJEREREN3NWZXREcVVvXzY1ZUJLTFRqbFVWdFZsSkxJcy1iTGpjRHVDWFlTMV9aa2FvSGRwc1JDci1iM1QtTk53YVhJeU9kX0lZNGhReXc4dFkybHNfbkRiZU1BbFduRGNzQTZjTTBzZmJwV281amw1QXg3NUgySkJlMXVUV2hONV9leUhONHV4ajM1LTVMaFk0NHJfc05oTHhZMkh3?oc=5",
+      "published_at": "2026-12-24T12:51:01Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "ccdd98877b72861a2dc34302",
+      "title": "Le Pen condemns Russian drone strike on ICRC office in Kyiv - Interfax-Ukraine",
+      "source": "Interfax-Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sZkx1Q1pNQ0FSeVJYNmtMYkJDTi1rN0FDLXZ4VS0xWlpNMVZGLTAwSE1FdGF0YXJBWnplNGNyNWVlYXl5MGZkU3NPNlBWNE1iMnBhUjFmUXJ2VVlMdkpzVlBR0gFnQVVfeXFMT1lzZUxobmVaS1dXZ1Eya29SYVdHUU5JVGFneUlBTnRWVTl0RGY1WUZLeFZETVd3dmtDWjdmRWFDT3dEMldjWHA4QXRFZjUybVVKNHRyS3pubzRQU09RRHk1LTVVYmp3UQ?oc=5",
+      "published_at": "2026-12-24T12:49:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "569017bee4e55f8731d3921f",
+      "title": "Switzerland Buys Skyranger and IRIS-T SLM Air Defense Systems - Israel Defense",
+      "source": "Israel Defense",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHMmlNTUNQaXBSYTluS090NHVyMVVzWTM3QkpsZ2FwVnBCTFhlTm8wQTFCRm1XZXo2b1pfRkJwcDNKZG5NR2t0WU1FT3lCSFBYcUdlVzRTdnQ?oc=5",
+      "published_at": "2026-12-24T12:31:10Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "096e9d74b40b6659fde3f6e7",
+      "title": "SpaceX claims Ukraine can’t use its systems for drone warfare in first ‘throttling’ explanation - New York Post",
+      "source": "New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdzFvbmd2Wjg1bFc1bUZXNDRSMklmbnBaRlVsaWxqRFIwYU45MDdmczFmcWZQd21jVm85ODZSTk1FUFJkY2RoLV9DallFbUFCMFdFQ2xwUG9ENlpBM094X051RGwyMkNzQ0pnaDBCdk5hdnBuZEk2d25yUlkxd0dWWW1BRGVJREhvRDFEeTJxWXNvR1dPQl9BeHZ6aHk0RXIyMUtsWHFuc3dkOUZQYVc5VDJuRFJESUhPZk8zUzVxTTBJU2g2TTBVTXVqYw?oc=5",
+      "published_at": "2026-12-24T12:24:29Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "bb2a2305859ad6ce473aa89e",
+      "title": "Türkiye Begins Process To Relinquish Ownership Of Russian S-400 Systems: 16 outlets compared - NewsCord",
+      "source": "NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaGw4R1hqZ3pRcUcya3RvbVpkUU1ON2hpOXY5N21nWG54WVZqSm01ckRyaVN0VExpMVFrUldadk44Mm5zS0Zub28xNEdxcVgxTksyNnQ1bzZMS1NkMHFtdUZsNUFGcUdTQVFWQWZyMTdaZ01DRGM4anRhZllTb2pFUUtldzJQS1ZWaHJEUHAzalIxay1iWm9xYzJTazR6V29hcmNhX1luSG05a2lXbWdLaEpCajVtQ1lzZXg3dnc4akdXUENrU2ZDdUlxTG9IVlNtdWMxdHhGTzcyWlN3?oc=5",
+      "published_at": "2026-12-24T12:20:50Z",
+      "label": "background"
+    },
+    {
+      "id": "2a89a36369e7b24e5e60ae97",
+      "title": "Turkish defense firm GES Engineering prepares to take domestic engineering solutions to global markets by 2027 - ssbulten.com.tr",
+      "source": "ssbulten.com.tr",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPM3NGWDVvS2YxUm0yM3pnOGtkZy1SVnFGSEt5VV94Vm5Xemdkb2p4QTUta05RNXdRNDVVMF85UmlsamQ3UTF5QnROd1ZiY0ZmUTNRc29qcnRjem1HUDQxd1BUVVdBSTZyTnFUZlBCeFBndTZxV1pNVm81eW03d2tXUTVTeFM0LVRVSUhvNE43VlEweG5tMUdxbF9UX0R5NkczR192OFhXNldETXVIek81RGh0QmZOaVFMSldveUVmOE1EYmtrdEwzTTAtc1ZjR1dsRERreWxiR1lPYVRHVmFEZTEySG9XZy01UTNkdUFn?oc=5",
+      "published_at": "2026-12-24T12:10:57Z",
+      "label": "background"
+    },
+    {
+      "id": "407d91b71cd2437698e72707",
+      "title": "Turkey Moves to Give Up S-400s in Bid for F-35s - Kıbrıs Postası",
+      "source": "Kıbrıs Postası",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1hqTUt4NlhRWWQ2YWpjcTdJRHExQ2czS2pEb3NtZkVBdGIxYlNkVUgtWG93TTQyQlhlTVIwcUFNd3BMRjRLLWZSLWhRLVZhbUpUOU1pa2YwaUM4cWVLSktQbGdmcGwzMjlVVm5RZlNwc2NWWnEycTNVYV84NEdFSDdyU28tWFRXazhKUmF5Q19MS2hfLS1yN0N5MGxHRVA5?oc=5",
+      "published_at": "2026-12-24T12:05:00Z",
+      "label": "background"
+    },
+    {
+      "id": "45560b9f1ee2d12bee3c7aaa",
+      "title": "Russian drone damages building with Canadian ambassador's residence in Kyiv. Summoned in Ottawa, Russia's envoy claims its army never targets diplomatic sites - Euromaidan Press",
+      "source": "Euromaidan Press",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVThjQ2JRdlZpb2hndHM2ZEtUNFZhV0ZlYVVCeS1TLURLNDRGVy1FTi1SeXliMTFsOElJUEFwWHZHbVltdmk0c1JJTmtmV04ySDlsZTMwaWNCQjdGVF9PWUlES1VlYnpOeVJTaUJ4S29UYUxnMzdpTFMyMHBHenhXcEpRSXFaekd3WUYyU3dKMVdiM0xRdU55cEhTeC0td1pKbVF5MzJRcFBtam9WV09RV05kU0JwV1lGOEhiRENOSVd5U0h6U3E5ZDVmUTI3dUxMVnVUZ0RjMk1GT204VkVwQjBPTGdMbmNDNWc?oc=5",
+      "published_at": "2026-12-24T12:02:06Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "dbe095209cc3dddf229d34e7",
+      "title": "Russia May Have Struck Zaporizhzhia and Kramatorsk on First Day of Christmas Ceasefire - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDJ0ODVLR0pReGZybTluNVR6WWlkVFA4czRKcmZ4Z21CWWxTM1ZqdEhzVzB4Mi05RHh0Wk5SUG1TWmpqXzlUbzE4MkxDNjZFTF9yZzR6c0tqajJmYjlDY3ZkOTNkaUlIa2pJWG02RWVzekFkZG1EbVdWSDZBODFPeFZOWDF2dGg3NF9DSmdiZkdsNU9uclBjc0cwSWdua2VTZUdhY05hZXN1amg3dzEwbFhoZGdscklwcnk4d2hpY3dlUWhjc2lBU2JuWUdfdw?oc=5",
+      "published_at": "2026-12-24T12:01:22Z",
+      "label": "background"
+    },
+    {
+      "id": "257ab580db6ae26d9f327d5d",
+      "title": "Russia has withdrawn nearly all of its ground forces from the Kaliningrad Oblast: what is known about the situation in the enclave - www.unian.info",
+      "source": "www.unian.info",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRjZpaVhkbmlwWW1vT2dxR0dZaDdmYWJGMHk3Y1FSY21GZzBGT2NUMkVNVGppcHVQWFVQdzFhWVlYMXpZYXRBeTZrZUhDdGpjZU1tS1JlazhVZlNRSHFzTTFIeTJ5T2xNUHptb3YzTDlDMktzaTlJWWtJVHZBaUM0bDV1RndIajBFaGI0U2ZsVDBYVXZiTXpVYU0tZw?oc=5",
+      "published_at": "2026-12-24T11:57:00Z",
+      "label": "background"
+    },
+    {
+      "id": "62e41ec6bf1c329573ba1c2d",
+      "title": "Sudan accuses Ethiopia of cross-border drone strikes firing seven missiles - Egypt Independent",
+      "source": "Egypt Independent",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGJ5dXZQSzd1NXZfT2lKeG9OVWp6M1VNcFBWNjlKTTJiYlA4X3p1UXNKUGh0a0VPRTdnLU1ONHV4UUZUcmZtSWhhUjhwWXNxT3FNcGRKMm85X09pUW1UY2dJOUhIQVJOOWZTRmdKS056T1p6VzZYTDZrRllobml6UjRLLXBsYXRyS2k5X09mWmpsdlk3azE5d3Z6ZFhBZHlLWW44dnBJNFNHT2lB?oc=5",
+      "published_at": "2026-12-24T11:55:52Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "70f6d7305421a12a6ad198a9",
+      "title": "Despite the Christmas Truce, Russia Attacked Zaporizhzhia With Drone. Explosion Was Heard in City - Мілітарний",
+      "source": "Мілітарний",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOTNEZWlZWUhtSmtRVXRUcWZWdVpjMFdFdkY5ZHRxQkhTcUpxWTJvOHJtTjVEYWVXYjU3Y2RuUDJoeS1DRVRXNk1kQVJ1QjVHQ2lMZTJDOGJZdUJkSU9kSm1JY0dIVlNXeWF6VXZiZmpScVZVWUNncjlSRHVSNmJwSWo4Y1hLSWlwR2ZDSnB4WmM2VTZSWERPUTBjY1hkMnc5R3pHRGt4N2F4Wnp3LXR6M19WZjcxSzJjSGxIc1ZONGJRSXYxMHc?oc=5",
+      "published_at": "2026-12-24T11:54:46Z",
+      "label": "background"
+    },
+    {
+      "id": "3fd81161a4a7f3746932126e",
+      "title": "Turkiye begins transfer of Russian S-400 missile systems - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUDE3dzFfTHJYeGlOUC1jSnM0b3BRY09nVnVtTl9mWkhkLUNWaFc2cl81LVBZdEt1OVpTUnJmRGx3V1gtUXQyWm9LaTZSa053bFRpV3R3R2lFMmQ4OUNabDhKbGdsc0Nrd19zOGtMaTBJRnJGaVV3TnRNWk1tNE1DVHcwTTF6QTBheUtQRzhQei1RWGlhTlg1by1yYkpOTGPSAaQBQVVfeXFMTTRxb0JJa1BFT3BPMkQtS3h3Wk9vNThaLWRxUnVaeW5tNzl0bWFqUXhmVkZubWVhMDNQbW1tYjZwRFgzY1RRcldBeVFBT3g4b2dvZW9Jc0NDeUZnRGNUNEtrTlA2T2xZNmlOY09PRVRKMTNoWkcwYWI3Q3BuYm5KME1ER3l1WHZVOHp0S1dEeGdvLXlNVEZaaVNDRkdoV0RsLXNUWjU?oc=5",
+      "published_at": "2026-12-24T11:49:14Z",
+      "label": "background"
+    },
+    {
+      "id": "dd77c4b93c80fe49073fa531",
+      "title": "LIG D&A wins $163 mn contract to develop spy ship systems - KED Global",
+      "source": "KED Global",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40SWh0NEVfQ2hpYkVQMXZwZm1mTDJTZW84dm9WcjROM0NPbG1PWGlHNnhVZERlUHpNRFFGaDZYbEUwcGd3RkJYbExjb0c2ZE9lMUhKdExqUG45b1BGWE5xRExLQTFscFIwd3hGS3dRMkdoZXdObk0w?oc=5",
+      "published_at": "2026-12-24T11:35:22Z",
+      "label": "background"
+    },
+    {
+      "id": "3010c7f420dacff8747376a7",
+      "title": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcjNBS0MwaS02Q1dydHRjNGt2UjE1WDJqLTJSZGtpQ2l0a0RWUXh3RWhEWGd0YXBYYm9TdnFTdGVnRVFtaDI1RXJqN0JiQ2NheWpjaW5iRDhVYlRVV1lzUGU1VFhUSHJhb0thWDhyYU8xZ2Ziall5ci16dEE1eVpmcFAyeVVhX2I2X2lmUng4WkJIRVVFMXZMYmJxV3E5Nk04R21pa3gzdWtRVHg5cDlpYm5YSTdka0ItMTNWTFkxazBNaDdpTVZ0el9ibVl1QXg5anlGWS1IYw?oc=5",
+      "published_at": "2026-12-24T11:33:36Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "b610bd35d118f6dca72aa34f",
+      "title": "Cost-Plus vs. Fixed-Price Defense Contracts: What Investors Need to Know - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM1NOVHpSN1Vqdmg2OXpSd1FCcVlCaXpTVk5pSWg3dExCdnNDMVd1T2tKUmpwUXkxemhRaGZJQUVuU3d2NVk2UnJDWkttMWxoM05yYUFkLUNEQmhiQlEzVjFPR2t2XzdQcHFOQzhCUWtUR3k1Vy1SZEc1cWN2WDdhR1A4NjRQWXkwZnc?oc=5",
+      "published_at": "2026-12-24T11:22:00Z",
+      "label": "background"
     }
   ],
   "test_macro_f1": 0.6219205630970337

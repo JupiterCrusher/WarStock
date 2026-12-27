@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T02:05:42.397877Z",
+  "timestamp": "2026-12-27T09:37:42.387512Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -18,22 +18,118 @@
       "items": 104
     }
   ],
-  "archive_count": 4559,
+  "archive_count": 4579,
   "window_hours": 24,
-  "story_count": 73,
+  "story_count": 55,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 24,
-    "threats_buildup": 15,
-    "reported_fighting": 34
+    "background": 15,
+    "threats_buildup": 10,
+    "reported_fighting": 30
   },
   "class_shares": {
-    "background": 0.3288,
-    "threats_buildup": 0.2055,
-    "reported_fighting": 0.4658
+    "background": 0.2727,
+    "threats_buildup": 0.1818,
+    "reported_fighting": 0.5455
   },
   "articles": [
+    {
+      "id": "952102bd6a5a0d74459a217d",
+      "title": "French media: Türkiye emerges as global power in unmanned aerial vehicles - ssbulten.com.tr",
+      "source": "ssbulten.com.tr",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYWVJWDduU2I4UUF2OFRkVWFkUHZWX09JVEI0X3RJUVhoU1ozckNtMzlxMFZGYjU0MmE2T3FRejFmSkRBZW1NeTRvQmZRcDQ0bFZjeDNKWDIyVnVDN2dpNXZJM0FFSGVLVWNIdm1uNlRBMEZaU2hQcTdhd19hcFctUTZtQUNrMlJCamIzSUxoNFJYVVpMZnBSTGRqbUpJZGRSWmIwOGpleGJBR0dLNk5qa3NyT0F4ZEk?oc=5",
+      "published_at": "2026-12-27T09:31:58Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "f728feced42cee899e0ae477",
+      "title": "NATO’s all air defense sys. used to intercept Iran missiles - Mehr News Agency",
+      "source": "Mehr News Agency",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZi1NWTZITG44YjUzZGl6VDk5dHVOUzZHVzFLX0lTclhOYktvRFVrQW5WMENCRjdpeENSN0ZRaUw3czVHMHEtWGY5emNNME15STZsTlc4QmlZYWFjZDd2YkcyMDVBVXl1M3hlV01XWjRLVG1xUTJVLTlxTmE0SjBSMkxMUDMzQUdaS1llSVI3Q1NYcFQyWjhZTExR?oc=5",
+      "published_at": "2026-12-27T09:20:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "f6639a4220629323915000d6",
+      "title": "Russian drone attacks damage property in four districts of Kyiv region - Ukrinform",
+      "source": "Ukrinform",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT01ZemZBWlFraGxCcmpuangzSGFSRU42TERPQ05WSV9TRWtsMjhmOUVTc04ySDAtUkNrWGp5emREOEEzN253UDF0Q2hEek5VSy0xWkR2Rl8tajNKUVV3LU40MUNPb3paaDVWT1ptVDBkRFNSaVY1QVYyV1hXTzJqQkFITHlpRHJjT0dYRzdJLVo0RklWcVMxYkJzcDQ4dGNpTnZtdkN3N0hzZnVuZGVISFozb2JFVHFyT0ozYdIBwgFBVV95cUxNZTl4RWFpT3NPTC02akdKb3pQRjdYZ2RHb3FCTXlWY2tHdjB2MVlZTW1tZXJCSVRMblAwOVI2Q21GT2lsU19iZUpaeWdwV3VjMXJRVF9teEhtUUJUOUdDMEhMN21zaGQtTEo2MGRULXdCOE1neU1VTTlNWU0zaHdDQTU0aUlYV2xidW1PSjVybENUT1dlTWFfVWh2OW9oT19TVHdEV0dTZ3R2cUdWM1UzejdKZUpySDZlcGNuMmdsanR3UQ?oc=5",
+      "published_at": "2026-12-27T08:59:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "a493f4d80bc18dbbe46f0b79",
+      "title": "‘Christmas Bingo’: Strike Reported on Russian Iskander Missile Parts Facility - Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYRHJXUkhnY1lQcFdNZEhrSkpqYVJfWE5UU1hCaHFZamVxUE9xSTFYMEF3VnVETDRtWlFlSXpxNHRLeHBCWlNwSzRtWQ?oc=5",
+      "published_at": "2026-12-27T08:57:15Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "8be96a18b4b30dddeb8ede51",
+      "title": "From armed conflict to unarmed struggle - Nepali Times",
+      "source": "Nepali Times",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NWG1lQlM5dUttMVN2NE9VZWFrcS1JNGY0TUo4Z21DSk9jVDlaamhucHdIRDE2Q09JN2d0UWN3cE95YWNyeTlCTmtKUmpKT3dsQjdoMnE5THZURTVlb3lqeXRkZjNqQy1xRlhFRFM5alA?oc=5",
+      "published_at": "2026-12-27T07:25:03Z",
+      "label": "background"
+    },
+    {
+      "id": "e07c375fd42de78009496ca3",
+      "title": "Militant drone attack kills cop, injures two laborers in northwest Pakistan— police - Arab News PK",
+      "source": "Arab News PK",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUNtZG1NOFdTS3EtSDVJaGExZWY3d2twWndrM1FjYV9pTUo4SHhoWHF2RlRlamVnY3FYRGV1dVJBd0xNdF9JQjZZdXhVT2ZZWXhqRkhLYzA2Nk1FenJYS1lqSzVuLUNEMlNKeWlRaU5IMFcyVmRBSWpxOS1FWWQxRG5DYnliRlE5clFsVF9SUVRVNWtkVmdXa2s4cmMzUk1zOVQtTjFjUWNJZlpHOGNLenFrcXI0Um9lWEU3eXdJaw?oc=5",
+      "published_at": "2026-12-27T06:29:29Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "37d93f0ca2ecaaf3bceb93ab",
+      "title": "Turkey prepares to take Black Sea maritime security role as truce ends - ssbulten.com.tr",
+      "source": "ssbulten.com.tr",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdG9HTWZOUnREZ3pMVEM4YjNOZTZHeVN0SFB6ZUVaMWdXWFJIUEVqUkw4LVpMYnpvSzhkd2V0UFpRVEd3blFmUGJzd28zN2E4dHI5U2RuQkxDYmpEc2RMZDlhLTFOa0xFMUtaellZaHJqdndKVnZmbFdMUjB2Z2hsSU40bjdhcUhNMTd4ZVA1Z0lOX2FoSm9lSGJoa0ViNDQ2bVhaYkViWE91VThiYjNxZWhHSW4?oc=5",
+      "published_at": "2026-12-27T06:21:44Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "1827213c571d26e6b2b445a1",
+      "title": "Israel leads the laser race, but the field is catching up fast- opinion - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZSV9DNTk2XzlFaVkzYnBzUXhDSWV5QzkzSHQ1NThHM3dvWnRNbnM1d3F1VGhsSlREc1hOaWJuNmo0bFhzRkppY0tJdkRkNklzNHppQ3JQTkVuWjkta2hXSWx5RQ?oc=5",
+      "published_at": "2026-12-27T06:14:28Z",
+      "label": "background"
+    },
+    {
+      "id": "23acecac125c92398a231909",
+      "title": "Middle East Tensions Surge as Iran Blames US for Fatal Iraq Drone Strike — TrendKia - Howl.link",
+      "source": "Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ET19lT0pSRkx5MVhlZkZwWWVRWUpKTkswYjgyTFFoa2xsalRiOUdfXy1CMFZWVFg4bUdv?oc=5",
+      "published_at": "2026-12-27T04:31:20Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "7c1df39f4d81d4325a4783cd",
+      "title": "Fırtına Howitzer: Specs, Range, Operators Explained - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14dlhmTzh3V0QyVEZFdm1XT0pVd0RrUnJnSzFxLWFKSUNXRDJ0VFU2Wjl1cGZ3MDJOV0tieHV2eHZhbGw0WENRQzA2a1lrNDhmaG1UTEtrRkZwbktRM3R1d2stbVM5bnozTDRURW9fc2ZpMWlyU0Y4Ug?oc=5",
+      "published_at": "2026-12-27T02:56:57Z",
+      "label": "background"
+    },
+    {
+      "id": "c221423e1fef6af3c42e4c34",
+      "title": "Pakistan Defence Budget Documents Explained: From Demand to Audit - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGR0azBPdmpvMDBnZk45MWczR3NGOGVHU1JoNTgxVkdaVEIzWm12U1Y2Z0dYVkkxcmZ2enJSUjd3cVdvZHY5SzljR0R6dnZHdlg1S1UySWdOM0lBUk9JR3pzVmVBV0dEWmNsOUlwWHltOXdGTm1WczZyQTNGNjQwWDFn?oc=5",
+      "published_at": "2026-12-27T02:50:00Z",
+      "label": "background"
+    },
+    {
+      "id": "3df90f02a3834b32e32c5b4b",
+      "title": "Ukrainian FP-7 missile reportedly used in strike on Russian electronics manufacturing plant in Bryansk Oblast - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1RDaFhaYUs2SWw4UDZOWUVYLXJTeDlkamFaaWV4T3pyYXIzUHBRMVdBTjFXSy1SekFkRjVqYVEzakRxTE9Xb2pOUU5maVZ3aEtnUlZWV3NoYzVkcTFQRjlWRkhNQndKRndobnk2c1FWY1NlR2ZlYWpuQlRkTldSeDg5Y3QySlIyaXdaTGs2cGJ2NnVzX3dabW5NNUpxTFJTUXBCMjVTNDVnWXl6TjlKX3dHNjRxRVRYclZqeDU4Y0tLRXlNSExR?oc=5",
+      "published_at": "2026-12-27T00:47:08Z",
+      "label": "reported_fighting"
+    },
     {
       "id": "03eea1cfce6f24bc184168fb",
       "title": "Russia reported a massive drone attack on Perm Krai — explosions were heard near a gunpowder plant - Українські Національні Новини (УНН)",
@@ -43,11 +139,11 @@
       "label": "reported_fighting"
     },
     {
-      "id": "13d207208592bc9c6091605a",
-      "title": "Drone Strike Kills Three In Gedaref, Medical Source Says: 37 outlets compared - NewsCord",
-      "source": "NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHpzeWZ4ZktSZDhrZkZpNzJjQUJ1aGRqZ0FxcUZrYTB5cUdvYkxWWTUxX1IxYlltTjBoampWMjJwSjZXRUtxeGZVcTdBalpwR3UtR25kOC1Pd3pvbjBOUng2TVFtdVUybnEtRmVhUDllWkE2S0NFLTN5bFM0OGQzeE9Tbzd3Szg1OWVmSnk5NU9ESkYwWTJpbXNBZUdjSk95Q0UzdUtkRHZpamNhRmc?oc=5",
-      "published_at": "2026-12-26T20:42:11Z",
+      "id": "53d504bc73ebe32d7ae9d81e",
+      "title": "The New York Times. . Russia attacked Ukraine’s capital on Saturday after a Christmas cease-fire ended. The strikes in Kyiv killed one person and injured 13, rescuers said. https://nytimes.visitlink.me/n3Rrku - Facebook",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOREpzS2x1Y1pnRjZ3NG13LTJyWFlQTWg0TFVKRzZkYURXRXVwcUhDdXN4M25PdWwtZ2sxdTRQdnBJSzdxVnp6RG1Edzc5bUVtX2tHMGdSNXFyMXZSbzdZM0N6WFMwMVFCUy1kR3g1TWV3c2dpamlqZ3dyY2tnSlVoVl9XMy1YQ1FnemFaNEhfclVGM01ndmswb0pmYmRNU0JHbUpfX1l6QjctNmxfaHFJM1QtNDN0UQ?oc=5",
+      "published_at": "2026-12-26T20:50:04Z",
       "label": "reported_fighting"
     },
     {
@@ -59,6 +155,14 @@
       "label": "reported_fighting"
     },
     {
+      "id": "de53de2c4506a42edadd5ab7",
+      "title": "Zelensky warns of more Russian attacks after strikes on Kyiv leave large swaths without water, power - Yahoo",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSW0tNmpfQ3RWbDZxNlU5LU1PRk9rYUszbzJCSTdwRVNzYmJzU1NCZEVPS0N3YjFpMU5LSHFBS2xDNnVfazdrUmtkYUtDSDI1dElNYU1aak4tTHZvZF9kVEpidVIyNXhMMFpkQTFkemltQ1dvNkQ1bVRsQTF3eUpNRHlwcmxrR29qamQtZUtCak96WEkxQ3g2Y0U1Zw?oc=5",
+      "published_at": "2026-12-26T20:06:05Z",
+      "label": "reported_fighting"
+    },
+    {
       "id": "52648328c6dcfdc0f1ef472c",
       "title": "Cuba needs change, but not at \"too high\" a cost to its people, Havana journalist says - CBS News",
       "source": "CBS News",
@@ -67,28 +171,12 @@
       "label": "background"
     },
     {
-      "id": "9a8c1a1d0899e1cb61ec883f",
-      "title": "Poland issues air raid alert in Lublin Voivodeship and scrambles air defence amid Russian strikes - UkrMedia News",
-      "source": "UkrMedia News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcTFBLXg1SUJaOWVfR3RnR0k5WkhqakZuWWRzTklOdlNmeU91OVRIZnluVlBTQi1UUmc2d01hWVZDcDBjTnNPc2JBVEJMdDZWREpLUTNiV2FEekpGS0pyaXJJckliWU11R1d3TGl3dlFTVzdjMEl1OGMycFpOV2hydUJJdE5Dd2c?oc=5",
-      "published_at": "2026-12-26T19:12:33Z",
-      "label": "reported_fighting"
-    },
-    {
       "id": "1b39fc209cf35119b9d49762",
       "title": "Alleged Houthi attacks kill 2 in Riyadh, 7 in Yemeni city held by Iran-backed group’s rivals - The Times of Israel",
       "source": "The Times of Israel",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9UY0doaHl3NnB4OGhBUE5tUGJJb3AwUUp4YXVmU01weVpZRjJsQm9NQmlZWTdiLWx0NlVGOVJ5QVFMQ3d4STdYWnYxNFp2cGtyN0FqakF0ZGtyZ194Y3hGSGZmUnRhWWJRcWoxU1BrQUdwOGNrVWFOTm9qdWpXWndXbjRBYlNHU05EZXBPMi13VDNWMzE1ektZd3RxbDIxUUlHZHFTWE45VkJvNmxPaGRRdVZlbDZRWEh3ekp30gHDAUFVX3lxTFBsOVJXRzFxU3RBUHlMcDI5N1FNZFdBQU9oRlVXNTVKM2R1SmlreldYMW4yQlRpeERpYk1GZHJORFRsaHRBd0NlTXZFdVFXZUluNWstMHVkaXl2S3RqT25LTUpsVnhzZUswaGkxODhtNk9xMzJVSGtydHZZUzc2ZVNvUkljWXgxSk5lR3lOREVkQXZtZm52aUNzb3V6WGt4c1NycGNpQzVaT1Y4TjVyYjNLRXZHbVJQam5YY2x1TzliOUQ5aw?oc=5",
       "published_at": "2026-12-26T18:45:03Z",
       "label": "reported_fighting"
-    },
-    {
-      "id": "fbf08652409222c028884543",
-      "title": "Firemen trained to respond to drone attacks at airports - The Telegraph",
-      "source": "The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMzJsaVcwZ0pEY0l6elFLZzlzeFBFTVdXYTJvXzg3ZUZuOUhfTkZyWGUyWnlUcTJVSnROSGJzemVoc3RyQmI5OUY0WWRWZ0xXQVR2eUxFUW5CcnpPaEdteEhDeUhXd2tZWGRhNzE1QlpRNV9MbjZyNFBLSUNEVWl2TGNIYkFqb1l4RlBXWVAyN0tkMlpPZUZ3MU9rVW5Bb3RwZXc?oc=5",
-      "published_at": "2026-12-26T18:00:00Z",
-      "label": "background"
     },
     {
       "id": "9652f8f0ea393071ca866ad3",
@@ -123,12 +211,12 @@
       "label": "reported_fighting"
     },
     {
-      "id": "65f7b781bc14e74d8a247076",
-      "title": "Yemen’s Houthis Drone-Strike School Sheltering Displaced People: 7 Dead, 60 Injured... 2 Killed in Saudi Arabia by Interception Debris - 파이낸셜뉴스",
-      "source": "파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12YmhodWdCclVvZkMwc2tUVUVRbEFVSm1aaEtBZ2VMRHVJdFV5Zkdvdy01YlVyTXBRaF8za3BnVGlreTNSYlViOVZZMmdOaVhpelU4QXY5aV8?oc=5",
-      "published_at": "2026-12-26T16:22:59Z",
-      "label": "reported_fighting"
+      "id": "3ddcbc1a0e44aae3442bc701",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFp4bGJlTlN1ZzJDTkkxaTFCa0hjYm5ZUXp6ZFdlUHBXMkFYQzF3VnhfQnlibmY4dEVGSUlzcEp4MEhweFVTZVRvVjhpZWVkZXUyMGZmdG5ScDVmSW9FVlJjYzFlU2VncWZJbE94aVZlQkhFVk8ydHVQeE9lbVpVekM5dnI2ZG85V2xzYUNKNFF4VmdmV2xObFFsWFNBc1l5N2NWdHFKWmdHbGs2WmFKbmcwV1pVZXV20gG-AUFVX3lxTE92aTZEZkRjNWljeGRWY3hxbVpQMDlqYWswREFiMDdhSkhadjIxUEhtOWZETWNtZmxNd0t0dll0NHJydzNIMUJ5Zm9uZE9MMEhLMm0yRlo1Rml6MHQyUUMxeWVIdnQtLUZKS2p3dXlWcnlldW5nWm9udXJnZ19BOHJpT2N6OXN2QjZhd0Z0ZEpuaGpMcHBvaG05VDFXalduZ3hmb1g4cWRfWEVUcDJUV250RTZCbEpuMzNuemtMY1E?oc=5",
+      "published_at": "2026-12-26T16:48:25Z",
+      "label": "background"
     },
     {
       "id": "49fde14c959e0b03ff8d6c9e",
@@ -179,100 +267,12 @@
       "label": "reported_fighting"
     },
     {
-      "id": "1b3ca9dfe042544f38736ffd",
-      "title": "Houthi drone strike on Yemen school kills 7, wounds 60 - South China Morning Post",
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ3pBWm9rSHpQUXBzRi1iU0VQVXBlZFFCTzhPemxqTGRBc0prRHBmcDlsZE9iQmFqd1lrZFd2enM5WWFySEQ4dHBISWFEVUJHaGtmU0VmNlFXZE80bS1HSnAwUnprZ2xWMDhBQWk3T3Ztd1kyMFRLcW9aNmxCWlJjQmpFTTB0UllTaVlCMjNFWG9oTGtFMGRmZE92Y3ZWX0gzRTljUTBsUTZUay1EV1M00gGvAUFVX3lxTE9mUzRVMk9Ga2VKTTZXcGFpZ3pCdVRmaHlRVFZlVHIzR1FYV3ctVVNFb1FhcG9ubm5CcHBST2V3RWg1NGcwSlhOTGY1Zld0YnpQSldUWDZ4REl3ZW5oejhKSHBDNGlMbWtwUHE1OEpDV0o5cXJvTzI4NnZ2cHIteW5vTXVKTUpHemtsVXo1U1NXYVllSEZWQWN3bTZaanB2ZTZrV182bDJFZ0lDcG1sMDA?oc=5",
-      "published_at": "2026-12-26T15:32:26Z",
-      "label": "reported_fighting"
-    },
-    {
       "id": "feea3ad6426c47e3bbb211b0",
       "title": "Russia sends 44 jets in 52-drone attack as faster fleet tests Ukraine - Interesting Engineering",
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLTZPTjVkTWJiMVVzYkxhNnBLd0tVM3djeFBjYjJsckpYMTJvTjUyX1gyNlgwV01QU282enYwYVF1WlNfUjBSUTVLRlhxMzI0cXh3UHR5QXhYc2NBNHlVN0NNR0FnLUJUaEZWWDVjX1pfeVJkbkRsRkFjVTZrQ2JtZ0lLT1Q?oc=5",
       "published_at": "2026-12-26T15:20:00Z",
       "label": "threats_buildup"
-    },
-    {
-      "id": "f388930b3d71fd29e81ffe9c",
-      "title": "Houthi drone strike on school kills seven, injures 60, Yemen government says - 联合早报",
-      "source": "联合早报",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3E5SVBSaEZkbDZyWFkzQmswLWhwT3VtR0g2VDRXN2s5Sk5mUjFWR2VtRG9Bbjh6MlFKeG43bUNFQjROM2VPTzZheUZQWGFhblFZYzNLR0I1cXAxOThad3B1MldJb2hBeEc1bDMtSUd5dnlqUVpXaFV4Nml5UklUbEowOENhYzBfMjZVLTZUakgwa3JLTjEzTG9jUkltMmEwZ2J2SjZsN0ZxclpyQ082dw?oc=5",
-      "published_at": "2026-12-26T15:12:37Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "8f82fc85c80faf31f9fd4e60",
-      "title": "Russian strikes kill at least 5, injure 20 in Ukraine after Christmas ceasefire expires - ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGhUcFVkUDBldkJVekhtNTgxZnVlSGhOZFl2azczeXB4RXhLR1ZObFlxOGhxOHN4V3VqM3NseWpkOW55REJwWHdtMVhfRHd1ZWtQcmZabFFEMG1JWkxwUUZPOVIyU1hjSUFUaTRWdlVOeHRLTEV1SV9EMHZiZElmazIwVHI2UlZhYTRIaU9BY3Z3T3BwZVBkM1ZWWkhqcncx0gGmAUFVX3lxTE1UdHFnLWU3MGpZWW9xQmJpOUVXNjloTFhqR0ZaMTlSbVpMRWpaZDBoWEgyNEp6d3NqSEtWMVpBR1U4c2k1YzFSQ3VseWtHdjlfZ1pvYjZPRXJiYjFzUTdrWHZyeTdycWlGS29XR0d5SlptNXZrYkVaNV9JNnl4RDNBYS1UMm9XbG1zalZPMmFnYTQxU1ZqRXFxY0JSdVU1RlNsdXpyS2c?oc=5",
-      "published_at": "2026-12-26T15:04:16Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "1f6d0c1053c576a7c9aaf9c8",
-      "title": "Deadly Russian strikes hit Kyiv hours after Christmas ceasefire ends - WSTM",
-      "source": "WSTM",
-      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOWkswQk51dUtQZWZydXlaSTRTc1plYmd0NVVyX3Job0t4QkVYODJWOUF0NGNSb1hlNndHVUpBUDNRdDFXb2tJN0pLcThhc3o2ajhocTFDUTdfbXRranR1RFRMUDBKMHhoVVJ5eVlGVWpIR2w1VW8xZ1hsTjVQTDJJVUhjYkxDUGNZeTFGUUhZLWdSZzZLeGd3SmRYVHNFQTJRZW8tck5qTnBoQnRKZUNzdEkwbkRQR2F4VU1fMTlGWEdJUUI2WWo5TGZ5UFE0X2g4aDQxcmlILTNUaURwSGVNUWtTa2duN2xNYXFEcUVSaW96RzZ6TS1sZE5DaTNRbmZPQmNXRmE4a29RRDNHTEFoU29hYmhNRUU0Skh0LU5GNDNqbXdQR3dFZEc1Q0hHRTJDZ01uUzBteW9FN3VKMTVVSG53ZWlHVmlDcTA1VVhRR2hYVnRHaEFOX2U1MWVCWXU2MDRNVF9LMjFKRWo3bmx1UjF3?oc=5",
-      "published_at": "2026-12-26T15:03:37Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "e5a7193cb4f9773f0b71f378",
-      "title": "Indonesia Denies Planned S-400 Transfer from Turkey - Tempo.co English",
-      "source": "Tempo.co English",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0pmRHA0bkVxNXF1Y0x6WXEzYUZvQlhZQkV6XzBqOFcwc1RQeVNhMjVMMDY2bVhZYlpqazVZSi1EYjVvYUc0SDU0QU1KbWhYYW5PUWFDSVBJRGtFNFVZVzFIQk02WnZxeWpOeUtBaFFXSS1ET3FWU1VWWmNuUjZLelVtWGFIOHUxNnNSMw?oc=5",
-      "published_at": "2026-12-26T14:50:01Z",
-      "label": "background"
-    },
-    {
-      "id": "dd502917b1acb4f0d3a302cc",
-      "title": "Russian city of Perm reports drone attack as blasts heard and airport closed - The New Voice of Ukraine",
-      "source": "The New Voice of Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM3FtcEYtbWVzdVlnR1VpanFNRzJUbF9FMDJyMkJlQlctTkV2ZHI3RlQ4TGxKVzgzczd5SXNjQ1R4dnBvZklTcUJaVktmZ051dkI1TWI3TV80UzVxc3NUcXUzZ2R4MXB5VHFVZWVQSzlHQUR5SlpOdE1jZjUtYjV2Zm5aenN5dEtNNFZabEo3azFCVDVtUkZwd3dDT0VWUWNHZXE1R2ln0gGiAUFVX3lxTE52Z3BYN0Y5cUZheVFTNDB1WWEyS3JvR1FrbUkxZlcwTEdzZWNPdmZGTzQwRUFENTJqV1ZvVEpCU0hxd0YyaHRtalhkbjlVR2lrVTRaU2NZSWRZSloyVzg0RzRPMEozSzk5WkREeUZoakJ3aFh1MWlSb2MzOFRzSUZWLVc3OGhoR3hFXzUyRUZSN2FHenZ5WkhFNEZSTjhOOHM2QQ?oc=5",
-      "published_at": "2026-12-26T14:45:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "7526bd094c98db5653a5f786",
-      "title": "Yemen Army Says Houthi Drone Strike on Taiz School Shelter Killed 7 - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2ZKTEVtYzNfa3pXemVDNElDZW5JNUlQaDJEaDRXUkl3ekQzX0RYSVg1c1U2NWhhdUhaYjZyMmxMYjJVREdhb1lPdHVjVVpLeW1HSDh6dGI3aHZzbGFhUXVuSVlGR0dpaW93amE5clk1SlEzNDMtY2hTQW9JVDFWdUFpUW0xQ1hESlc0ejU0NXFxWmlTeloxRTFPUldnc1Y3Y0RLdDA0X2hnQQ?oc=5",
-      "published_at": "2026-12-26T14:39:02Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "13fbe4a690400045bf9f5193",
-      "title": "Funeral Held in Tehran for a Victim of Drone Attack in Iraq - Military.com",
-      "source": "Military.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkJaVkJRM0NjaTBHMWRkak9aeEtmcnJDclF3T1drbmFRX3FMblZUMS1EN2Z2SG4yS0lqQnZMZ2t3U2t5Q2h6MTdfODVwTjlOZTBrNkpNSlg4aHhqMmJrQ2hZVVNlbEhuQ2ttMXd6MkgyUHhJSm5JYnhZNGRGY2QtNzROQmFqRjF0MlVza1RtNnY1NVpq?oc=5",
-      "published_at": "2026-12-26T14:23:34Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "d4d3f63002bde52148f240df",
-      "title": "Drones attack Russia’s Perm, media report - Ukrinform",
-      "source": "Ukrinform",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOHdVVUEwTzRmOTc0MTJ0ZXlGclI4b0NJMmJTLTZaTF9Dc2NSYzk1djZYZG9PWDk4N05zaUtBN3ZEcURNN0Q3TlFNSDRWTVQwVTNJa0hfSDU3aEdkN1NQX0xMSHVpX2lvXzFTeXNfWWV0TVJqTWMzYW83UmR2QzFpNUhzMVNUMjZES3oxTVBYS1FtOW_SAZgBQVVfeXFMTUw3SWdUTF9LNFRCb3hDYThrTnM5VjZUTXF1NkExblhQLXlwMTZpWk10dGpJOTRodllyWjhWei1iUldreTFLbUd3dmR0YUpucDZ2WUlyOFBxanZQY25XTjd3MGM2dndkLVI0VmZCUkZBc080cHdxbXBUQ242ZWZDNlRLeFpnZlpUdXhwTjhpSkRuWlFUeHZqNUM?oc=5",
-      "published_at": "2026-12-26T14:21:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "56279a1f9c6b6d4c46776fa0",
-      "title": "US Drone That Flaps Like a Crow Passes as Bird in Detection Test - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONXZvekpjZTlBUWc0RlVyWlgwUUlaQldhSVVNS1ZnTjF0RlV4UUF1U1JKbU1MNThFRVhDckJ0OEQ2RksxT2VsdHc5ajBYREcwb3loQ1kycG9MQ1hrSUFpNlRaUXRtaWtYdnN0YnBQWTdIZ3d1ZS1VbDcyOWk0dTFyTENabWpKbnZYZ2hsTWtoTzNiUk5qSGpkVzNSenVGZDktMXBub1Vn?oc=5",
-      "published_at": "2026-12-26T14:06:02Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "25f4afb1b84176828f491c47",
-      "title": "Turkey Launches Pair of Kamikaze Drones From Frigate in Coordinated Strike - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYUNUZ096VGYxQUo3Vks5aUxuUzlnUjJDOHFYWmU5dXJCU3pQV3pabm9MQzd5TkNDZnpRLW5CekNqeDI5S1g5bG1GZEY1R3E2MWFKMHZhdHNzYkRtN2pSZ2lyMVZ0YWNvOTFRS193MnBKNjJnSWxKc3l6SDJhLXJ6MlIwNVNTaDZ0dC15b2R3c2tES3NTanNwbmVlbmI4TXJvWjhIOW5MbUVQS1lRcEJDUGVXcw?oc=5",
-      "published_at": "2026-12-26T14:06:02Z",
-      "label": "reported_fighting"
     }
   ],
   "test_macro_f1": 0.6219205630970337

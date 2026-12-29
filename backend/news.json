@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T02:41:19.750442Z",
+  "timestamp": "2026-12-29T10:13:15.523663Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -15,264 +15,264 @@
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 100
+      "items": 102
     }
   ],
-  "archive_count": 4855,
+  "archive_count": 4901,
   "window_hours": 24,
-  "story_count": 119,
+  "story_count": 112,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 46,
-    "threats_buildup": 26,
-    "reported_fighting": 47
+    "background": 45,
+    "threats_buildup": 17,
+    "reported_fighting": 50
   },
   "class_shares": {
-    "background": 0.3866,
-    "threats_buildup": 0.2185,
-    "reported_fighting": 0.395
+    "background": 0.4018,
+    "threats_buildup": 0.1518,
+    "reported_fighting": 0.4464
   },
   "articles": [
     {
-      "id": "e38b52f137a5a41c418c83ee",
-      "title": "DHS Secretary Markwayne Mullin says Cuba's drone operation posed 'imminent, direct threat' to US - KOCO",
-      "source": "KOCO",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMFdFWTkwME1YV19UTDNoeGVuZl9FZ2JndEhwN3NtdGlld0dzdVdLbzRaQ1B2RGlNZFNHOXU4Yk8xdEpmVGRnY0lKMDVlQjlLVEhDM01RWnNSaDQ2eG9PRFBMZUZRNzd6Vm9rellkd1VPSFRSbFNzUDZHbWZlZ1RUYw?oc=5",
-      "published_at": "2026-12-29T02:24:38Z",
+      "id": "d4c8f61d02d061b3ebbc3164",
+      "title": "Iran war latest: Drone attack kills Indian sailor on Antigua and Barbuda-flagged ship - The National",
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5",
+      "published_at": "2026-12-29T10:10:49Z",
       "label": "background"
     },
     {
-      "id": "588d29b3880b66642c5dba8c",
-      "title": "Trump's Drone Explanation for the Cuba Strike Makes No Sense - Gizmodo",
-      "source": "Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0JzellucHNzOTNyTHd2UFNfS2I3ZUF4enQ3ZS1aRC1fenJMUUZvNVpwWkRyX1VoSWR5eEpOdENzTGFJanRYejRIUFdTU2FKb01SVE5IaXJMVXVCSmpCUVU2ZWRzZ0NXRXE3OXN4dmJqU2lHanJ0RXNtXy1UQXpKN3ExOF80dFEwMlZtRFdveVI0NjhhSTYzcTRseWdnMGprVjFDYWMwY1pSUlZfXzNBbVdEMHVRbW10WndyRThURmJLeEE?oc=5",
-      "published_at": "2026-12-29T02:22:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "e4a0462d76340c53bc139199",
-      "title": "Every Ukrainian FP-1 drone reports back where Russia's jamming is. The next one flies around it - Euromaidan Press",
-      "source": "Euromaidan Press",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XTHZqV1drd0pGalRJeDFXVjNqQTBwTVVranBhYlBzRnotcHNWZ3ZSS3ZNWHZleEVjY1VzY3ZQMFVSdHJOSFZmaDlRb3dPYmdmSWVjRFFiSW5MY09mUEhiTTNHQ1I?oc=5",
-      "published_at": "2026-12-29T01:58:47Z",
-      "label": "background"
-    },
-    {
-      "id": "efef2810f6fa7f74e0d772bb",
-      "title": "US Military Aircraft Attack Cuba Drone Facility With Precision Bombs - Business Insider",
-      "source": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1FsQ1Q0RVBfeHRJUHEtNzYyZXZqWHgwd2xUdHpOV0t3YkZWZ1p5Ymd3bFBDVEhXYmt0TXpHMlBzLTl1WjlOQnA3YVJPeTlSZTQyam1DazQ0TWVuZWJXYUsxOHg2ZDFiX1FwVHZzQ281dGtUV2FoUTlKQjNaMlkzYlpoSml1WDRjRGt5UWF2SklmV1pCOFNYaUtOVW12eC11bUk5UHMtQlZoOUU3?oc=5",
-      "published_at": "2026-12-29T01:54:06Z",
-      "label": "background"
-    },
-    {
-      "id": "e1da4a681406dff9057df14b",
-      "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-      "published_at": "2026-12-29T01:41:40Z",
-      "label": "background"
-    },
-    {
-      "id": "feb04160d386704d5f4c3aa7",
-      "title": "Hanwha Systems Develops Swarm Operations Technology for Unmanned Systems, Advancing Defense AI - 머니투데이",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zeTE2aUhDTktGMHBUOGVhY1c2NDRPNnAxeXN6bWpXZU5oUTg0TTcya2tsNTZ5c3JIcFZ5SmZldHJYVkV3N3l3bGRfaG84dUxoWUVrb0ZKZVdySUc0UG96dGs4WENidDhyS2JhNUM3U3k?oc=5",
-      "published_at": "2026-12-29T01:05:58Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "b4b33af213991dd0a8f87a33",
-      "title": "Strategic EW Systems, Iskander-M, Ka-52, and Much More: Breakdown of the Most Valuable Targets Hit in New SSU Video - Defense Express",
-      "source": "Defense Express",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM2wxZ3pmN0phUkdZdlktdW9sM3M2ZHljLTJ2TV9xMS10Zi1kekhhY1pVbkNkd2xOR2xBUFpfY1NBcmcyUkVzdzhFYjNYWExyd19ZaXJ4MHVmc3U2OGRNVFVWQVBzX21DWlpLNkZ0OHR2MmVvQjZVNWpzQnBqMjA1aFVpM0p2cmV1X3hiVmF0SkM4bFg4ekNnbkJzbldxVkxMR0E0QVU1ZXlWbzRYYnFFTVlDTzFVMlJDNWxnWHlCM0RlOHpxVExfbDhlTFNSUXlFdFlNNGt3UUM4TEpPVVNFb0ZTYWZiTnZt?oc=5",
-      "published_at": "2026-12-29T01:04:39Z",
-      "label": "background"
-    },
-    {
-      "id": "233f0c22437e533b264eb0b5",
-      "title": "Satellite images show damage at the Cuba drone facility hit by US strikes - Business Insider",
-      "source": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTjRycGhUbWhENmVFUkpFMlJZNFlDTndGeVF4VXBEcTN1SjJ4MDlZUDBoU2pvWDVBLUF1V194U0FVUkh6X3lMV1ZuVjNwcFNESzkwVGtnOGJsZFF3V1NBRHFORGdfOTBnRTBHd3RSR1lLYlNXOEF0OU5tSm9RbVhvREc1QlNVZmNJWUJrNHVzNXB5ZlY4Z19laU9lX0U2a3lyTVA2Q1F3?oc=5",
-      "published_at": "2026-12-29T00:51:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "2d9daf8ae36e706b99e99827",
-      "title": "Trump administration’s purported Cuba drone photos fuel skepticism - ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaV9hUzJOMWI5M0RndXZseTB4ZXotRGYzeFNTRFZEd1JDdU9hWEZCSWpiT1lBYnc2ay1FdHBxYXcxNHZhYmFCOHNPUDY3bUNDU1lsbFNmRkpqbHdzT1E3QjBSWW5HcUE5cldpSlJpS2dVN0JQLXgzVWxJOUhkNi1UYS13blV5X1NOMzh4YWticWtDWGxHOUFqbHV6NllkcDVtTGYwZ0ZzWVRWSUYtM05yNGUxa9IBuAFBVV95cUxPc256S2VmZVd1a2U3SlBpQ2VPeDVSMkFHNXFEdFFlNVJNdmR1aXFWSkdEVllNN0tKTFJLYWg3b2xRT3g4ZTRMYjA4ODdxVzhrcTlHZnhDeS1BRTlRMVBnSVRyU29BVDNKQTlIbjVBbGV0Z25hbkJEMUppb01WM0ZXaEYwbHV0eGM1cmE5Y1IzYmN3MUZzc21iZzN2V2xfaUk0MHVHRHY0dXd2TVl2a1VHd3d3QjFPUjlT?oc=5",
-      "published_at": "2026-12-29T00:49:26Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "10b92446d5ea1cd321520bb0",
-      "title": "US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz - The Hill",
-      "source": "The Hill",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlBvMlI4cFNram5jWGZuSmtNU2xnVk1kcVc1bTl3ZUZjY0xqMHNDVGllY1dPaUFnLWtuUE1oYk9jTkpSeXRkcUF0VGMzVFhabUZSejVncjlZMm9MV1VNekVrSGVwejU3M19IaDROcmV0UVdIUEpjb05EVFB3T2hKc3B4aEt6MDFPY0HSAY8BQVVfeXFMT3RRelBJbWVmay1FOEZfbTRNMnV3S3VmNGdCaFpNbXlFNld1SWQ5UllQeTZZYXU5WEpHR19kbEJReE83cVpOWE5hQm1yMmJxakJYSEFxYW5ha3RGdk5JQmJrUzFGVjR2QUpySmlNdUdkaWczNF9lTm9na001ZE5zTUl3M2YtYUthVzlCRmluRnM?oc=5",
-      "published_at": "2026-12-29T00:45:00Z",
-      "label": "background"
-    },
-    {
-      "id": "30dc702ce37fe75a2366d1e4",
-      "title": "Why does Trump want to hit cartels on land? The terrorist label and 'armed conflict' behind his Mexico threat - Nacionale",
-      "source": "Nacionale",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakpMdEpxVmV4NEdfUmtYUkpMbVBnLXQ2clpLa1BieXRkRVpTcE5mdXFVUjFPeEljZFFBc2FGN21iLUFJU0QxWE1WeXJkNjVYTV9GVzA5eXNyYnhaV1ltSlhKLWJCR2ZFeWNsX1ZnRDR3MUNxWExIODd5Vm5QeXczN1pFNkZiVHVJcGYzZDVqRmxrY19zMnBhOUZ3TFBIa2NUX244SVJKVWp3bjM4UjVhbDMwNkNGa1FKOUZBVHlrcGE5ZTg?oc=5",
-      "published_at": "2026-12-29T00:34:21Z",
-      "label": "background"
-    },
-    {
-      "id": "ea22653cb718993d80faa4d8",
-      "title": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale - WSJ",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDBPYWFIbUpseHNZdWhrbHZkUktISjJ1TVdtVktORzdWTExOOElITk16djlhWWcyWU1aZnJGZ0lpaGNYdlhjcUo2TGdJa3ZwNGNtREpKd1hRMEdCXy1HX1BNeUlEdmpDVHRBTlVYWG5yR1hjZEdwRTMzQ0VLVEFlZ3Mtcl9Kcl9tUW1PMnF6QlF5U1ptNVVudWN2Sm14RkVSNlo1bkhvZVBpbHNiMWJZ?oc=5",
-      "published_at": "2026-12-28T23:14:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "0c291ad6abae44e1a3bc70df",
-      "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - The Straits Times",
-      "source": "The Straits Times",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYVNGdGZuV2xISWxkdlZ4YV82c0RoNng5Ym45YjRnV1Fka0FJaVhIV2tZWUlyQUo4MWpwMllYMGhfTUY2ZW9GVnJsaXZUOExMbEZjdzI1TkVhcFdEdzJCTHYtZXlldXdwbURiejA4bS1YMDlVZFJPY0hULXhjRmRKQ3hlLVNUbFFmZkVUU2xHTVJ4V2pLU29JREtfZE5EVjdfQW9TQWE5aw?oc=5",
-      "published_at": "2026-12-28T23:05:00Z",
-      "label": "background"
-    },
-    {
-      "id": "665299688d03592ba68681d5",
-      "title": "Drones cited in Cuba attack pose little threat, experts say. One can even be purchased on EBay - Los Angeles Times",
-      "source": "Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLVR2VmU3WUlMZ2JzdGE1QlZQMjgzZHZhTVdKbG5OZlpVX1JpemdCVXpaZ2FDaWFzd3Zxb0dlMTI2MDEwd0dvWjRWbFdZRjZ0bzdEWDBxSkNmQnZZWFZiSHY4ck9qd3VjNnhkWkxuOURkb3ZyQ0hHVjBvYnNZYWwtd3hyMGxKQlNoRHdNcHl2aHF1bDIxS2s2MHJaZFBLSUJhc2VQZGxPczVoTk5ZUjJLQWYydmROdFBncE10QnB1Mkx2T2pxRU9zMXV4aW8wWVlUYXJnV2VDbUVYdGdq?oc=5",
-      "published_at": "2026-12-28T22:55:28Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "db821f318c854b4f73806da9",
-      "title": "The United States Attacks Cuba—What’s Next? - CSIS | Center for Strategic and International Studies",
-      "source": "CSIS | Center for Strategic and International Studies",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ray16NVp6bzVfTkxwemZVLUthblg3SlZDZUQtdVhzaC1qUVpwcVZhYnBZSEF5TnpwdDVZSG5UVk1jWnc3bTNZQlcweWVBengydnVDc2pESVNEbE1NN2FwMjkyN0MzcWJRQVBYN00tVUt1dHlZdnc?oc=5",
-      "published_at": "2026-12-28T22:33:49Z",
-      "label": "background"
-    },
-    {
-      "id": "485ff3775b5c453756293185",
-      "title": "Russian Drone Hits Shelter Entrance in Shostka as Strikes Kill 3 - Kyiv Post",
-      "source": "Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zSlFHWEVsaUZ2WFZpNloxUG8xYTJQTENCNWQxbUktSDBZRllrVXVXSFNKaVRzeUFwYVpma0FobmIxSjlmdkVPbWM1MA?oc=5",
-      "published_at": "2026-12-28T21:44:01Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "32e7211ce7418e1c96e0ca89",
-      "title": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict - WKMG",
-      "source": "WKMG",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSTFlc29tNmlJcmdUXzFCNnBySzhtNU5UUzNwSjdmTXJCTkxBWU1aaVhxUm5xOVJSVmhSSHJNemt2WlpaMkFfVzhQV3VIS1RFdVpORUY3SXYxSDRvV1F5QVN3aDFvX2w1X2tZb0RlcXNnTVNhZU5tdU5zSmNSWlNjeEVaaEd1dllTV3lsbGxWU3RCY203c2xqWHg1Y2U0T2lOODdhZW9VcHJUQzk5NXVpMjMzNTlqMlpSbWRJREM1U21OcjNfVGRWNGFNUTBtdjg?oc=5",
-      "published_at": "2026-12-28T21:30:56Z",
-      "label": "background"
-    },
-    {
-      "id": "e06282a5078babd44fe5effd",
-      "title": "REBECCA GRANT: F-35 stealth strike stops Cuba's drone threat 90 miles from US - Fox News",
-      "source": "Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakpBWXlHM01zTXJoYVJXNnVReDRKUkRzZk9UQkJwWnFvZXRuYlJVOXVsYkR0WWxRWXFmNkRiWWMxMk5vXzBhdm1qeFUxVlYydzB4R1c0Ni1ISnRsV1BKbG02Tkhhbnl0ZTNMckQ2QW8xUUJSQ0xiZFJxZjg0X1c1RzgxN0tCUktBc0c3N2ktckQ3cEZaWl9NN05zZG5Hanc5LVlJ0gGoAUFVX3lxTE5Pd1FEWktnYmRDMEJjcnJNaGdXTnBNdWE3QW9lWmtpdmROX1lWLWI4R01PUkpPa1dMSGRRTG04Ym05WkVkUUEtN2pSemNldEhXTUl2QkgydTA1dTFyXzEteVJ4TTNUZURZdFZPa1F4d2Jod1lSeHNDU3E3dkZ3dW92VFhZSm9ZUXpUcmdwblJNTUFrcjMtTGNNZ2RYUzB5NklyNzFYQmlzYQ?oc=5",
-      "published_at": "2026-12-28T21:28:22Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "328a557ff8d4e83de8d54f0f",
-      "title": "Russian Drones Hit Ukraine’s Dnipro Center for Contemporary Culture - Artforum",
-      "source": "Artforum",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOFdqN2VuVkM4UXlRa3haYUtraUE3bHlULWlvMGYtdy1LOEtxejJtem5UNFNzTGtHMXk1Z3dTUkZsSDIyOWJUOVJpNWh1ZE9rMWdaaXVqa3hoNy1pOFVnUUljM1lyUy1kUFdfYmt3QlVTVXJRYzJkMzI0MEhodEg1OHlzVEJzQTdQQ01YbDhUSkNOYjMtSGc?oc=5",
-      "published_at": "2026-12-28T21:23:08Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "c653ac61ae9153d24e549427",
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe? - BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LV1AzbVBDSV9VUEVReEVxWmNCUkZKc3dtRk42ZHlvYW5mdWM0eU1fQUZjOUIyX2tmaE4xVzRCdEk1aUNEaGptbEJOdWg1aXR5UWdoSTdSeTlLZmc?oc=5",
-      "published_at": "2026-12-28T21:15:46Z",
-      "label": "background"
-    },
-    {
-      "id": "e00471a6515e7785cd6b51e7",
-      "title": "Highway 96 to be rededicated in honor of Master Sgt. Nicole Amor - Northern News Now",
-      "source": "Northern News Now",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVlk3elo1MklybnpQdzhhN1N6V0Vvclp3ems5V0xQcy1RZlNDWm1YTmJCbHRrSU5DYWVrM2xsUUpBTXhKbzFBTTAwR01xT3d1OWYyZzhoTWtTZWFXOXE2anp6UHRDZWhuZFFwMl9SWEUwQjJmelE4cUp2NEJwVTBqY2hpZTJGeW5iNFVzbHRpNGlVVWRMUEd4MkNGVXNQUlE?oc=5",
-      "published_at": "2026-12-28T21:07:00Z",
-      "label": "background"
-    },
-    {
-      "id": "2bbfb2d8d3ca873405415dd5",
-      "title": "Death toll from Russian drone attacks on Shostka rises to three - Ukrinform",
-      "source": "Ukrinform",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeGZoS2lxN2lBRkZ1ZDI4dHFVQWViVGJiQmZCX0RsdnNLUEd4V1V1UmlpVFNXZTBUOGpLUTh5QmlZdzRQQ1VJdXo4U0F6b2ZiSGNxYlZqQ19kWkdHMVdSMGpRcndQOTk0Wk1MVEFPNzMyYUdyWUluSzdBZTV2eV8xMkdVWWtna1VOWGsyM3pzTk1hMnhNZXg5a05xdDI3aWEtZWUzWTJmRlFjT084aVdBcVBjb9IBuAFBVV95cUxPRTJmdWR6VHJSb19WZ181bEhxalVBVzhBa3Qyb3pTLWZpaHkxTWVJaTFLTk9WaVVOZHkwbFhBbWZnbm5lQVo5VTQtQ1lVYmNoS3JOTTlRUkFOLXdDSjluZE9nb2FpMTBoRzZjT2lFMVhwV0ZDTXV6emtOSEVBdFpfOE1Va25Na2JuOXZRT2hOVGZhMXRNMHVubEVpbXpFbkdNN1pneVBRczNYRDBuTHBDZ2NOZDVsdG5q?oc=5",
-      "published_at": "2026-12-28T20:49:20Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "7115a5f8e824d26ee4d1db40",
-      "title": "Russian Drones Kill Eight Civilians in Sumy and Kharkiv Regions, Including Four in Moving Cars - UNITED24 Media",
+      "id": "cc034d3477fbf8a82f006481",
+      "title": "Ukraine Reveals Secret Drone Strikes on Russia’s Iskanders, S-400 and Rare Strategic Warfare Systems - UNITED24 Media",
       "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSjdPTjdaWE16NmpELVlkUXFGVlFfcFE5bktQQmkySzlnRmhhQ3JqVTFPT05McjAwSmI0X0lxQ3pSOVNKb0g2Mmo5MG5GQUFGSWhrN284Xy1Sc1NveEJaWnBGM29aVFlZOFcxREx1NllYXzZqUC1idmdLSFZsTG1sQnJ1YktWZXdBcmlMUjdoRFQ2X2NUaFA0WkN1ZTAxRUJJdVFfZ2N2UDhLQlZPb0owTW5ZNS13SVc5X05QOEc5emN4QTRZSkhTQWs4UjFGR0Y2cEt2OFgxMA?oc=5",
-      "published_at": "2026-12-28T20:17:01Z",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWmt1LXRUTjlwdTlJOWNQMTBXanhBS1dwRDdJWHAzWTQ0Yno3TTFDR2hnUUNDSlNQdXFWMnVwYjloZGxpWmNBdTBUTC1aYk12NWVJeFlGRlU5NG1qU04wX0xiRDBFRUJVel9uY2dxRDhvMUJLRUo5ZGFvZVdDQmpWY3MxNzBuN1hRUHJrYVNzaWdZMkhFTzNoZzNZc2pFT1gwUmZXQVZBbXNQQUJ5eUpHaHp4MmdQeHhuOTVaUnoyMUQ0MjlISEhnaW4tZW95aUxxZ2hfOENmcGNnYmxUMUE?oc=5",
+      "published_at": "2026-12-29T09:40:25Z",
       "label": "reported_fighting"
     },
     {
-      "id": "e899a9e2be89cbdcd4920eeb",
-      "title": "3 killed after Russian drone strikes entrance to shelter in Shostka, officials say - The Kyiv Independent",
-      "source": "The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFJJZWI1b09uOV9FNHhQc3R1UThRbjFXLWQ2TC1uaGN5ZmI5YXNWZDUxTGctOXV0d0tQcC16Umw2S2JWa1gxM3VqbHJzOEdCWFVGa1RxaDFjR3IyWjhmQlNUY2hiQXl6SXZCX0hsckVCczI1OXBPQ3h4WHBic1Q3ek1NMjc1eFRGZzZJNF9oUm5NdnBqMmlHamxYZGZZY3NWNUw2d2xwbTJlYndoQUdR?oc=5",
-      "published_at": "2026-12-28T20:12:58Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "d2e17d2a54e3355dd7c3154f",
-      "title": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be ‘foolish’ to retaliate - PBS",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSV9uOVkxRXJKcHMtQ3pOMGVKcXIyanV3cUhqR011Y2pEQ3RlRjVKbTZFNmdPZ0VLUGxhdGtJZDg4TE9qZWNBQURkWGxFZzlQTy1BSlFwYlpITWZKd3R5NV9JeGhodTFQcnJkZkY3dUpSQ3pkaW80d0VEV3N2UFYtMXJ1TWRsUDM4OFFyRmRSV1FfWnBHdGh4UWlGLWo5b1RzTktjd3BtUndaVUhyN2w2NnQyZHdtTVN5VkJoMS1B?oc=5",
-      "published_at": "2026-12-28T19:56:42Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "cc40b2bec610f228c2d2980f",
-      "title": "Two men killed in Russian FPV drone strike on motorcycle in Dnipropetrovsk Oblast – photos - Yahoo",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTWhPTnhTN2RXTVN4Qzh4ZnM4eUIxU1B5cnlxS2YxQk1oWFU2TVpIZERGTFk3RWRCUGJCRWtmZEl4SkVoa0JyeVRHLXhOaTYtYkF1QkFwNXdOZTZXV0NzblY2T0VLQ1F3NFIzQml1ZXY0Ui1lcDhiN0VIQkJOazI2T3JYN056WjVBZUFN?oc=5",
-      "published_at": "2026-12-28T19:48:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "9eee953033beeb9bc3400793",
-      "title": "‘We were all lied to’: Trump’s Cuba strikes reopen MAGA wounds - Politico",
-      "source": "Politico",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNODI1eEl5YlloNk9hU0s4QUFOd1ZncUdXbWJPdWx6S2cxVGNTX1lXdlgyQ1psbDhlcGJpNHMzb09XanVkV2lvbVI1bkVCbFVGUm1laWZsZUJVVHFEd19Rc3JyYUR1OFh0TzFmRERjUmZUeHJEMk5HYl9jMVFPMkVpTDJEUGlhYlpKTV9CUVRBei1mUndPcGJ5ODV6Yw?oc=5",
-      "published_at": "2026-12-28T19:18:00Z",
+      "id": "0c92fec5a73a53088d2b9152",
+      "title": "Will US-Cuba Conflict Trigger a US Stock Plunge? - TradingKey",
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOTdZbm1iZy1aVG82T1BXRHJ4Tzl2Wmw4X1h3a0l4aVNHRUxNWExfN1hrMG95MTRPbzcxb0lvcEdSbzhfaW9YSmlaZlV6dzhIdnItaHZFNW1PZzhYdmY4aEdFUEVPVmRqSkcxQk5ETTFZdVd5dGZ2Mnd4X0VSR0FrQ0E2UE5ISE5iZnZ5czNqUDJuSnlJTndNczBQMXJuUlI4SmtkV1AzbEJjLUhXZTNKZkhR?oc=5",
+      "published_at": "2026-12-29T09:32:02Z",
       "label": "background"
     },
     {
-      "id": "c75a8f8e0df9e802dfcd2c8c",
-      "title": "Major NASAMS air defense shipment still hasn't reached Ukraine — Zelenskyy - RBC-Ukraine",
-      "source": "RBC-Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUN1LVhEaXRrdlVkQTAydlFfdzl6MHRsVXNOSURWOTdFNHZKdkxKcXhYeXdrQUM0QXg0V25jRm1EeDU2M25QaHpUcmprMkFlNWhDZVpiRk0wWEZOelpoM0kyOUZ2eG1sZ1VwR0hUNmtMVHdjS1VScmhWNXRSa3JyVmRPekgtbXQ0eG9sNEgzb3VfZDJTVno4?oc=5",
-      "published_at": "2026-12-28T19:10:00Z",
+      "id": "7023d13b7f0a14041fae0bab",
+      "title": "Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel - The Hindu",
+      "source": "The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM1A0blhneFRmaHNTLUNyOTlhV2pwUlE3cUpwSGF0Zm9wWm84YTZISlRKSVAwVTR5bm1MaDNXU0ZleERIdTFEM1dKUndKOEdLY3VQTHJFbUF1aFZ2OFRBdEJUeGxmZFpaVXQ1VV8yajdmMWZ3aDNDek1yOUlobkhCSV81aWZNMXR4ODJDNXBrMzhzRTRlY1RyWDk0UTg1WkgtR0U5TUJVZ1pyZ3JYTnVqbUN2UWVuaDV5Wm15LVhVQU9VcjRWWnlXQ0Z6M01zZkxtNFpKVnRzamR0UdIB4AFBVV95cUxNV3BoRkNOQVdjZy1MYlAwSUgxRHltSWlKTE9SVXhpdWMyNFhqRDFLZWppYnh4SjdCQWFTVHBjNENxeWlPSThSSHVHZ2VxUjZ1bFdkNWQ5ZS0yUjY1RmJwRzFoVUlpTjBGazFFWndWN2czcGlWVXc0b3c2S2pZel9mQnVnSGRZNXd6UEJhNlR6STFnRFA2OFY1a1FIQ0pWempRZ2NCcTQ0aVZQbFVpekJsckwxR0NES0xHX29tejNnUVpvQzdHTXIwOFFJUzVaUkM4SlV0SFVoRmE0bGJNY1JhYg?oc=5",
+      "published_at": "2026-12-29T09:28:19Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "dd34df9135e09098db18ada8",
+      "title": "Dubai consulate pledges support after Indian sailor killed in drone strike on ship near UAE - The National",
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNFlfVkpuam9idThYUmd4WWtDSkFLbFdoai1tR0Q3S3ItdDdJWW1CaVd0b1VfVzJ4RC1SOHVQQmFzZm53NWthQkJ0MXVyejlxU1FNSDdjZ240ZndCV0tlbGdGN1hiNlc1YTlxYW16WXhGNnduN2JZU0dlRDNCYUJHZ1JSUE52RkVGZVFyTXJrREkweEtNQUJKNXc0NDRWNVhqcjAxUFpsMkxzNEs0Zy0yeWFXN0JtZDRqMEpWVWtwR1RHREczR2w1ckxzZjk3c1U0NV9TaTRSTEdZZmFW?oc=5",
+      "published_at": "2026-12-29T09:18:56Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "489202dd5f505c6f5472ae0b",
+      "title": "Indian Seafarer Dies After MV Ocean Freedom Drone Attack Near Hormuz - ClashReport",
+      "source": "ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUFEU3g0ZUxQNzEtQ3NuTEFhenFTR2wzTGpqQVV6OTduQlhFMmxHOWJ5MFVwdFVhbFo3cHRTTEFFcUJIclR0UDFaQ1VmeUlZaXR2dTUtVzV3QURiaVpLZ2lvYzZyMVotNC1mVHZXdC1qdG52QmNsU3RjVHlrQ0pHNHlYT2hOWXNydlh5TEhxb2dnLUxxcEdZeW9YazVOYnpraDA2aHZHT2Itcll0cFczWFRHWlhZNnJCZFE?oc=5",
+      "published_at": "2026-12-29T09:05:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "190602ec3d3521d781b0dfeb",
+      "title": "“When War Breaks Out, It All Comes Down to Drone Warfare”...Drone Stocks Heat Up on U.S. Airstrikes on Cuba - 매일경제",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVRGJBaGZ1Q3dKRHR1RC02SWxjVUtTdF9KejBiRExqcEg3VTA5dEd3c0RVWDhwV0xwU2g1WVJKZXRXZjB0MF83SDlidlg4RFU?oc=5",
+      "published_at": "2026-12-29T09:02:25Z",
+      "label": "background"
+    },
+    {
+      "id": "7d7067b8935f106fb5b9c249",
+      "title": "Görgün meets Somalia’s defence minister in Mogadishu - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONHpTUlNyQzl0MElzanZTSkExOUVNRnoyT3JSbERUd3lCUXVJSFhtMjRFaWV0ZzFWaHRGcXhpRzRSLVl5WWFRZms5LXJzLXd5c0FtdG5xcFUzaEVPOGVWelBSR2dRcUVEOWVpeHdNTDNoOUtFandnT3dtaTItaG40aEFB?oc=5",
+      "published_at": "2026-12-29T08:39:53Z",
+      "label": "background"
+    },
+    {
+      "id": "ea76fd57ffd18278bbe09e6d",
+      "title": "Drone Stocks Rally After US Airstrikes on Cuba... Nearthlab Soars 10% - 매일경제",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoWW5QZ0tWcldJLVVsU3p6V2RjcXFQTDdMSlB3YWk4NktlWTgxb18zX0VmYnNoeVRJQUhhQVVUUGJnVEpodjZUTThUOG82UzgxbFhr?oc=5",
+      "published_at": "2026-12-29T08:33:15Z",
+      "label": "background"
+    },
+    {
+      "id": "a6ac6e0742a80fe3c9f584f5",
+      "title": "ASELSAN, TUSAS Sign $549M Contracts for Turkish Military Aircraft Systems - Defensemirror.com",
+      "source": "Defensemirror.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeGVCUURqYS1xMVZGVFVGTTlMZDRxWFhjcVdFeXBzVURFLXpDU0NMdkFrNU1MUUZraElzcEJsQ214VUpfU0hJSVNvS3BnWXlHWmc5cE50VzhFSk5xRWtMTzhjeGpMOGwyQjVXZ2VGWWNub21fVUNDazNNTjZTYWpJcG1USGRCVUFqcFhRWW5USVZFSHZTWmkzR3FfY3ZodkRQaXdJLUpqOWlRd1hyOUxn?oc=5",
+      "published_at": "2026-12-29T08:05:24Z",
       "label": "threats_buildup"
     },
     {
-      "id": "bf676a066889cbbfca6757a7",
-      "title": "Russian drone hits near shelter entrance in Shostka, death toll from Russian strikes rises to three - Українська правда",
-      "source": "Українська правда",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14ZE5GRkllVEdDZHRPV1RTNDZCYjkycUU5UnZqejFTV2d1OFBzOEdONVAwZVBWSVJSUTR1a3lWOHFDbHA5Y0FjWXVTdkM3d09kS2NOMzR5QUIwdUJPTC1FNHNYVDnSAXBBVV95cUxNZXZJWEl3Y1lDbkFadTlqQklQV3pLRmpvQzN1UHNXbExQY0FvU05TajFwaHREalVxN0R5Q2pKcjFYWEdMLV8wRG1TUmJmcEJiQkJuTTZxMXNldHk1Y3o1b2xKYlA5LWNRT3VwbE0xWkRG?oc=5",
-      "published_at": "2026-12-28T18:52:00Z",
+      "id": "b6aede0b4000772b4a2076c5",
+      "title": "Critical News & Insights on European Politics, Economy, Foreign Affairs, Business & Technology - europeansting.com UN envoy urges stronger protection for children caught in armed conflict - The European Sting",
+      "source": "The European Sting",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUFhMbEFNWng0VklrNVpMSGdwWVRWREJELThYZ3FOaFlaNmhHUFhqejg0R0tLSnJnaXBDNmotMlZNX0FJemVHRGgyeEd6bGotSjR6YUNNcTBUSWMxV2stM05zZy1jVUNzMm9FMHBKMjFWaGZSN0dOc2loWmUzYVRZY0xTVzhENkFObDU0SUhRVFlFb09QeEdEdVFQQnVxc3MyZGhBVWh3?oc=5",
+      "published_at": "2026-12-29T07:43:03Z",
+      "label": "background"
+    },
+    {
+      "id": "8b0b30f541b1c37f24de2235",
+      "title": "Russian drone strike kills four in Ukraine's Kharkiv - Latest news from Azerbaijan",
+      "source": "Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GUU1OY0lYUkIwUkw2dFZUaWNGeGVSM1FGSHZrenowZlZteDBRclJIMzdpU2s1aTFDdlMzZllIVFM5aGU5eVo4WnpneDJVanU1V29vSVAxbHUweU13X2g1OTN5SVZSbW9HWHVOSTNiTTdtZDJkQUxSZ01qVFJFQQ?oc=5",
+      "published_at": "2026-12-29T07:34:25Z",
       "label": "reported_fighting"
     },
     {
-      "id": "27100f9b80c1d04297351f36",
-      "title": "Ukraine’s Defense Forces in 2026: key operations, technological breakthroughs, and Russian losses - MY.UA",
-      "source": "MY.UA",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblVPN1lST2kwWk5kWXJ3NXprQlNLT3V4TGl0Z2FkMWVpcEtTRzlaaE1QeXg4aG15S2VKa1hBOElOWUc5SFV6SDdPVGw2S2Vta2V3QU1YVmZaU0FScnE2dkh2aXB1Y2IxVkU4N1lqcmhzTHU0VGNJbE5DSWRNc1Y5eThBc2FGQjZMNUdaTjd5RF9Nc1docGRNa2JiRGllUFFsLTRpM1VNSjZMYlZDQWhLd25nV0Rfd21oRlM4MkVQUzMxckp0ZDBHVDF1RdIBzAFBVV95cUxOODdGVVp3OWJZd0JET3FRSmJmT29LZmFESW5wemVxWXN6S2xLa2ZlYkxvQkdaYTJ0WUh5NEkwSWNTdWtMdTJKdkU4eXhueVNxdWR2TWFyY0hWQ1Q2cE5kcmxOQ2VxeVY2TjAtWlZ0U2dQSWdmSUd1bEtwVFY0bVpuaDZyTW1xOXBWaVBJa1NnaUw5Z0dteWFiT00zZV9zRkF2ekFwYjI3NHg0bUctYjlJMHhRTGNTS3B6dy1OaHd6OFlPVXlvNVQ1TGJ1dmw?oc=5",
-      "published_at": "2026-12-28T18:48:56Z",
+      "id": "0bccbfcde65791fc8eb823f8",
+      "title": "Daily Update: Russia Loses 1,614 Troops, 11 Artillery Systems and 446 Drones in One Day - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTkNKVEwwNUNyZ01XRDJ4TE5NZG9DWWhzNTBHTnoxRmNRdUhleGUyVEhESGRlSndGa3gzRTZTejZ4SFpkZU1qMHY1Vk0ySF90VDYzaWpUNnFoRk9uM1FZSFFvUUdsY1Y4c2s1ZDYzeHlsS1ZMUW1QcVpQWTZLWVBjS0JJOGFTYjdXR2liWFFmMU1hM3FSeVlQdVBRMi0tSklRd3VhanJqX3lrRDFYaGNNNG1uNEFaNkQ4eEhFOFFPTUpnZHR3bFlJc05SMA?oc=5",
+      "published_at": "2026-12-29T07:33:05Z",
       "label": "reported_fighting"
+    },
+    {
+      "id": "5aa151529187a7b922451ea4",
+      "title": "Sailor dies after drone strikes ship off UAE - The Independent",
+      "source": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRTFEOXlkbWdPbERKZlpJazY5WE1wOUYzd0x2d0ZGTG1aZWxwY0l1NmJOM29faUFMOE5IVjV0a01neTh0UmVKQkFXN2dwZVR1eFRFSm0zNm91akNMR3g3WHdSckMxQWl6a2JLZ2pDVW9wQ3pPNlBMd0tEelE3bHhnOEVZSGRsSmhUWmJoVG9Bdm5aaFU?oc=5",
+      "published_at": "2026-12-29T07:32:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "70ffa042f42e29f947c7dc19",
+      "title": "Mahindra Defence Systems: Company History, Products and Partnerships - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RZ0R5cWtnb3dFYmwxMmNqMmFRLUZmYThBZjhuOWxRTWJPQjBXLWFhMFp1U1RJcEJ4OHl6WENMc2NLZ1U4bWtZRmlRMy02MlFMSndBM0FYWER4TGN1eE1HdnNja2k4TVFDYmxyNmZXZEx5Y0JqWGdNc19tZlc1dw?oc=5",
+      "published_at": "2026-12-29T06:50:00Z",
+      "label": "background"
+    },
+    {
+      "id": "a85ae44487f6b2526f3aaa66",
+      "title": "Indian Sailor dies after drone strike on ship carrying 17 Indians near Gulf, saya Sarbananda Sonowal - The Statesman",
+      "source": "The Statesman",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS0hiazdPemxOeUM0SlBudnZLSEZaNzZPTExQM3FqRnBsYS1tMUxNVTZ3ZEkxZWdMZkp0d01vZzV0R0NUcENacnc1N3BlYk9JeEIwUDlkY1pFbFV5c1ZBT01xMG1hUWJ2S3l5MkxuNHRBTEJkT1hITmU2Y01vZ05FLWZGV2FoNGFHdDc4ZUM3Wm1oMWFRUzFLX3NfTF9sVlJHaDFYckxwLVY5Tk96M1J3bjYwNHkza2dEelZaMTR4dTNnd1lOY2trTnBwcFVtYUdMc2ZIelZXOFEzanNiNkw3czN6SlXSAeoBQVVfeXFMTkRQTVByRHJZUFFyRGhGVkd0WGF1V1NOc1dyOW1LbDdERUd5T2tOMzl4Q1Vrc2RabEFFQ2tIY0NnMjBVVXA3a1dkd1pGbFhydXB3SkFrV2NGcVU3ZFRBSHhqTV9lQjk1NzkyaG5PeHh0c2JQeXZlZURIVXZscWNSeE42LUZJVXR2eEdoVnRhU201N2hCX005N3BOdVpGWFJMNFpSWllqUkowU2ZYb1A3M2FRZGY5WXlPd2tGRzFEejN0UHhiTGZWYThtZnZwMk41TVNraFhmT09RejZObkw3bmE4WVZFMXFPZGVR?oc=5",
+      "published_at": "2026-12-29T06:43:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "3d98b2bc9aa0418e31fcd17d",
+      "title": "Four injured in Russian attacks on Donetsk and Kirovohrad oblasts, drone strikes business in Poltava Oblast – photos - Українська правда",
+      "source": "Українська правда",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KbGk0eUJKZWZRUGxJRVVZXzRXUFByeHdQMEVNdW9ZVWhEZ1h6NUlyZkdVUXJGTDhlSTdYS28tZ3dELUV3aHJoRVQ0OVBGQVBxOXg4SW16S3Y5ZmQ0WXFxajVtZU4?oc=5",
+      "published_at": "2026-12-29T06:21:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "5a6ca1124aedea585123131b",
+      "title": "Trump Under Pressure To Justify Cuba Strikes As US Officials Cast Doubt On Drone Threat - i24NEWS",
+      "source": "i24NEWS",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT0xvcVd4WG04cXVtUWtQcURPMmlsX1VsSzhsRlZPQXRLM3RPQWFwTVhISGUzYTF0RXoyQ1J4T01tR3VaNHJzZ2FoUFlrQmdHNW1pUTV2VEg0Q0txSEpsdXdHcTJfblYtNkt1SjQxNnp6Umd4VUdQa2dDSnZZa29IbjRnMWdwbFBEbmZ5Mmt0ZTNCUXNmZ1U0QllsWDJKb3BSS2loaFlGMGlwd2dTUGZ4cS10eW5pbWdXdDUwdURGYXdMcWRSTk9FTjdseHMxVHU5bGZsRFI0b1FiRjlWVzVF?oc=5",
+      "published_at": "2026-12-29T06:14:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "2250aec8a369398503a64691",
+      "title": "Drone Strike Near Hormuz Kills Indian Sailor, 16 Other Indians Were Aboard Cargo Ship - Swarajya",
+      "source": "Swarajya",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYWJaNDZySS1icGd2M1pGclBubEJidmo0aE82ckJfVUtTRl81dVZ1R25mRjYxTGxEV3RmYlVSMVlyVUVkWWppRlhuTVRhSjhTYjRKd2hoVlA2a2tGX2dfdndNeld5ckdFeUNUN0NycGRTY3pMazlkRnpIVnNjVGg4azNna0hEV3dnSkRPSi14UzVDLXVEVXBJazJmUm5mVDhEeTM1THgyNGtLWWVMNW01a2xkWnJIS3I2OXhV0gHLAUFVX3lxTE9MSk5XaWtYajZHM2pjQmJ3TmVLeERnb1Naam9YalhibWE2eFpEMjJMRjNzMzlUcEwtR1R0ZzA3TU5JVjJwdWtQaUtkX3p4UG9ZNkQwakM0TDkzUUlmVkdYOWpTNExaeTJpUk4yRXl1bHd3YjBaSV83S2xuSWlfaVBzX05VY0xINjZQRDZ2RUFQZDFvbVkzWDllUWxZeWpjRl94bWFTQ2RmRHMxSDJhT2ZGZ1dRbmhEWUZmXzNkdEoxRHU0T0pJSU8yc2Vn?oc=5",
+      "published_at": "2026-12-29T06:06:39Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "3e2d201220807dadffe01510",
+      "title": "Russian drone strikes kill three, injure eight in Sumy region - Ukrinform",
+      "source": "Ukrinform",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbFkyVWlva0hYSXQxcWlxcTNGUDRleFhHbVJtS29xZEp2SmEzTzl3dzgxM2NJb0lodmExLU5Rblk2WlJFT21ORTZMc2hROV9PNm1SSEMxZWxWQ2lpU09CUE5aeXJBR0xKejBnOTlLYS0zeDR4TFNPQV9pdkVMY2ZMOEZSUkhxaXlpdXpGdURqc1hRYUdkVUwyWHEwd0Nza1IwV1VnRnI0cDlDWlYwbnlZ0gG0AUFVX3lxTE9vcUlQRnVpT3ZjT2ZiZWpnY1ZpOHI3WmFPYW4zSENCQ3F3VEg4MVl5dGhvd1Q4WThWdHRRTzZFMDhBd0NfVXpiQnplaEY4Z0pndm82YThOcm9LQWVIS3dGSlBWNzkwUU9VSXowWWM1N0xrc0hHMjhBeWFwME50QWNpcnFVTWpqR0ZON1RxWkVTdGVtakJJN0JLcGEyMzZ5QjhoYXZRTXVzMGluTktSb3lId2dBcA?oc=5",
+      "published_at": "2026-12-29T06:00:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "2258b569c219732cc65ac7ff",
+      "title": "One injured and fire breaks out in overnight Russian drone attack on Kirovohrad region - UkrMedia News",
+      "source": "UkrMedia News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRXRZX1FDdzdqeDhFWHpTZXRtSVRicUl4ekQyeGZscm44ZzhpakItQVEtSWcyUXM5WXJfem11NlA0bVl4VWRrdWhFUnNyY1pkVzlGVEpubi16bUJYZlMzU1Z4dGVseS1wQWt5SEVtUktCR254WDhoUl9xSHJBWkEzT3NB?oc=5",
+      "published_at": "2026-12-29T05:51:34Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "d84e9e1a06cc65ecb048dae9",
+      "title": "Tragic Drone Attack Near UAE Coast: Indian Seafarer Killed, 16 Crew Members Safe - gtmn.in - Howl.Link",
+      "source": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBxQXBtLWY4VWNsNk9XZ3ZrRzRHYTR5eHI5LVkwMk5XVkxtZFBxcnFLdGFYNFM2LUhTRGtj?oc=5",
+      "published_at": "2026-12-29T05:46:05Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "6d490ae16c2e6f9b5b596299",
+      "title": "UNMANND plans for Commercially Deploying its Aerial Interceptor System FURY - Bisinfotech",
+      "source": "Bisinfotech",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHFGY2ZnZjY0M1RnQmMwYUlTX1BYYnJ1a2EyQTIzTTZuaE41dlhqZkZySFdRaUJiRE9qLXlPaTRTYWw4TkhLemcxWEI0eERUUEdOUnR1VGtWTE5hNU11YUZlaEh5UGZPQ0M4b0o3TDBwWVBEbUFGanhZWFVvWVppRjhsc3ZDZUtlY2pXQUU2M21vRng3Y2RDT2VQNmstVFl5ZER5eE9IMA?oc=5",
+      "published_at": "2026-12-29T05:19:52Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "e1bb4c0ca5c4248fea2f1bb9",
+      "title": "U.S. Strikes Cuba, Targeting Alleged Drone and Missile Program - Asociación Almendrón",
+      "source": "Asociación Almendrón",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQlNVUnZrRldMQXhiR0hLYUlRWnItVTNFX2pOZHVZNXpfemQwNlBEQUFTZ1BrNmFrZ1o0aVlkcjV0Rk1BYnI0bGtuSTJaTkdKNzcxZ3ZVTkxhMUFmUzZpLWJzcEw3d1R0a09lZVA1dmFDeFZPbUNFQWJEZ2F4cVZmYjg2bzNuRVJOa1dkbTEtbjM1cFBYTVlNXzczOA?oc=5",
+      "published_at": "2026-12-29T05:08:39Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "5c50eceac04e4bdb5459f8a4",
+      "title": "Ukrainian Border Guards Strike russian D-30 Howitzer, ATVs, and Reconnaissance Drone - Defense Express",
+      "source": "Defense Express",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFMyZzQ0WXhFdmd4RDVLd0lONHNDT0w1enpxaG43NHBFaDg5c0VkUWhta2s2cTMxN3lITl9sRlh6V1pBSGxDSERZaExqVFhyUjJESUptZEI1WVZ4VklnLVMwU0hqc05JQmxocGdhTS1zSGx1QlBMR29qdTdQQ2pCLTltRVZXRTdPdFNCdDFEVDFuOEtqWVZMSlotNUdaemxzODNVcXI1cDlPeGVDYU8xLTFfZGx3ZWREQmVzaU5HbFNyUQ?oc=5",
+      "published_at": "2026-12-29T05:04:47Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "4db5533d7b1948ecb9d5dc13",
+      "title": "Buy American Act vs Berry Amendment: DoD Rules Explained - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNDBuVF9IMTVYajEybVM2TVhwVUlScUpCbTRLS24tTTBialhVQWxpN1BDelpNQTJZUXEzOHBRbG9DSGYwTDR4WEtoaVpFdXg1V1NIbUN6QXhyZU9lSDR3bUUyemEtcF9MVDZTeWNSeml1RlNkUmdyWTJaNHVwWHNLMHZFVmR1VWZEeVE?oc=5",
+      "published_at": "2026-12-29T05:00:00Z",
+      "label": "background"
+    },
+    {
+      "id": "e4fd713c11b21208129d4834",
+      "title": "Master Sgt. Nicole Amor, killed in Iranian drone strike, honored with memorial highway in White Bear Lake - CBS News",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSDFnY1BUaGdYTEl4bDdQQzVrQVlfVk9GQVQteHlRcWtXUWYtTDFjWXVwNUxMbmRiVVpadkk4azlqOE5wZFhYLUZXUGY1LWtqYTF6WVBTdmkzUk9kUVJvZEZEeWdhcWEzNHl6VXNnelJaX3JIa0pkY0tjR0pyenZQbm9SbkJhVU9TY1JqYnRFNGF1YTVFMk1VYUhOSjE2OXZySnN4Vmh1X0ZVeFVsemw3NDVB?oc=5",
+      "published_at": "2026-12-29T04:52:37Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "d302ecd15b992e4bc5bcf140",
+      "title": "Ukrainian Naval Drone Strikes Pier at Occupied Yevpatoria Port With Target Unclear - The SOFX Report",
+      "source": "The SOFX Report",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObTJMRksxUFhDalBMdUlONDNyb09TQ0tkNVR3cXZhOUI5TkJiT29XdVpqUF9abFRWb21yMUZ1dzJxa2RueHd6Q0JNek96TGF2QTBBdFJVekpfdUVGSEJmTzlxR3RSaUpweDg2M2VpUVpGb3NFazFCaXpLa3JjTjlGd2o3VWNzczJ1N29Ob0RWQ0g2UGdNWFZSdFFWcjBsR2dFWUdSaW5VNA?oc=5",
+      "published_at": "2026-12-29T04:38:14Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "546aa4fd45f87c5b05ce2371",
+      "title": "Sailor Killed In Drone Attack On Vessel Carrying 17 Indian Seafarers - NDTV",
+      "source": "NDTV",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMktnYVowZmxXRnBXUV9XOUE4bHN6ZlZDN3ByNnI4NHpEQzdibWh4anRUMTdYTEdkd2x6ZU9PUWhjOUhtZy1qQkJYTy1XbWRBU0x6b0xrVlpmZVlUOE5oMUYtelRaem5rWWZRSEJkMEduMFVTQVpZZzA3TXdHUVh4RG50NFpTa0JzcEVBeW1OTmw0MjkyYV83SmVIUFEwVGhGaWl1a0NFV2Jra19TSXfSAbYBQVVfeXFMTWxZUDdHSURyWWppaXNWWEcteVF4aFZwNk1ZY1VJVWprTDE3NnJsZ3FLdWtub0xGYm5LQ3B0NFJTTlJGcWNTbDZQT0dpV3d5RmExMHpsY0tWQlNUeU9QdUdUSHZXaXpjdU9PXzJWa2ZaR21aUlRhQVJpN3YxUGQ1enBiQmRvYjVfcnRvWm1OR2g2UVpFSW5GeGRnOHJrRnpLN3pwTXd1NVFralVhMEpiWTZ4cFZOdFE?oc=5",
+      "published_at": "2026-12-29T04:34:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "b675b107017993b003dcdc6f",
+      "title": "Yemeni Military Commander Leading Anti-Houthi Operations Killed in Taiz - The SOFX Report",
+      "source": "The SOFX Report",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb3N3LVRLWTlOMnlySWVUSER3dHpQSDFIUTVieUZoMFFQMUR5OTVYWjZkV1IyMFhoN1pjcU05bTRyNWpZWk5fQVRyVWQxVkVPRUxiLXZhRUVzSjdybGNPczJqcWFpaHh3V2E3bG1GMTN6RV9Gd1BSWVNEeU84NldhM1JMbnlWWmI0OHV2emdLUW5aMGVkcERmdQ?oc=5",
+      "published_at": "2026-12-29T04:28:14Z",
+      "label": "background"
     }
   ],
   "test_macro_f1": 0.6219205630970337

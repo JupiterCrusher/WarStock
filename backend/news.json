@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T18:24:17.832047Z",
+  "timestamp": "2026-12-29T23:59:32.278143Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -18,22 +18,222 @@
       "items": 106
     }
   ],
-  "archive_count": 4954,
+  "archive_count": 4988,
   "window_hours": 24,
-  "story_count": 89,
+  "story_count": 91,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 36,
-    "threats_buildup": 14,
-    "reported_fighting": 39
+    "background": 43,
+    "threats_buildup": 13,
+    "reported_fighting": 35
   },
   "class_shares": {
-    "background": 0.4045,
-    "threats_buildup": 0.1573,
-    "reported_fighting": 0.4382
+    "background": 0.4725,
+    "threats_buildup": 0.1429,
+    "reported_fighting": 0.3846
   },
   "articles": [
+    {
+      "id": "be24ccb5b1ad2a8694aa3fb8",
+      "title": "These three border conflicts could erupt in 2027 - The North West Star",
+      "source": "The North West Star",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWDF1bmZvQkZ2clJpdG5DTTFlTzdaMDBDbHBWQ2F3ZFA1TURlVEhrN1FMZUhhZG5QWVlONnhtQzZaSkJnTkwzSGJUWGlwekt2TU1VYUJ6Rk5ZZUFlRzB2VDZMV3JJRy1reVA1Ni14RXN2LUVKVG5tbTBVZjNLcm41YzZEbnZqVVc2MmtkWFNxTWpJT3ZkaWhKVU1DcU5GTUxja1haLXdfcmM?oc=5",
+      "published_at": "2026-12-29T23:38:38Z",
+      "label": "background"
+    },
+    {
+      "id": "164aba721c9a9655afc262fa",
+      "title": "TAYFUN Block-2 Passes Salvo Test, Block-3 in TAF Service - Envanter Medya",
+      "source": "Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM2VzeXRzVWxqY3NJelViNHNFQ0V4cjNMRk5LdEZlSGF3Z25IRG1YcDhpMDFhQjJRMjVQeUc4TmVlVjdsQzFTRmk5a2s4TGlEai1UUnI4QUUwSFo4YnhlRjNXYVdjd1liQUJ5VFY2eHk1cGJvLUNmdmtkWlpyNUJlQ3J3?oc=5",
+      "published_at": "2026-12-29T23:20:08Z",
+      "label": "background"
+    },
+    {
+      "id": "a6f5c485287f8f263930f5ea",
+      "title": "Russia attacks Kyiv with ballistic missiles, strikes building - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTJsaXJNcmNJdmdLMEttTmZSZ0JsckJ6TlRCT196SE5ORDRCMjk1Rm9PZDZqTzVhYVdiU3NjTGFoWGRWbFFxNjNKcTYtcjNUUUpOYVRRQkctS1FEdnZJV0Nac1pzRG9CeERtWGxJd09jdFBUaWlKU2g3TFJvVWhiRjVrb0Q0dnlpVWRZM19SbnFmSVE?oc=5",
+      "published_at": "2026-12-29T23:18:46Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "6e84e32c246bb4410083955d",
+      "title": "Israel Reportedly Warned Trump That Iranian Drones in Cuba Could Be Used to Strike Mar-a-Lago - Mediaite",
+      "source": "Mediaite",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc1VIelNQQ3BkQ19uUXFCXy01SjFiM2Q2TXdwUWJUT0k4aUZ6cUQtYy1aYTZoQVVVMmt5MmpQZU9BSHdlVW1jMF9mb01qSlhnUnZZemI0WG84anM4SzFTajFGYm1WOEZJREhsNG1sUFhtcGZnNS1PQlNGeGpMSEdsTHZ6LURnMmh3LThKdDY0aUx2bDZwbUd3WlVLZ00tOXlTb0FmS3pHRXQyaGJEejJURzJvWHpBRzY5LWxHa1FlZlI5MGs1ZUg2MEtaa0JQTGs?oc=5",
+      "published_at": "2026-12-29T22:49:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "702cdde3b4f1c2292e21d0c6",
+      "title": "Trump Was Briefed on Israeli Intel About Iranian Drones in Cuba, Sources Say - Haaretz",
+      "source": "Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLU84OFFWNzVlbDVJSEhuY0syZ0s5UzFxaXB1VW4tNlZrbm50WndqWS1qczllaEVjOWJRQmllRGgzYjlKZUpHWHNHa1g2eGdabFhGbmtIVjlPeVRDekIyakFmZUZZSzV1QUZPVGh2bTFIUVhUN190OWhhR0duaTFFMm5CU3JwNmVmWThGdVJ6eVo3NFFoR2oteFhnUkhaS0J1dmhCM2FHbThuU1I5MU8yVTRvbmVhNndzdy0xNXZNWkdTaXRJSjUySmEzN2s2TGtfQUFIVlhXZnpXMGFtcmxBWFBtSW1HODQ0V2pIZG5xaTJiN09IQlJFeUtn?oc=5",
+      "published_at": "2026-12-29T21:54:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "1e62568566011766147a37d6",
+      "title": "Ukraine announces agreements with several countries to supply new interceptor missiles for air defense systems - صوت الإمارات",
+      "source": "صوت الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMDZXaXpyZ3JkeUljRF9qTm5BRENMREVUWXoxcHVSRFJyME1UbWRVZFFpMHRjeTVSaUN6bDFud0VkdDFxRDRLVE5wS09TVXVwSzBZWlU3alFsX21JQ3BvYWVyVnF0MHFBbUJ4NVQweGhCOVhxN3BNU0p6a0V6VDdESk1nYXR2R2ZIbHpPdEFFTF9LWTFTdEp0clhxYzFVeHc4Y2hnak9jN0dBUG9jWUNfMGM2RUZxemVOQ1NMdXlfem5OWmhYVTZ5bE5QRmRscUppbDczQW9hc280aGNBcW1EOGxIWXl3bjdObkxFLTNaU0VWUEpB?oc=5",
+      "published_at": "2026-12-29T21:29:30Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "6cb186fd9a7df77c7c5dd2c1",
+      "title": "Drone chief calls Ukraine's reliance on Starlink a 'warning' - Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXR3dEdQbTlhSmpTSDVTOE1IT1ZuMmxYaFlFWnotSlNQUHhmTEoxMXpqcFFLZGRxWk1jaF9uaEVCY2FHRzVsbEpUMDA3Yml4N1l4YUJRaDhaYzlDOXRRX3VwMEd5dG5Ta3o2S0VtUzgxOXdJZ0JLZ3owYTVQS3ctVFhUM3FLZGNBVjF5a2UxalJtZXVxQTB2bk9HTHNjU1pWZC1laDlIMmpuNGpE?oc=5",
+      "published_at": "2026-12-29T21:17:15Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "424ac025cf9e14c56f981ae4",
+      "title": "Israel's Rafael seeks multibillion-dollar role in US drone program - thecradle.co",
+      "source": "thecradle.co",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUC1RSlVNR0F6cXh3N2J4dG5wdEpFd0x6djZPRE9QejZ3ek50XzJ6dUk5VTk2TG1sM0VMSEQ4b29XdmRwZUJ4bVVUY2pjd2JVendBRHFEOFB5WlI5aTRZRTVialZDWDR1ak45OC1iUTB4VDE0T3p1WTIwTEdwSTFYQ1IzcXlLS1ZMUkFaX3NQMmw1ckNEalJBbWFRMA?oc=5",
+      "published_at": "2026-12-29T20:45:32Z",
+      "label": "background"
+    },
+    {
+      "id": "abcd2d8a123eb5c2d2e846fb",
+      "title": "Hegseth’s father criticizes Fox News reporter - The Hill",
+      "source": "The Hill",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeHFGMXlrdlhmYmZ2V3VzNUwwMFh2anBVQWd5TjRHc1BSa3lKY2k2ZkhOUWJUc2ttNFJlak96aUlCZF9maU1UMDNZdTZEMnlkUS1aQWUycVZyOVR5SkdCUnBVdGlqRFdJZHd3TUE4YU1sZVhWN25SQ1doQ01hWGZtT2kzREtiaTlfZllUcVFuajFCMVcwbF800gGcAUFVX3lxTE1fQlNORVBKeklXV3RXdUpkVWVrUkJGcXBDVTdYdVlobmxRNl82cW9fRjh4N2VKYWd6TWo1QW1Xa3VqX25rLTRIQ2tuVHZYc2lTNnFWdzBPUUtyQ1JISFVmTThzSk1Vd2I0LVEtdEVlSWV4STdpbGlEdDNpVXMtYXJYRGlYSzUyM19IRFlGMzRGWnZWS3ZZemhxWXR4Tg?oc=5",
+      "published_at": "2026-12-29T20:43:00Z",
+      "label": "background"
+    },
+    {
+      "id": "c4f80d8ad581d0747e50db7b",
+      "title": "New satellite images show damage and destruction at the Cuba drone facility hit by US strikes - Business Insider",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTjRycGhUbWhENmVFUkpFMlJZNFlDTndGeVF4VXBEcTN1SjJ4MDlZUDBoU2pvWDVBLUF1V194U0FVUkh6X3lMV1ZuVjNwcFNESzkwVGtnOGJsZFF3V1NBRHFORGdfOTBnRTBHd3RSR1lLYlNXOEF0OU5tSm9RbVhvREc1QlNVZmNJWUJrNHVzNXB5ZlY4Z19laU9lX0U2a3lyTVA2Q1F3?oc=5",
+      "published_at": "2026-12-29T20:34:00Z",
+      "label": "background"
+    },
+    {
+      "id": "22fe283b26ea55a85aa00377",
+      "title": "Russians attack Kherson with strike drones: high-rise hit, fire breaks out – Regional Military Administration - Цензор.НЕТ",
+      "source": "Цензор.НЕТ",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2VmRjJ0aXFnQ0JUTG5odnFSQUJ4ZXUtZk84Nk1LZ2lEdFliWTVYNEtkQ2U4Z1RscDk5WGtYZE54UTZhSndCV0ZjLWNkYzdFMEhQTTI1dzRWQWZLbnFyWTk4Yk1ySkh3bTZ3VnRreWZIRU8xWWZLZTFxeldxazQ1MXc2UEZHQ0l4THRxbi1JREVNNzNiQzNnc3JiNlI5bTNyNzhqMEdZTy1uWXNldzhmZ3lGdUxPWHJkM2s4dGI0b2R4X1E?oc=5",
+      "published_at": "2026-12-29T20:33:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "881c5376c078e9ec29ebc3f8",
+      "title": "Russian drone attack on Kharkiv region injures 7, including 12-year-old girl - UkrMedia News",
+      "source": "UkrMedia News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc1JMcVNWeTNLLWt6WGpjcGVsWVgyTGpIRUFXLXhRemp1eUdnRVY2X1llaldaN3hUSW54MjNCZzJFek1zSTFtakUyYnAyTDU5LWZuLVlYWmU3c1diVS1hOVRGY01LQU5GaW5jNXFBaTlubHlicGU3UWNBeG0xR05aQUtaT3FpQQ?oc=5",
+      "published_at": "2026-12-29T20:07:46Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "41619676e3ec9d5c02ce99da",
+      "title": "#Video_News:- FM Gedion accuses #Sudan’s army of seeking ‘interstate conflict’, urges end to support for #TPLF - Facebook",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZWdtZFFWYUlmOXRidnphdE9JTFp0ZXl5bWJzd2k1ZFJYWFB3M3B5ZkRKQURxb2JneTJwczJpblItNDhNQmEtR3lvZFgtTWtfRU11SDNlRTN6M0dEUUFXVTJFa2o4N21SRnJaZ1I5ejRBdFZrMjh5ak1xVFBxZGwzOFB3cXVzN2pmMGFoLVUtMGp1Z3RvVWZOc1lmdERiVFA1dllZTHh0Ny0xOW9HdmlVNXVpeHFFUVNkTXJSaER4YkV5aVRoMGZnTWkzNXNxVjlKR21qLXdhMG16U0Ytdm80?oc=5",
+      "published_at": "2026-12-29T19:56:36Z",
+      "label": "background"
+    },
+    {
+      "id": "272a473402713f568051d53a",
+      "title": "A vital energy corridor runs just off Cuba’s coast. Here’s what’s riding on it. - Fox Business",
+      "source": "Fox Business",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY2p5YVE0dzZUVHJIc3Y3bDFYZ2dXc1V1d0dZMlp5UHNHQmtRMjFlS2NzWGlOQmJJU2xvOWRscjVfdXJqTUN6OUJqWTJKSk02UGVoR2EzM1hVWGVLbVJLUU5ZZTB5UWdveHRCd2lZTFlYZ0w4LUh0WDFFZUN5REpYNVI4VFRYa2pKbzRxb25sOFk1NDNTSk41U0s0X1hOWkU0ME85aUhxd3rSAa4BQVVfeXFMT0RheWlzMEZvM1pnQm1aZlcwV1hVVi1hQXp3dno5YWJSMGpVbUh3NVpvTjd5SE5ocF9LNW44cFRIRGRiSkRNbXlkVmxvdG4weDRpOG9aZkpkYWwtX1JvY0xwYzVNRjgyM2J1RTY0eWtzaE9ZdDNfcU4ybjVKckMxTEp5bktQcTg0aXI2b2FheEFxRGtCbmZvYUpiaXFtYk9fai1GV29TME5HakphRjJR?oc=5",
+      "published_at": "2026-12-29T19:49:00Z",
+      "label": "background"
+    },
+    {
+      "id": "37125aad9e7a973e7ad775bb",
+      "title": "State Department heightens travel warning for Cuba after US strikes - The Hill",
+      "source": "The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONkRicHR3V2lodHRaTFJscGFNWkNfX2RHaEhoOGU2Z2V0ZTNycjZlT3ZyanlNWFBUMmpIbGs5VXpGMlY0MEpWRXNnUGlUWDlGNXdJN2I1bTg3cVN6Ml9fYTlMLXRaMWNYV0FHWllyTy0tVm9OeGEyNjlFY1QteVVVUFg5V0Jtc1RzVTVXY2JBZFkwNWt3ZmJwWDFnOC1YdmRyNC1JNmpwaERjTzjSAbABQVVfeXFMUGZtekE2UlZWSzFFbXJ3LWpmTHdTa0V6VlEwZFUwTHRkdVpabkJmbUdhUEktVnFXN0M4NW9aSjRVTjJZV3d3Q2VuWG1RczJPcEtzZy1fVVY3ZkdxQnZZSjZMOGlia0pDVEt3MEZMN1lTeVkzTUk0cDg3VndSWkQ4aFlwcEpJVTBta0xNeFpPNnliWHh1ejFlNERsdW1waS1vd3dfaF9xRHVaeEh0MUNlSEE?oc=5",
+      "published_at": "2026-12-29T19:27:00Z",
+      "label": "background"
+    },
+    {
+      "id": "e743d44a7c924dc57d146577",
+      "title": "Russian Drone Strike Near Sumy Region Bus Stop Injures 2 Ahead of New Year Truce - Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3M3hNdGZyeWhCSEd1bnhaaHJMTnZCWDduX2RyUzZNcFpLS3p0OU9lZ2ZXVVExbEQ1aUoxZ0l4UjNWUG5qaXVaaUN3MA?oc=5",
+      "published_at": "2026-12-29T19:16:08Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "fa3f32079749afd889aafea8",
+      "title": "Sudan Army AKINCI Destroys Another RSF JY-11 Radar Near Ethiopian Border - ClashReport",
+      "source": "ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVlBfTU9DdjZ6NklKUzZMeXVGd0Q0WFpVbk9Wd0tlbHgwSGtZNFJib0lhN3JTS0dfb2t1bXdaQlktTWxfZGhaUGFvT1RTVzZWTUt2TXhicHpCN2RuN2ZzRXNnMTh3dkM0Z3hJWWE0clh6LU5ZS05KVmg3dHFHVHdYR3dyVk1DamJfa2xnMkhRX2FoZGdMUmZhRkp4bUxfNVpna2RUYktkOUJEZ1JkaFlBblJaRjgzVDMwcUl6Z3FRZHFtMDQ?oc=5",
+      "published_at": "2026-12-29T19:08:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "cb81329ae089412f70af9607",
+      "title": "See images of missile systems in Palm Beach to protect President Trump - Palm Beach Daily News",
+      "source": "Palm Beach Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaUtQbE5mNjI1aUM2SmRXYm51NGY2VlBEZXRoVEgtRk8weGtDa0JnMmYyM2hBcktheVE0QmV6dm45NkZHTGVnUnhNNmpUSXNZX2RmenZFVE82d3dkUDB6Zkg3SHRNaWpGYzZoY0JsWm4wNGhLWTJkQkRYZkhEcUNKaXRaeVE3V3V1TWkzM2xkX3pfR0tOQUZIakFUSGl2TTJLdUZIY2hIbjZ1TF9HWXZoSF9SRkVGVV82V1I2bXpVUkxlbEd5elN2bWpSX1ZJcTNMZUxlZVU0T2FCSWc?oc=5",
+      "published_at": "2026-12-29T19:02:00Z",
+      "label": "background"
+    },
+    {
+      "id": "8f171549ec5f262b25027dca",
+      "title": "Ukrainian missiles will reach Moscow, and Russia's air defense won't be able to stop them: what the consequences of the new missile strikes will be - 24 Канал",
+      "source": "24 Канал",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVMxMS05c0JxWjNQSkhYU05sNm9yNEI4OUZVOEJ4ZTZrTXlFS3AwRjFtMkN6elItZ2JPbEp5UVhNWW04SE52a3RHOHRWaE9welRSZS1KMlI0a2Q0Ui1qN0o0MHo0cVZMZFJmZlZtY3haYWlEOURoOFE3dnVFNXVqRk1PNk5odUpvcXZaZXRpbVhJUVQ0c3Jyb3hBRU9BOHRNSGVn0gGoAUFVX3lxTE1uR3pSUkozaVRQV1ZGN1FCSldkV2RmN0tWWXNzc2wzVGxiSGVPTTdYdDZ4S1hqNUF5TmU1czJzb1JCR3FaWWNPcHlSakhCbW9vbGFfdms1V1RDVVNMQmhUVUZLX2hTOC05NXU3bU0zREVMVXI4b21QZXNvTFdZbG1lRWxGb2pVVjBIMDhoc1hDRFFkUFRfYU9JeVgtX2V3bThKU2ZZcFkybA?oc=5",
+      "published_at": "2026-12-29T19:00:00Z",
+      "label": "background"
+    },
+    {
+      "id": "bcf3f3b4f2733fc4606e9378",
+      "title": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
+      "published_at": "2026-12-29T18:59:06Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "42ff004ed203d6cf4ed09f50",
+      "title": "Cuba’s drones could threaten US forces even if they can’t reach Florida, experts warn - Fox News",
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdTg0SDhBLXNSS0ZaTXpwbjFKTGphaVg4RXNUZngzN1MweldxQlhzOGs5YkpEbWlXOFVLN0JVSk53bE90NVRzYTd0bGNQLXliWnZObWkzZWFoekpFV3VLTzhnVWtoWm9OSUluZ3dhUC1kbXNuLUszZU5WREtibGhJa2NBTFhxOXpHM054d0NzY0ZRYkx3UWQzc3g2aUhYTmJWWGRVNFA4aE5UMGlfRHfSAbMBQVVfeXFMUElWeVNKd29JUzQ5QVpQc0hxRFdJZHd0SkNFT3VDMFdRWDluVXg0dG1xWXBqbGtlZlF0RFBJcnpjYzNTUlgtLXlSYmU4bFpCbks3UU1oY1VkeDM4cFNlbU1Vay1YaGtTVjNXWjZkMkJUTS1nMktYNzZMVWVaREFLeWUzcklBUm1oN1ViUTlPVkJibzlkWDVTTWM5LVZEWWRydjRuTjZVRkJGaWdhRFNoeWFNREE?oc=5",
+      "published_at": "2026-12-29T18:55:45Z",
+      "label": "background"
+    },
+    {
+      "id": "6b83133d3929ee4ddeeaeaf3",
+      "title": "Army issues solicitation for drone-killing M-SHORAD Increment 4 capability - DefenseScoop",
+      "source": "DefenseScoop",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmlyYkIyeVFReENPVjJNN3oxeV9CWGpVT1lRQ0lpS3hpYkFlWW5RcUtXTjRtNTBrZF91aTJ4NUFVdW0ta1pTQ3Z0dF9PNU5rSmROd25uSWdVUHBJUUN0MW1nUzl0akw0Q3Q0SzJ0X0o1eW1BSUpYQXNYMFF2T3ZsMS1MTG5FY2M4SEZrcnFKbVl3UHBEeFNEcg?oc=5",
+      "published_at": "2026-12-29T18:36:47Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "821958ffe16e5e593c4813dc",
+      "title": "Militant Groups’ Drone Attacks Surge in Mali - Africa Defense Forum",
+      "source": "Africa Defense Forum",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTm0tXzlzenN0MjNTLVRXdFljR1hVRGlXRjdENXpfSEVUbkxqNzBfSFFia21nRE1uV3FNbDgxblhlVV8ta3JCQWl1Z0Y4cVNXWlh1ZmdyMGlnZDhVRldWaTFhTEk1aDNMM0JPQ3JLdWxOcGlqZ1RZNTFVcDdCalE0R3FuYw?oc=5",
+      "published_at": "2026-12-29T18:28:37Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "830944c5bf5c9f4f94753ab5",
+      "title": "Russia and Ukraine set to swap 700 more POWs this week - PBS",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUFNaMkJzT0loYnVPaVFvQ1NzcW9hS1dYd21hQXVHYjQ4MXV1enFnc2dtWm9CSEZtbmNGYlJJOTREMTBiM1VfdF9KbE56RGZBYkhmZzJJcGRjX1NTTFFKVF84Tm9aWkpQU1hBcENnYmM4VFU0ck9XVGdBdmxPTkdUWjcxazBsdUdPaVdrZmVEaXR0RG8?oc=5",
+      "published_at": "2026-12-29T18:25:21Z",
+      "label": "background"
+    },
+    {
+      "id": "145c06df5462ec6fe6aa5824",
+      "title": "Seven injured in Russian drone strikes on Kharkiv and Liubotyn - Українська правда",
+      "source": "Українська правда",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMSFk1TkI2VnhHdTdxNTh6RjNETEVqeGNLZmIzekdHLVQ0RDRmZ0ZPeU81aWducUpZSk5aLWVGcXQyOU5OczFUci0tVm1QWUpSWUxiQ0t6R2hEV0prcFJCSGdIcnDSAXBBVV95cUxPRlpPTXVET25jQmQtUUpNRmF1c3B2SUkzRGZqalk0MktpaFd3aGE3U0pSTHU5LWVPajV4NUdxZUFmcGhoOEJaM3JuTHZoUzVRQkIyc1M2Znl6amR5MWpFVkw0bGZNTGVVQUhmVW1mcmF6?oc=5",
+      "published_at": "2026-12-29T18:14:00Z",
+      "label": "reported_fighting"
+    },
     {
       "id": "c63877bb4f2d49d9b6e4d984",
       "title": "Could Strikes On Cuba Lead To Extension Of Missile Systems On Palm Beach? - 1290 WJNO",
@@ -51,6 +251,14 @@
       "label": "reported_fighting"
     },
     {
+      "id": "f07ca9c8d0b4b5d32ac8f6df",
+      "title": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up? - France 24",
+      "source": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2tTbzhveWJqWDBDTnl1TTk4RGRZaVlUSm5rMW1zdERRcmhhaWJ4OVlGRTliYl83aDUtbE9mOGpWOHZQWEdkQ055QkRyNmwtdTlJcVVoLWZDVFk5ZzRjbEJob3RobDlJZFU5Rm1Gal9WQmRYYUFPQ2RXclRFdUxMbW15bk51elgyNmdYcG5zZ0FsX2tuQ3I4VTRFY2Q1R2hKNVAxSTNmNVlzS2NwS1JFaw?oc=5",
+      "published_at": "2026-12-29T17:56:02Z",
+      "label": "background"
+    },
+    {
       "id": "b5ccd89059e4872425d37a3f",
       "title": "The U.S. targeted Cuban drones. How sophisticated were the weapons? - CBS News",
       "source": "CBS News",
@@ -64,214 +272,6 @@
       "source": "Gadget Review",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUHNwbHlaWDdiMHRfcV9kWnFLRHJCTzBqa1ZvQzdGa3FvU0F3Z3ZaQ2lObEJsQjhOSHdrWk5Oa2JKQjNjWjF4a2JOZFlIMGdmcVUtWDF0XzZnYy1XN2pGMmNRcmc2NkJrMS1GTnpmV3dQX0I0YVo1bHVyY1lkYTkzOThPQzhpNEgwSTY0ODRSLXpjaWlkc21KLVVubzI1Y2tFZDBZNnRyTDFiRWNNdjA4b2poX0c2U3dYTG52eFlkSjVVYmFWelBxbjZoZw?oc=5",
       "published_at": "2026-12-29T17:19:26Z",
-      "label": "background"
-    },
-    {
-      "id": "35e5f96c0a819cd3182be576",
-      "title": "Ukraine secures deal for Patriot interceptor missiles, foreign minister says - RBC-Ukraine",
-      "source": "RBC-Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOWxrclViZ05BWm9FcWNFZkVCeVh5LXJGd3k5MW5NZjFzS3Z6OWRJei1QaUUxWGh6SWg0U0tSbWVwWkVBNUVUalFFemtKYkF5ZmZTUWN2M3JnNlpoUUVvendLd3A0RGtNdXRYLW9xVjJZZDFBalhyMlM1LXFPdDZpVjY5TXdTblRneXpEMkk3V1NCUS1BeTJJ?oc=5",
-      "published_at": "2026-12-29T17:05:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "840632e6344592046cd0a236",
-      "title": "The latest on U.S. strikes on Cuba - PBS",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VZjdYeS1vN0FFaThfN2NYQkRDalotcUZ5eU5MMHc0cWF3UHNtbml2ekJZX0xEMWo0eTE2X3lPdjNLeTBtUWRoVmxSeDBvVHVQYnhxbTdtdUV2WFJ5NWtHa1lxYWl1OUZHNUpyMEtVN2VUZkFncTZZ?oc=5",
-      "published_at": "2026-12-29T17:00:41Z",
-      "label": "background"
-    },
-    {
-      "id": "d8cf8f94ea5f2ef16c18f1f0",
-      "title": "Monthly Drone Report – Dec 2026 - SOF News",
-      "source": "SOF News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15QTR3b25fTy0xSERtTTQ1bDRLTEtZMTdJT2lyNVVUTXFTZ3FGNzZaWU1NSlNLdkw3dHRLOTB5MHkzVGFjQmNacHFmSzNYVFRueFpZb3N1VHVCZw?oc=5",
-      "published_at": "2026-12-29T16:58:18Z",
-      "label": "background"
-    },
-    {
-      "id": "031ea1b8b6e44917024d85d6",
-      "title": "Ukraine has agreed to secure additional missiles for Patriot systems, Sybiha announces good news in the near future - Українські Національні Новини (УНН)",
-      "source": "Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVkR0cGNkeXRDZks3RkNpTF9qWjl1YzkybUQwTUNiLVFxX1poMWExSmFRaWlXaDV1dmN1YVlLRmJkQ3hHVEJ5X01XZ0hJX2FhaGEyNEdXcGVCa1hFdDJMZW05NGRaOFp2b09lVjEySmNRazFlOWx5TnRnWE5UaTFVeE5lRGE4UHpDWmFlSnBkRGl3cmhYdmRnQkFHRHIwakxfaHNld2VtVmN3NXFGal82TjhxRnJLMVJydTFYTXprWUcybllBODRfa3RsRlZldkhkZU530gHSAUFVX3lxTFA0SU1LVEZ6NWhEbi1CMWx1VkxtNTY4ZEhoWEJ5Mkd2ZTBpaExYb25BRUtPaVJKT3FGNlhPMjI2Wk5DN3lDbFFlUFlIOU5rUTl6MTdWanBQamNkbVRWZ3c0X0lKcVE2OVd1MEF3RDZ6aHlIVXdKa1NkLVZ5TmhHVkZXRzU0MGc3RDZSV3hOMnpBd3BraENsWVJXdXVYdDRMNEJKVTA5NFpQdXhjbHNPRk9UeXR3dDRxNEhoVDdyNXJnN2E4cGUyWnVBN3RtYU1JekIxdw?oc=5",
-      "published_at": "2026-12-29T16:56:11Z",
-      "label": "background"
-    },
-    {
-      "id": "c29813d7cb45d70eaa58a67a",
-      "title": "Turkish AKINCI Combat Drone Scores Direct Hit in First ŞAHİN-SOM-B1 Cruise Missile Test - Defensemirror.com",
-      "source": "Defensemirror.com",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ucWJjd1ItQ0dkMjhlNlhJaGw4UUQ5aC0wTGZzYnNscEFLd2FNNW5UNVdRR2VBdXE1NVVSZTU3bUNnUXRxRmFHOF9fVnlNZkg0OUE?oc=5",
-      "published_at": "2026-12-29T16:32:13Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "ec5a2aec5d5bf81b1d09473e",
-      "title": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes - PBS",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS0paV1VBbV9mc3JVRG9PRG5nQjRHQ2drT3ZVVHBSSFNCYzBOSmFnbk9aSDhmUFFQenhlbWVDUmVaQ09EcXZxWXViSVQ3RS1oemw3c2p3VDNxMnhkTmpYN3lxY3BBRGRLOTdYRVJQei1TRXhabGl5NmZDcFdxcS1EUGpDUWx5dlVNLXUxV0wyb0hDZVgxQ0toYnJWSVVqOGxMYTF4Zm1NdzFmVXM5RjMxWUoxQzdHaS15OHhMZnh4UkhZa0tPQnE5STU2OA?oc=5",
-      "published_at": "2026-12-29T16:27:04Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "1c541a91a7655a8893bed064",
-      "title": "Could missile defenses remain at Mar-a-Lago in Florida after Cuba strikes? - Baltimore Sun",
-      "source": "Baltimore Sun",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcDctbWl6UHZ3bUZMc0R5c2NuUEhhNjY0SzhKVUs0MGsxamFXREM2UE9FLVpraVoybDhuZXd2N0toZTFIUXoyOXJOa05xV1B4a05NeDBFRl9jUVlOOC1lQm5WS2JQQmh2Skk1alU1cDBqaVY4VEYtODF3YVhWZllBWHRYLXR5UTVzZUNvOVNiSDZWOXNuc0d2WHFuSU9rYl9vUEsteERQbVcxYkdOZGlEdUd0Rjk?oc=5",
-      "published_at": "2026-12-29T16:19:58Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "36ba983e022d639822b39b13",
-      "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says - Los Angeles Times",
-      "source": "Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOblF4b2JFTDBjc0dTamZ3eHNkNzJ0QlJpQlZtNmNFNjlhYTNVSmtycVpnZUd6bEJIczNuc196QWwtRnBJUl9IQjJwY3c4VC1PR2xZU3hnNHVYWnUxVFBfMVBwbEZIZ2lnTldTQjlaMGlJVjRXUlk0a3hvcDhOeGZUZWwyTlJmNVAxZTBpa0xLZnphdF9xZk91d3Nta0NDb192RVJGZWxyR2ZnVm54MC12aGhfZnFrYVNoWHdkR1BlejE3WXN0UGhNTEZtT3JBZllV?oc=5",
-      "published_at": "2026-12-29T16:16:13Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "0283bd7d9e7eb147122f7761",
-      "title": "At emergency meeting: UN chief urges end to military action in Cuba after US strikes - RTL Today",
-      "source": "RTL Today",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXhUamRFTVhvajlkZUI0UERrQTR6QV9HaUFjd21qWHRZN1pUSTZMTXdZWllNamNRRTlrZEtnQ0QxMGlRaTdXTHVDQllKTENVN3Q5NW5SRHhHd3FLZmJUWVNISl9nczItRWtRaDRQbVZqa1hXX0F6WUZDcGxDbWQxQWw3bTdnZ011TU1VaXRWcDVaSy1vYUNoalBoTjVYMDZ4WlhsVnZ0U0E?oc=5",
-      "published_at": "2026-12-29T16:03:29Z",
-      "label": "background"
-    },
-    {
-      "id": "70a8840f6dd85b5ab03d36ce",
-      "title": "Sudan Armed Forces destroy air defense system at Ethiopian border - The Tanzania Times",
-      "source": "The Tanzania Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbHlYM3N4dEJtbDRuWW5neXVlMnljX2VTTWlPSllBNjJTMkU1b2FVQ2RNSWIxdVdMMkZjZ1JiYUFXNjFVNzdvVC1qSTdlYi1FdVF6V2k3a1dDTy1wYVI2ZnVsMm9jc1dubkdxdGNMbGxEWkxyWjJUT1BLNU5BNDBuam5QQzZ2LVhhY3RjYjZROUFDaURqdXow?oc=5",
-      "published_at": "2026-12-29T15:23:39Z",
-      "label": "background"
-    },
-    {
-      "id": "09c813ce4ccd8c0da438b4e8",
-      "title": "Ukraine’s Drone Campaign Cut Traffic on Russia’s Supply Route to Crimea by 89%, Madyar Reveals - UNITED24 Media",
-      "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUWFrWk1vNmRJb2RVQm5qblBPanRCOVBVVTVQekZicElJS3Vsby04RGhRMDFrOVN2WXQ1M3NVeGlrWTdJNzNBRU9Fci10NDVjU2xWcWprVkhKZ09iR1hPLTZFb1NXTy10b1ZULTJoTDZTUmdqNi11Mzg5MkJOWHo0ODV2SnFyV1NLZUlSVEFhX0doekJqelBPSlpRNm1zbzVna1RFdDFMbnl1aUpTY3RkN0ZiSU5XOHpwQzBEWWVfRFJMMlY1VWxOQkE4T2hvclVMQThJ?oc=5",
-      "published_at": "2026-12-29T15:16:44Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "6a3e0af294f51e8295771c66",
-      "title": "ACHR vs. TXT: Which Aerospace Stock Offers Stronger Growth Potential? - TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYVhERjZ1Zkh6aGRTdW5tZ1dEUHRlMzRXNGJlaVZrOHhPaDFRcWZaRDdVbFZsZHlzNDRSaFZJSThYZnFIOEFIdWU5M0pnZVlpLXk2cDVHSUFUNjNwbWs1ZVh1UzUzRmRxUTAzZjFQaXB1cE5mT1ltUXdQVWJycHN0Z0lMQnpiYTFTY21JazdsX3VSOEZEQmlaeV9ERE1OLUNGZW9jcWh1UzJhT21Mam91UlFoR0Vra3Q2OXRDOFVPbw?oc=5",
-      "published_at": "2026-12-29T15:03:00Z",
-      "label": "background"
-    },
-    {
-      "id": "c21e1d69c34a66c9dac8c0c3",
-      "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire - France 24",
-      "source": "France 24",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZmJqVDlILWZJOTZhbWVuSzFGVkEtclM0Zy1aWkdwTmJZc2g4Mk5ZUWVfbnZhXzRkZVlvNExiM1ZFQVU1LU1TRVBraUVyclpNd2lGUGREckxoT09fWGxiNWJoeEMwc0xKTWthd2p3MkhUT2paRGtEVW1QTk9lRUljQ1RHakVPdHVDSkJ2djlidVE5ZDh1RmhYNTE5R0VnaFY1c3hrdl9FTVBld2xLNmRSZF9BakxZTGVGYW9ESU41MklOWVk?oc=5",
-      "published_at": "2026-12-29T14:43:12Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "dd3fc8b68a28ea335b33649a",
-      "title": "U.S. Officials Say Intelligence Does Not Show Cuba Could Launch Drone Attack: 46 outlets compared - NewsCord",
-      "source": "NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSUJ1bXY1YkNEWUJuakhNeXFjQmNoem1vTVlOeGFaRjgwc2s4R2FKdzhVZmxBRUVMX3U5SlFfLUpZcHh0R0hWUGo2dDVOWW83QmRNOWFZelhJU3htUkhBUk9aSVo2TWtaU0k1Q3FDWE9DcXRMcnU2V1ZNTWdzeHA0aFF0U3RIQXRKdFFRbWx0WUU3QlZTb1JySjMtSC1YOWt0M2wtbm0xdVZxTGpNd2hrSFZWT2N2NVY5NTduVWR5c3pLZXIwOHpqb2dDSENMdUZPOEMtWW4tTVRKaElfWG45Y1R3?oc=5",
-      "published_at": "2026-12-29T14:37:17Z",
-      "label": "background"
-    },
-    {
-      "id": "0fc84ef89f7c80d885dd7f96",
-      "title": "NATO’s Radar Shield: Why Russian Intelligence Is Threatening Poland and Romania - Robert Lansing Institute",
-      "source": "Robert Lansing Institute",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONkU1cG5JUlFWT0k5eEFsUmpSNU9JX29KLWg5TzlQaWg1MjlmTkNyd19MUEQtZ2J1RVhlX2Y0dm00QTBJcXUzYUJvam1nOWVYVEQtTVd0NVpCeE5KRFFhLW5tc3k3c2dCd3ZXakM4Vl9XSXJGRHl6UXJxZWJIWFVua280UFB4VWNrZTh0SjBaZEpLTkJSdXB1bklFd3h1cTgtcER5ZGQ1emtURExrZk55bkdKX09sWEJtQVE?oc=5",
-      "published_at": "2026-12-29T14:34:35Z",
-      "label": "background"
-    },
-    {
-      "id": "10f104e1df8637ba1fc827e2",
-      "title": "Ukraine's drone strike depth tops 2,500 km – commander - Interfax-Ukraine",
-      "source": "Interfax-Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tdjZkRWFOTWZVQ2xFUzhsejczT2ZQVGUyVEdaaHlxVzJ5TmJld2h3cHBGYUVXUzZ1YVkwVmtBcjQtVkhSVGUxbW5qbU01LTdWTi1iRG9HZm1yc2UzRUlQQ0xB0gFnQVVfeXFMUHlwR1FMUlhBNXBBVFBUZkdWbDY4d2VPUnV5eVdqQzNJdnp1MzlQbkk0blI4Mng1T3BVNnI4OHBRcVJCUDczT3pmdU1ncFBEcjhiLUVsb3F0bW1oY1g2bzRuYVBLZGhFNA?oc=5",
-      "published_at": "2026-12-29T14:22:21Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "01d4b9633dfee970d1e90ac1",
-      "title": "Zelensky: Ukraine Has Yet to Receive Promised NASAMS Missiles - Мілітарний",
-      "source": "Мілітарний",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTjlSUzZaeV9uTG1MY09lREpaMWlYdE1XTUJBRzF4ZWo2dXI4dHZIbGxJY05BamVfSTlmc09nbHF1V1IwMndFUEhPQTZEWDBDWWNPc0hTOHJlOGFvZjZKWXdKZTJlN1U2blV0bTVHMldyZ2l3SlA2aG9UbXhZTllEUWN1UHYzNnJCRmVjd0hWYnRyS3pJWVZJ?oc=5",
-      "published_at": "2026-12-29T14:16:15Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "0ea102c7c01ba082a16dc486",
-      "title": "American weapons mogul offers $1m bet that Cuban drones could strike US - The Telegraph",
-      "source": "The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHFXMS1BZzgxUGN3QWZHNXh0ODMzdzNEWlJzNlZmX2VGS01NYkJqaHhUN21Bb2dRR2lRNFM1VDgxNExkd011X2I1TWdSRU8wQ3RTUzRJWk5ZXzdaR25TNVRxWGFDWWVSTVFDNTEzLUxjN2p5Qlh0Q3BxM0ZDalJWZ2dHTGhTRVVGNS0xZFkxMHFTMHpsWFp1dXptM2ZPUkU3WTY0VG5kcFdKRGI3UjFJ?oc=5",
-      "published_at": "2026-12-29T14:07:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "bd69c39cc4c25a25bc66ef49",
-      "title": "Ukraine-Russia war latest: Putin threatened Europe with missile crossing into Finland, says UK - The Independent",
-      "source": "The Independent",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmR0Vks5M0wwMk0teXBwUFhERXVMbzVOZHp0cndJNG8tS2stblpEMGFuU0RYNDFIQU5STk5mamdXX3BWWGZJOTZyWk5UNk1Md0NqTjhwX0U4YVIzQzFFeW5zTG9FbE5WLUJFclVDaFZ4ZENqOHdySHFNeHcyNjVhVk8wVzg3UG1kcUZVeWF2M2UtdkVJekFIWXJ5XzRiNDlpbDBWMi02RnR1ZmYtY2k0c0RRNVV3RnpVQS16RllLNA?oc=5",
-      "published_at": "2026-12-29T13:46:08Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "dbc8f7bd477609d244194d39",
-      "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU3hfOWg4U0ljVzk4OFp2amFrcklIUXBGVHdfaFphVW5tLVFrcXJ1cUdEb1RHMU9mWVRvSjZka1pMWjhkTGNGVkpzWnpoMjhlN2RKUHkyclNBdXlkejN2VjloV1B4bWFsUlhBS09pa0VscEMtbmdqNU1NLXI2bkNrblJSRlBpT1VBSW9UZEt1allTSzNIN2VLY0FMakJTV1FuQzR5bnJfcE9ySDAwclNQSGVacS3SAboBQVVfeXFMTzJ3VzQtVDhhY0tfTmpqSjJjY3FfQVJqSHB4eUxuX3BFTEl2bkpYeDhIYmE4Z0doWTR1LXFDcVFwQmhVcWxDb3VuOVRMN29lS3ZqNUlIU2JHbUc3NGUwYlV6TGl4eXpqNklzbVBXMlVHZHdKTTVRR1hMbUM5UXAxMUpyazFPbGlLYjJLcmtNazlDU2tGWFlzZE1UblNObzllWmtuU0tHVWgwLVlsVTRpTzBkZUl6S0lQXzlB?oc=5",
-      "published_at": "2026-12-29T13:16:31Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "099b8aaae36dfb8826718e33",
-      "title": "Zelensky Says Large NASAMS Interceptor Package for Ukraine Held Up - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DVDhlS3FzQVI1RkZRZ0d0Z3FVeUhLcW5TME4tUlNpMXo4TmdvZXotSi1JT0lYTEdsWnZadmJLUVpEMlh6YkwzR3ZYalZzaGtJNmxTeG51ZW5vRTJkbThJdjUwQ2YtT2lmTXRJQWdDVjd1dm40azhyTFNvNmdMR1U?oc=5",
-      "published_at": "2026-12-29T12:52:06Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "e54736b4602d1edf1d7814a4",
-      "title": "Europe is producing more weapons than at any time since the Cold War, but why is it still not enough - Українські Національні Новини (УНН)",
-      "source": "Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUmkxOWRLenY1Nnl5S2RjU0dPYUwwOEJOQURweG1wWGpMb3VKV3hoT3hGVEJrM3NDb2JPLUZFRUEyaThjcHFBcGpLeWtocXpobU52WHhqNXFONlBPVWxiNW82RG5CMzJzbV9kZEZHMW9LRG1hQVVrRUJrSHJIVkJCczZqLXVaS2pCd254SndPQUh0am85UXVGZXQ2RFdLaG5odzRDdkI5SmlwaXplY1BDSG5MZjdOVkVtdXBOVEVPSdIBvgFBVV95cUxOellTSDR0aFhObVhWVll3Rjd0bGpfXzhpdndvMmJ6aXFPR1I0S2Mxekp1ZW91YjlTbE1OWmVZQUtEeGk4VDJMRzBEYjFzaXZMQ3RMWlUyZ0I4TjZVc1BLNExBSXQ1aFgtOGxUeTBhTUh5N2hFem5zQ094bXFqekpXVXZqRGFWMWNKSjF4aTZ0VHRISW9pZzlkbE0xSFotTm9CNFVoaUhYc3k3dVlwY2lBWlkwdXJQMktqcTQ3MkZR?oc=5",
-      "published_at": "2026-12-29T12:45:47Z",
-      "label": "background"
-    },
-    {
-      "id": "e27d00e5697719797831608f",
-      "title": "Cuba drone strikes address a real threat to Florida: Rochefort Asset's Kyle Bass - CNBC",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1BPMHFvYTJIYnRQcnVUYTZKQXAtVmF6UnYzNkhyWXFwR1dmV1RRbWlRY1NUU1VoMHJnY2lJamY4NUwwSWtpdmZGbVJJdHhtVm9zZ0NOdjFFRzRZWlFtQVlzMDMtb29WR2ZZSjl3YlEtY2lET1Y2RWFBLXZ6dnM0RUNrN3kydzBYMzJEdlVQT3UydEdHUFUxWkNxYUVieUM5ZkRoNnJsWEVUMV80MlV6R0RJazBfLUNWYmk4LVR3?oc=5",
-      "published_at": "2026-12-29T12:43:07Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "576e908378e7dc066ce1bad7",
-      "title": "Indian sailor dies after drone attack on vessel near UAE - AzerNews",
-      "source": "AzerNews",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xMkdhWGVlSXZIb0NkRjdTMFUtTDI4dmtOMWtBQWd6OEFWSHVrVXdKLWN1aEwweVVueEdWTVdwRUZnMEstZ1hhUWczbEJXY09GWjV2eg?oc=5",
-      "published_at": "2026-12-29T12:25:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "3817da08a3f375e8b9c22cf2",
-      "title": "Forafric Acquires Moroccan Defense Firm to Expand Into Weapons Production - The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbEplOVBRWTVYVGY3cWU3UFdRZ0lhRC1qbm5ETE1TbGt0eml4ZW42MmJXeVE3OW01Vm5UZk9HWG1FakxCWG9fczR3UWdoN09lZUx6MjY5TjM1Y1V0LVMzcjRibDh0cXl6am1TaDd3andQd29MVTFNSnNWSy1ZRDBXS0tqc29fSnFsWVZzRVJTSjE1OUswZnZ1N1JxTW1Qb1FfdTlReWtfQ3hrSUxWRkVKa1Z3?oc=5",
-      "published_at": "2026-12-29T12:24:56Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "5ed92ab213dfc99df6545299",
-      "title": "Degtyarev calls Ukraine war an 'excuse' to sideline Russia from sport - Inside The Games",
-      "source": "Inside The Games",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVAtQ3V5WXRXT3ZPQ05pOFdtbnRCeHpBTzBzV3BIelhqTUdaWUpDY01qR0Rjd1MyZ2JOeFdLVFU5d2ZFdTJXTlJkY2gzSG1EWnp1WmxyTHZsbkZfN1R2NnJIT1FlRlRjUW9kMDY1c1F2TUZQVzh5bzZweG9IdnFXY3oyQlJSYlFDNnAzR1J6RUhzNVdESTAyQWp6ZEZ4MkJ6am0xcVVPUmdtc1E?oc=5",
-      "published_at": "2026-12-29T12:12:56Z",
       "label": "background"
     }
   ],

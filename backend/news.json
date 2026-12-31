@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T01:25:06.864598Z",
+  "timestamp": "2026-12-31T08:45:26.674121Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -10,44 +10,156 @@
     {
       "query": "https://news.google.com/rss/search?q=defense+systems&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 92
+      "items": 93
     },
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 101
+      "items": 102
     }
   ],
-  "archive_count": 5176,
+  "archive_count": 5207,
   "window_hours": 24,
-  "story_count": 108,
+  "story_count": 101,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 39,
-    "threats_buildup": 25,
-    "reported_fighting": 44
+    "background": 37,
+    "threats_buildup": 17,
+    "reported_fighting": 47
   },
   "class_shares": {
-    "background": 0.3611,
-    "threats_buildup": 0.2315,
-    "reported_fighting": 0.4074
+    "background": 0.3663,
+    "threats_buildup": 0.1683,
+    "reported_fighting": 0.4653
   },
   "articles": [
     {
-      "id": "374c6b8f97fb9e9e476995f3",
-      "title": "Al Jazeera journalist killed in drone strike on hotel in eastern Sudan - Modern Ghana",
-      "source": "Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1WEZrck15QkZQcDU1STdudkpScTlMR1IxWVRDT05NTkhFRUJCWEdXbnlvT2pEM0wtUnJvcGFTVTQ1aHRWYXZkZWFNUEEtVTVlY2Fvd0o1S0pYTkJ0Z1lhN1ZseDNxYzjSAVxBVV95cUxPOElRMW9WakNGRm5zazZHZ3d2NFlORU5URGE4RHM2QWtTVUJtSmtGOE1kbjJLZkhpa0lLbGtFRWJuc0tHRGtDVURlajNQR2JtdGRMLTVmRTNxaEQ2Sw?oc=5",
-      "published_at": "2026-12-31T01:10:00Z",
+      "id": "bf0d418454802fcad920f4d5",
+      "title": "US Continues Monitoring Efforts as Second 48-Hour Ceasefire Between Ukraine and Russia Begins - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUDZsVkJxakVtSmR1U0EyS3F0Y0w3cjY5UkExeW5QYkdiMndRTlkzVXh6Wk1LSlN3WDJ3NGFhOENLVnFxYU5MQlpid0xldG11cml1bVU2NUZpNmpRUlpIVHZrbHE5d3h4QTFVdjBxdjB1SzhTTG1UdDZQd1hJNkp0QmlrR0JqMmtOZzRYU0ZTMS10ZDBham81ZTQ0YXJOblRsbXR1eGVqOWlXaEpLeDVGUjVYcFRXS0pPZzdFc0h6Wi1IY2gwMWUwcUpRRUpnVXJzbkJvSWI0cw?oc=5",
+      "published_at": "2026-12-31T08:40:02Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "773365d34b7ba980f627df4f",
+      "title": "Al Jazeera cameraman killed in drone strike in eastern Sudan - TRT Afrika",
+      "source": "TRT Afrika",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41Y244M2xhY1lpdXQ3NEh4VXp2UUU4bmlIOC02c2lSa0NjWmxBbGJfZk9YYXJCMXREeUNwSTVwbFAzOUhkNHExMnBRb1dtZm9reXcxWThUZG9vOGltdXpvX3V5Qzg?oc=5",
+      "published_at": "2026-12-31T08:14:16Z",
       "label": "reported_fighting"
     },
     {
-      "id": "cbf0fffdcced0baca62df0a8",
-      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon - Modern Ghana",
-      "source": "Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tX1RRamoyZUt0RndBTW15TXFqNE5CN0hmck85cWFIMlJiZU9PcUNEOEJNUTNBc3R4a2xwX0tsSXN0U3l6X09uTlk2bGJBeHF3cXRtNDk4T3lkVXZiY3NIWlNUVW8xTTTSAVxBVV95cUxOX2pJT1Z6YjRJLUZGWlBkTFM1NzM3cVpGVXlyTjYyUVJQcEdPOEctNUI1SVYyS1M5Q2NPN3djX0RPYWhXWmRLVmlNdkV1U3Q0WUFYVmlXaXpIZmVBaw?oc=5",
-      "published_at": "2026-12-31T01:00:00Z",
+      "id": "e851402fcbfd7dfaeceef10a",
+      "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTU5mM1VWT3FaVW1vTWh3UGxNQloySGFCc2RKNS1LNUxYdjU4V2NLNnp2aklnaWRNNXMzUzlFMGQ3VVl1eUlrM0x2TS1tT2RrWTBsdDQ2UTJYWTF2R0F2YW9rQjQwekpHMWFWX2pENDIyeGZjdnJVLWhTblJGeU00LTdMeWZzd0xiOEs2Mk5lR0xlWHlGZmprUG1YemRvMkpYaFRBeENnWU1DeHFBbXNrWW5BbFY3Sjlv?oc=5",
+      "published_at": "2026-12-31T08:07:14Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "1749586a84f74412f2ba6492",
+      "title": "Barrack Says U.S. Verification of Türkiye’s S-400 Exit Comes Next - ClashReport",
+      "source": "ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakV3cUV3eDlWaW1XaGZkZThUYTE1MzRvZWVseEtmUEJQcW5qaXFoSF9YRkNxQm1PWGpNMXQ1a3ZQZ0RnelVUVmtRUDREcTQxeUo2X2xyYnBWTUdCTU1feVBrMGNnN3VZS0x0ZjVvcGxZdGtOVnBpNkJDRm1xX0o4dUNGQWM2SWw4amNKVXh3aVVhalJyekI5WEdWSkFvMHJydWRfT3pyc1VLaGFzQ053YWNzQ0hxSy1XZllVRTNqbUFodw?oc=5",
+      "published_at": "2026-12-31T08:02:00Z",
+      "label": "background"
+    },
+    {
+      "id": "90e29dd3fc491707bdc0aa1b",
+      "title": "#Video_News :-Drone attack on #Sudan’s #Gedaref near #Ethiopia border kills Al Jazeera cameraman, wounds several others watch - Facebook",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc3pUclJUUWUxZDUyR01lM0RzcmxDSHpacXJyZWNoZ292MjF5bndLQnk2djllbG95ZEV5UXhwemx0cnRnb09UQU1xQ0N0cy1tLWFYMFdXVzN6SHVPdldrcF9QMEg5bVVDdGJfWmNUUFBHQzhib21sWEloUUxhWlhabGlXNElyLWJicFZhNXlsSlB2NlVPVUhyUkp1Wi1wcmpNemxqWTR2MnVBTHZpLXNhOVctSXdWdjFkekp1a3lmX3JiT01sMDVEVEZma1UyUGZVOUUxQm9RNm9RRGhTY1BN?oc=5",
+      "published_at": "2026-12-31T07:40:27Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "7ee857e247acf1d1427b0b09",
+      "title": "Yemen Releases SHOCKING Drone Strike Footage! Houthi Fighters Targeted in Marib - Mid-Day",
+      "source": "Mid-Day",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZkQ4NzBoMjBCWm13QUFtaWYwSTBZdXFJY2JiWGx2aVJfOWRvVmQ0SnlSanYtZ0dyRzZWa3hLYkRjZTlpT2pPTTUyZlQ5b0FTX3YwazVQblBaOUhFdDM1RHFidHRMNjExaTRaLWpDQm9RVG5LNUtSaDBHb3hMeGdENnJQNkFqRm91dEtIWlU3b2l4VDlraWdqV09LazlyZ2VVSC1iNWhGN3RLcUNOcU5TRVhQc0xUSlhYZnh1WDcxOE1ILUNvbE9JbmtnbGU?oc=5",
+      "published_at": "2026-12-31T07:14:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "436045b193b7f5ac1978349b",
+      "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5",
+      "published_at": "2026-12-31T07:07:30Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "b7418024f2026f1974883d4b",
+      "title": "US verification next after Turkey removes Russian S-400s: Barrack - Rudaw",
+      "source": "Rudaw",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWUNCemFqajNZVkVPdWxUQjBOb0lSUG43a1kyVmlodW5HSG10RlF4Q0I0SVJHa3RkQk5WcE93Vko5cW4tblFBcDYzcElNN3BSZ1FUd2FVWHlTSTlKRWV6bVlBOWFBaENOWGZqa3lQeHZiWDNHY1pXdS10VUx1bWdqT002LWtsbWFGeWhwc1FXcWhkZ0YzQnZxUVRBOU1uZkc5RHdkSU5BR3JFMVZPMjJ0RFUxbnV0S3ZMckkzTQ?oc=5",
+      "published_at": "2026-12-31T07:06:04Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "01752a27ec9010f615023141",
+      "title": "Larger swarms, heavier warheads: Ukraine's deep-strike capacity inside Russia skyrockets 10,000x - The New Voice of Ukraine",
+      "source": "The New Voice of Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVmdHYWFka0RvaGxNbVNTWlNpcks4cG9TWmxDNkZYOEVGS0oxTF9Fa1E5dms1SFFSczRJM0hrSFRXdjZJT2Radl9DZS1Sc2N4V1psQjRjY0piVGJGUkVDX1JMTUxGSWkwVzFjdzlvUkl5WVVEVUZtQzY4OUJjNm9tQnJjZHF1UFlGVi1vS25uTVJMQU53cVd0R1FDVk44RncyU1p5S3VUV0IwSDA0YlJqS3BRdWVPVkhXSWVpX1BHS07SAbwBQVVfeXFMUFRDVjJNREVPWE5IN1M3U1VvcFoyZVQ3eUxXRy1JZThET0M5eVBUUXhBQmpuN1NOb0tRMEdlbUlDVjgyZ0Jvdkg5NXJGLUpCODNLVTk4NWJ6YVBMMEVNRExMVExjWHVNR3BZTlMxRDFlaGNOckpxRW1YSHAxM29WUTBMajFwcXlBcmhKNmQwNC1PY0dXQlpzOVExckxOVEMyd3RxQ2I5dWxnbC1tYm1aWFVZMXotRmtQbnhMZ0w?oc=5",
+      "published_at": "2026-12-31T06:45:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "9e282d0b451e29f58a457fbe",
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says - CNBC",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjhVMXl1SFNGcTJFUmhWYUJQOEZPRFdxRV9lN3Z4VkVITXhmTEc3OWRwZVZseGgxZzE1emNvRUpqNGIzQ0NnTmdHallHcHdwLV9BNHRXaVlkMExuSHZ3M2xZZk1HZ1Bhc0x4Z0RpSF90eTdsdVV6dUs5TDBQSG01TU1JSdIBiAFBVV95cUxNZ0tTZ0FqVE5EdVlqSkJtRDlxZndGVzFYMVI5YTBoSGFPX0l0dy1zeUxxVVdRUWFYNU1rOTAyd1IzME5OdkFjWmMybGs2Q0VwWFJpaWxOc3U5T3dzNk5kNXl4NFF5dkNPbjRaUlYyQzd5enFCM1lKcFQ2VVVBNFltUWlKclJ0anJB?oc=5",
+      "published_at": "2026-12-31T05:39:43Z",
+      "label": "background"
+    },
+    {
+      "id": "abd7715fd450cc5654af0055",
+      "title": "Chinese engines are powering new wave of Russian drones, experts say - The Guardian",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONHkyWVFaNUpaRDQtNk54Y1ZXdFM2WXJ0OHkyc0VFTGphMTN4RGs1a3pudTMtXy1waFl3bEEzZVMwOU9xbmlvTF9hVFF2aUY5dTNsYUxqRmttTWF3TXAzbWRieXlCWldIcmlZSTAwWVRLRVNwemQ5RjFVTERTZVlVbHZFTUR2UzNtS240aFc4aw?oc=5",
+      "published_at": "2026-12-31T05:02:00Z",
+      "label": "background"
+    },
+    {
+      "id": "d0fb8eff3c94f4bbe0875c9a",
+      "title": "Turkey Notifies Hegseth Russian S-400 Systems Left Country, Clearing Key F-35 Hurdle - The SOFX Report",
+      "source": "The SOFX Report",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQURqaDQwOEtmbkZ3dG5qTUVkNjh4c0xWazdONnQzanlHYzE2eVhSOGNEbEZ0UVpsTGxlWHkyQUozc2hRRUVtczZQaUhVZFpKa194VkFCTExjX3FRdldMZ3QyQlcxOEhtT3FDNHF5Umhkeno4TGsxSkthd040c2RDQWNvSndoMXZCaWpBTFI2czl0Zm5FeFMwS3ZzMFFoR0xBODBPNHlrdWw?oc=5",
+      "published_at": "2026-12-31T04:55:58Z",
+      "label": "background"
+    },
+    {
+      "id": "6be1b15b380b749e7011ce2d",
+      "title": "Israel Strikes Bus in Lebanon Over Alleged Hezbollah Weapons Shipment - The SOFX Report",
+      "source": "The SOFX Report",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN293LS1uUC1YcUpWTy1qd3pMNlRadmo5SU1XZVFGdG9oNFl6ZTFNRk1Oa3AwV0RWT011Y0FpSTliU0ZTNndXU0s2bHdIT29qUy1xaU1KQ3pCNFgzZ19iTmkzcEdsQUN3b1JKY25VY0dYMVRuRDdHYUNYQmt6NnVwcy1xZE9BQ3B4dWtuMGJ5ZHNCUVF2TVE?oc=5",
+      "published_at": "2026-12-31T04:35:58Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "058fdfc78a95ad5aa6fb0949",
+      "title": "US envoy welcomes Turkey's removal of Russian S-400 systems - Israel National News",
+      "source": "Israel National News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZG55dWNtdXpUckhnV0JBSDE2QmpQX2dScFZZTDItQjk5cXFtLXdYcDVibmxBYjZJMk5uMVlQRGZXY2x1NWMwNTZYS1NvMURUUzdUUDhCMEhLUQ?oc=5",
+      "published_at": "2026-12-31T03:33:33Z",
+      "label": "background"
+    },
+    {
+      "id": "62bc7779d0c2c8e531640c86",
+      "title": "US signals renewed F-35 cooperation with Türkiye amid S-400 progress - Hürriyet Daily News",
+      "source": "Hürriyet Daily News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTU9RY3NWc01hVmJjMG5rTUZ1MHlGM21MaXZGMnhWTnluZlBKaXpwTWlXTzFDYnBNV2pwX1c0ZTJhc05na1lUVi03eHNTclhRY2dWdmh4MV9FZjFTU3ZmbG5rd3N6WWtXSWRHN3F1dHRoY3E4VnRVTjNKN1NsaHY5bS1neGwyc0N4bHFrbXN0WDVBMkY3dk92VWZZUW5tOXNVY1BPQlA5NEdzQWFkWmc?oc=5",
+      "published_at": "2026-12-31T03:07:29Z",
+      "label": "background"
+    },
+    {
+      "id": "7537b6e498bf2290ae878dff",
+      "title": "Drone Strike Kills Al Jazeera Cameraman Eltayib Hassan in Sudan, Hiba Morgan Says: 19 outlets compared - NewsCord",
+      "source": "NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbDNBRm8tNEhvSkVOcWtSY05lMktSdEZqVWFBRnNvaWFsSW9oREpYNVRvU2Y4d1lYNENJWkNTRmFpYzZRQ2pMRXZBdEc5WkswaWVmQW9CSllHMFJBSjFYNlNxaTFMOHN4TnBnYndmWGdyTklja2dhbFY0VWV3cjd2cVg2LVAyY1NjQnRROGhodVkzdFIxazZvRWV1QzdJT1Y2X1NPc2Z5VzRPOW5RUDVqWElFMUJ1dkdSUlVmMHk3VUgxb1BvWnBZSkpnNlZPc3ZoVkJvZlVXS1NvV3JlT3ZpaFIydDhJU0VJaFE?oc=5",
+      "published_at": "2026-12-31T02:20:41Z",
       "label": "reported_fighting"
     },
     {
@@ -75,6 +187,22 @@
       "label": "reported_fighting"
     },
     {
+      "id": "b9eda31d476b8988eee1382e",
+      "title": "Zhou Hongyi: AI Attacks Now Fully Automated as China's 360 Group Launches \"Agent-Defends-Against-Agent\" System - BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LUGxzY255WmhsZzFXeWlKd0p2V3FWaVZrNTR1TVhkWmFXb3FOdUtCNXVJemduUUVFMm5pa2c4YlRHWUVZQTFxSmxGVDZmYml3al9FWkxORUpOMmlIbnlwemQzWlZDYURvMi04dnY3V2Jta2ZwLWc?oc=5",
+      "published_at": "2026-12-31T00:25:00Z",
+      "label": "background"
+    },
+    {
+      "id": "1c00162462c7ce565c9bfaad",
+      "title": "Russian strike on Kherson Oblast kills 67-year-old man and injures another - Українська правда",
+      "source": "Українська правда",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fTEk5NVNsUTh0ZzlUbklXWV8tVmY4bXNHdExFUEVoNnRuUUk4UEVyclJMOUlqZ0tSRUhpS3J5TUh3QUl0Qi1mdHM3S2wzRWtabVFyVGFpV01nN2FSRDYzU1VrTlU?oc=5",
+      "published_at": "2026-12-30T23:08:00Z",
+      "label": "reported_fighting"
+    },
+    {
       "id": "fc93175b0e27cdbccdc7325b",
       "title": "IRGC maintains limited presence in Cuba, role in drone program unclear – CNN - Iran International",
       "source": "Iran International",
@@ -99,20 +227,20 @@
       "label": "background"
     },
     {
+      "id": "0c5b04ab180fe70d2a8b82f7",
+      "title": "Ukrainian attack on Kursk Oblast kills 18, injures 40, Russian official claims - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXduamtXSUhWaG5iX3M4blh0dFRfd1UyTFRaaVdEbXhXWk8xcE5SckJpcncyUERJN0YtcDhpODczMXBVRTdYZTY2UFZwelNfMng3ckxQOHd1emVJcEp0Rk9iRjlhd0ZJbVEyTEpLelRXWHdsUUdJQkkwcDFMWndwRUFVUW9wc0FVSXg3LUxTaUVzYi0zT1ZUQXY5YWFFbl9rSFZpTkFCLTBYZw?oc=5",
+      "published_at": "2026-12-30T22:25:54Z",
+      "label": "reported_fighting"
+    },
+    {
       "id": "c5b265d1d172c0af6ed0c74e",
       "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes - CNN",
       "source": "CNN",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQWFua0J6M19IZTZ6UklpU0ozQkthWjNQRUJQM3N6UGFBenl0LVl5VkVZWTN4ZVFWTTByWERkZnNuQjM1QVIwWXFCSXNSN0Z2SERJMXpBUmNtY3A1QTJWbGt3TzNfVlZHcEZFbFpSVVh6NzdGV2M4SmNaSFQ?oc=5",
       "published_at": "2026-12-30T22:23:01Z",
       "label": "threats_buildup"
-    },
-    {
-      "id": "17d626deae21ac4ecf499874",
-      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia | #AJ shorts - Modern Ghana",
-      "source": "Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwem5VLXM5cE1iSFc2cURKRzNTaUJtRnQ4NElHS0VLRkt4VlRnWWRjMHBYZ2hZVHUyTnYzVl9iMXgzcDZOVFRXMXpIYTdPUks3Zm1RZXYzUklfMTBPZXdJaUVTOXpJZ2vSAVxBVV95cUxNaXlpczA5aXB6MWxqMG44MlI2NHJsUWw3WVNnQ3d0MnRYWk1Cd1BaR28yTm9MOVFvSVotRWhzSnNoR1pKNmRCZGhFMlp2blJqSU9QSTMybmpuV1FlZA?oc=5",
-      "published_at": "2026-12-30T22:20:00Z",
-      "label": "background"
     },
     {
       "id": "ff41cffebeed30b886ad87d3",
@@ -131,14 +259,6 @@
       "label": "reported_fighting"
     },
     {
-      "id": "ecc1e462a1e849b8a229c7c2",
-      "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
-      "published_at": "2026-12-30T22:09:48Z",
-      "label": "reported_fighting"
-    },
-    {
       "id": "df20cdde2d507d8cb42a9a43",
       "title": "Drone Attack Kills Indian Sailor on Cargo Ship in Strait of Hormuz, India Says - The Defense Post",
       "source": "The Defense Post",
@@ -153,126 +273,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFdESnJSVDdfY2xuUWNCYUhLM0N1d1FSMjJLdHJFNlNuSWlqZlBKUllQWXVjbGxpSy1NTm9vc00wcE53YW5GTXZ5ZVV0dHRHc3kxSVlNUUV0MXhfcFdPMXNSWUl5ZGdlZXFYNU5PNmFXaHBLZTZPcy1ZQl95UnV0RjVuSkFfNE9HYkgwRm5Ha2Iyb3p2SlN1S0x3ZUlTVHo0a0I2c0FuM2c?oc=5",
       "published_at": "2026-12-30T22:03:02Z",
       "label": "background"
-    },
-    {
-      "id": "3b7970f9fc901a2d3dec0994",
-      "title": "Turkey’s S-400 Transfer Could Damage Relations With Russia - Военное дело",
-      "source": "Военное дело",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTy1sUHJvSTRZMnY4bHN6TVM4YVFuVDE3akNKLXF4TTdZMndTMUNHd1VDS3dnYVFQdDAzSjNzbF95VFNybll0NWZWcDFOVkExbERIc3ZuczRseXdXRTF3Z3RPeHJHdHUzV1FpMExlV0lZYzNDU1BTbDNfNnE2LXZXUXlpdkRIVC1HWWZZSkRpNUdLQjZWRURyRTFSekx2VGhD?oc=5",
-      "published_at": "2026-12-30T22:01:02Z",
-      "label": "background"
-    },
-    {
-      "id": "0f43d09b7e898711b0b72199",
-      "title": "Russian Drone Strikes Apartment in Central Kherson, Leaving 12-Day-Old Girl in Critical Condition - UNITED24 Media",
-      "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR1dsRHgtRXpoZk9LRkJ1R0RKaVJXelZQWnNYdEVycUtSYVpEUnhxbjBJQ0hhMDJLb2o2U0RFNXFyaU54REFWZFFfVmxaT3ByUEozT1BvRXFrcWJSUXB5eU50akpyY3h2S3FkelN3RVpmZkFQcVc5ZGdmem82Mk14WTZ1RjNCWTllMWVpQmdLMnBGeGJhNEFaaHFxYjJyd3FoNnBVUU5IZnRsR1RLY0diN1VBMGVzUkpBclllUmU0UlQ4YW1mbXZfc3g4dkxkei1YUk5YTlItTVppbmM?oc=5",
-      "published_at": "2026-12-30T21:21:26Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "f0d6a40ee9f69911ee3021a0",
-      "title": "Israeli drone strike hits bus in Tripoli, northern Lebanon - Al-Monitor",
-      "source": "Al-Monitor",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1Ayc0NiMDFMT2QySVA3TWd3ZDJ6M1RkN29meW1KdEpmbjFnN1JrWHlWOEc1eUttLVdzbl9fV25WSk5yVFkwcm5naGh1V0ZzTmRYMldJT3ZESjhzb2E5b1laNE5QTXFZeUdvRXkxa1J6cXVSbVlJc3FNdFBKUzZJSHhiQm1yNWxid2NIZzVSdWhHQQ?oc=5",
-      "published_at": "2026-12-30T21:15:19Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "6a84f0a6cd3b6d0890ed77be",
-      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlJaWFBJUFVDOVhHMlFtUXg3R2VkLWw4OC02eng4ckZoeFR4QVBXeFVfNFpTOUtELVdwSmNfMThOcDVUMGFnamZkQ1l3YnFUY1l4OV9kQVRuRVJFUGhwT2xBRHRUWk5id0xqcldrR1k3X01RVFpzVUJsaFpFU0E5anBSQ0xxcTVmRURBemp3UkVTaG01bWlGMlU5Uk5zQjFkS3NzbjBHLWQ1MlpsaXd0VDZB0gG3AUFVX3lxTE5aZnZ6c2ktSDhXd21Bd1pLVmRKc2lHSGplTjA5X1FuTVQ2a1hwZ2pBZXZTbWpUMC1HU2lRckE2a2FmU2ItMFozUVhfNzAyeXVyVFl6Qng3S1ZjeUs4TjhibjhvSzdpSXFodVpwREJpYUx5LXFudU9Kbk5zU3V6b0xTTEV5bHBaVDNNQjk0RGdKUjhhX0t1SUgtR29OQTBOb1JkWkNFR2haQks1YVlvZ19MTlJHUkJ2Yw?oc=5",
-      "published_at": "2026-12-30T21:14:36Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "963be0bfc0bf2dfc4bb58404",
-      "title": "Photos of drones hit in Cuba strike don’t suggest a major threat, expert says - Spectrum News",
-      "source": "Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaktsNjZWMkRWS1dfQ1RrRkJVckhTdWx5UU1SaTV6NW9lamF2YzBYM29sMUoxWFpscDFtNDJSeEdnd0V2Q053QnlURktDWXU5UGdrSE14c2VPM3FjS2ZzaEcweGxybXNYRlFheXdJQk81MGxBdnRJMGRsMkI4bmhlT21hVVV2Q2ZsS3R0MjE2SkZ4c1c0a3pV?oc=5",
-      "published_at": "2026-12-30T21:06:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "9ff1072bb36dad40e79eb0c0",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect - BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
-      "published_at": "2026-12-30T21:03:27Z",
-      "label": "background"
-    },
-    {
-      "id": "5221420d6afc19697a8f6faa",
-      "title": "Turkey Removes Russian S-400 Systems in Bid for F-35s - Военное дело",
-      "source": "Военное дело",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWMzNVZnRjg2TUg3NUJBV1RLNGo0aFN2VXZsb2pGR3phMEdMSFZ3UG92TFRyV3JXYkNPQVJNbkVTeXZ6Z0ZOZVZ4Vl9PbzI1SzJVanVFX2J3aERIWmJsWDFGd2pBRFRzdVJGeUg3TmJXNnRTRjMxd2RDWkMyb2xSbjE1cmZza0hDQmcxR2JjelpzYlVJejNpaVF3?oc=5",
-      "published_at": "2026-12-30T21:00:02Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "1dee485b352e21a5907af7f8",
-      "title": "Russian drone hits apartment in Kherson: 12-day-old baby and two adults injured - Цензор.НЕТ",
-      "source": "Цензор.НЕТ",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU244Z0hxZ29VUGtKaVpTVXVNdmpwcGxFdzlxT2hHNXRPaEtjU1NWX0tDMURWaWhtUzhlbkFfalFMTFRyR0phMXZ5WHdvTjlGckpSVUtGd2hhc04xZjVIMVBTcGI0UkM2cnJIenJwOE95U05zdlFKeW5sZFRTSEpjSFp6bWNSMmtpSm1rSFQ4clFMTWdrRzJQYll6a1laUWg2VlU2SUNuNDBYdXZlZWZOQUJuSQ?oc=5",
-      "published_at": "2026-12-30T20:57:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "d11e49f26faff10d9999fb8d",
-      "title": "Israel says it struck Hezbollah-bound arms shipment in northern Lebanon - Middle East Online",
-      "source": "Middle East Online",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUVRUVkRoeUE3TnhqZEpHVU40NnN4MVVRNzZjZE5nZWowT2hFMzJYcmh4Z1NnZUppTS1GbDFhN1pncXFKdENmcVVuOVZlbHBocktPS1pRbTEzX2drTlJtQzl2LTRZLUpfN1Boejg1d3lPZ2xiQXpjZmxWdE1jN0JmcFVVREo0dVN0ank0bk94eVh3ZzBlM3BNUjA0OEZTLTZGbHduSQ?oc=5",
-      "published_at": "2026-12-30T20:51:27Z",
-      "label": "background"
-    },
-    {
-      "id": "e2d555c8d6757fec981588c6",
-      "title": "Russian drone attack on Kherson injures three adults and infant - Ukrinform",
-      "source": "Ukrinform",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1FGRThSTkFRNklLRHRXUTZINk5UMGhURHpucEpIb19kZ0Q0ZmhJb3UtVUM0bmhRX05FY3hGMXRadDdWQ1dNZjBuMXBTejNmb1NNQmZ5MWZKX3k0UnF4bmJhcjBSZHpzeFpLa2NCdklzRlRPdjQ0d2JMdXBZdVptV3pCT1pDTlltLW1Wb2VYSWtIbEFDUFAySkFYaTV0Nk53RE1SczlKT1M4dm94YkNqV3d6VdIBuAFBVV95cUxNRnQ1YWxMSVF2SW9rZTUtdEhsQmRfQlVoZ3oxeE1lZkhTUTlRR2tuN1N0cy1PNVFnRWpEMVlvQ3poelJVaTdwTVFNeXdJc3BaQVlyUmxuUHVmVW9xWkdTYWl5TGZId1N0emtiQ0ViaWxjdzFtcF95bkZZYWtYdDNXeTRVdU1saDNETWJQWHlia0RlQkJOb3BEVkdfejItSXFMTkpaX0JkU010YXFUQkVmQUVJUkQ3UTBm?oc=5",
-      "published_at": "2026-12-30T20:48:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "506ea61bd733c12e29189314",
-      "title": "Turkey removes Russian S-400 defense systems from its territory.. How did the Kremlin comment? - جريدة القدس",
-      "source": "جريدة القدس",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWFka1RuYnBHOFFGZTlqT05lVk1idjBMWGpXeEdfLVQxVm1mUWpKbUZ6aGNEaDR5cU12OEdtc1FHQTdsd1dTVm9yLVk2Zm9tZVZ3T2tuVkhKVE5KSVFmQzZ6RWVMcDVvTTVRWkl6cHdJT1B4SmtYTVRlYnROR2VFaU5pSEE0Q2pCS3BfQVZCTWxoVmtPT0VSUTMyQVZRVWRQOXdpZHI4SG9mYk4yNmZ3?oc=5",
-      "published_at": "2026-12-30T20:45:03Z",
-      "label": "background"
-    },
-    {
-      "id": "844501c4850b0dea4eddf28a",
-      "title": "It’s Official: Turkey’s S-400 Crisis Is Finally Over - The National Interest",
-      "source": "The National Interest",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmpLZVNxMDhHcjhPMkdqNzhORGpCTi1NMWEzRTJiUHJwcnpUR0NoZVBhMnlOYXJQcm1STTlYb19Hck9NbzNpeGJoRUJMVXQyWkZmNWN2WTJEM2hsbmdJZXk1eWVHOEVfTmtReF9rR1RHcXdUakVhR0pCcHluRzAwLXFRSVJMYWU0Zy0zWG1TTXd0YVluM3lIcXQ1cmtmRWc?oc=5",
-      "published_at": "2026-12-30T20:35:02Z",
-      "label": "background"
-    },
-    {
-      "id": "bf76d2d5dc2a8211ab131101",
-      "title": "Israeli drone attack hits moving bus in Tripoli | Middle East News - Yeni Safak English",
-      "source": "Yeni Safak English",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbWNmLS1RRS1JNl8za2p2Ni1DSjVMWUVhTjFHY01pd3lRZ2NFZGI5R0lTUklNa1VfSXJhb1h5YmRWUVBBS2k5ZnZMcEZQX1MxZ1dNZjlDb3Mzd1RrVzdzYUs1WnFtRk1BaHBSa2tCamdrcWMtc3BTeGt0NTk2bGtfNU9jUVE3MFFmdTMwNVhNcw?oc=5",
-      "published_at": "2026-12-30T20:25:23Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "6ff7098e10ab5ac93d80e907",
-      "title": "Russian FPV drone strike on minibus in Sloviansk injures five - Ukrinform",
-      "source": "Ukrinform",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEhwVFhMRTlCdUlyc196eldVZG93Z0hqVnFrUGdzMDV3Y25fTTZKMjRjTVJJcEZJbWxycnFQSWtLTnZDMWVXTEtSSThoNHRBNE9LZG9HdEM1Y1FRNXBmZG5mU3FxVlRwUHk2bUR6azQxNFNWSndLcDJEbmpRcDNtMmE2VkUzbjVYYjhWdXNFOERTVTRIeG9jelEzRjJuWUt5RGZyS0w5aVJvOTZRSlh1StIBtgFBVV95cUxPVVNoMkx5SnRuYkE0cTBfdHhpTnpsZDFlVUFVLWtKNmlIUk1IWExYSUk1TkVIeWZaRkIwV281bmdQMnZpSXFSUzVsdHhwQVpKNy11OFhYTnZzcHVLLWh0WnJHVjJwanQ5VjIzRFRma0xIWURBUUs1ZEtLOWFvTC1uaElMaE9ObV9xb05VMk1CZ3ZuMkhYb2s1anRoMTVJTTBGaElfYWtaN0RwOWlXdHFpVzJPcVZUQQ?oc=5",
-      "published_at": "2026-12-30T20:19:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "b7deca697f9be355480f05a6",
-      "title": "Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire - Yahoo",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFNndm04V2lwTGtVZFpGTVlpaHR3ci1KQTNuS3k3MFB1dGIyVktjUFZyV3JNcHlOR1h1ZGRueDNBSGZjYWM2RjI5REJybHZWVW9GQ3M4dkp6cHZlMDItbi1UTDVWVEw4d28xVDVfQmh1akt0RGZXMzhleE1ubDJzTEFrZWpaTDRRUUZZTnN6eWJMSTZWR1NNaUpxOXc?oc=5",
-      "published_at": "2026-12-30T20:05:19Z",
-      "label": "reported_fighting"
     }
   ],
   "test_macro_f1": 0.6219205630970337

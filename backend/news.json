@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T11:57:27.268065Z",
+  "timestamp": "2027-01-01T19:22:08.927839Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -18,36 +18,196 @@
       "items": 101
     }
   ],
-  "archive_count": 5345,
+  "archive_count": 5372,
   "window_hours": 24,
-  "story_count": 44,
+  "story_count": 36,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 19,
-    "threats_buildup": 12,
-    "reported_fighting": 13
+    "background": 15,
+    "threats_buildup": 10,
+    "reported_fighting": 11
   },
   "class_shares": {
-    "background": 0.4318,
-    "threats_buildup": 0.2727,
-    "reported_fighting": 0.2955
+    "background": 0.4167,
+    "threats_buildup": 0.2778,
+    "reported_fighting": 0.3056
   },
   "articles": [
     {
-      "id": "9952ca1e18f33fc18315ec79",
-      "title": "Rescuers say Israeli attacks kill 13 Palestinians in Gaza - dukagjini.com",
-      "source": "dukagjini.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVRVT2FxdFBTR3pobFM5dnZhVHlWWTl3X0JEOE1RWkw5X1M1dkVhbG1iUlNidTRqVFF6a041ZDc2MUlyUDhDLThPX2FzZ3VoUmoxVy12TFJGNlZWMWRzV1g3cEhjelB4b3RFSVZCeDVva25Jb2E1TWFwZi1QY3FoX2psTi1Wb19DQlV3T2pPUnA?oc=5",
-      "published_at": "2027-01-01T11:25:24Z",
+      "id": "2514be17366e1b5d647cce87",
+      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack - The Seattle Times",
+      "source": "The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbU1NTF9UXzc4WVg0dkJRUVMxUDhZQkw0MktVUUNUR1NaWDlhS3hkOGtCTDlqb3VQZWF0TURSd0ItSkVFQmRMSWhFTzBwUlA1Sk1pYm5lOUk2bWRhSk9wWEdWTFp4czU0MlRMRkRrSWhvcWtuNXJiMFd4d3NvaEdha0hMcUpWYmtyaGRMMzhzd2dyNS1qdV9XQ3RNSWxfSDJxQ0xwYklySms2NW0zcnExSjBjTEdvYUlQcmxvbUhUUTc2c2NfZlpIME1Qd1AxdmxZN0NYTWZSZnk1aDcxMjl1MDBB?oc=5",
+      "published_at": "2027-01-01T18:38:18Z",
+      "label": "background"
+    },
+    {
+      "id": "0de81f28eb7f8ca66174f84e",
+      "title": "Israeli drone strike kills Palestinian in Gaza’s Deir al-Balah - Middle East Eye",
+      "source": "Middle East Eye",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS1JxVk9fTHdXTUl2NE0zbDl4QmQxWFZpbm9xcFQwcjRQaDI4bE1WX09Odk8zbklVQ0g1c2FsNllqWS1YWS11Q1lzRFo4Q1d0My1zZWl5clJMb202YnpYaTI0bHYzWDlxOHpJNUh2WjFwZ3FSRzVOeXdCUlhmbDhZamxjcmNjOUtQWDlMVmZqUFBBNEd4aTFNUmVWVjZxbVNGb2xnQTRFQmNXdFRteThTbFUxb2d2Zw?oc=5",
+      "published_at": "2027-01-01T18:21:00Z",
       "label": "reported_fighting"
     },
     {
-      "id": "3a3497603e6b4e8cbd658b3e",
-      "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve - The New York Times",
+      "id": "6eef73d469e8ab90c4fbba69",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use - BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FSTU2dERlYWh2RTNTaEYxWkdvdkozZmZ6S3hOUlBtUHo5VEFldzlVaWRER2lYX3pvQkJLYkJONHRHVHhuWmwxem13RkxkSkRuRThYeHpnMHItejA?oc=5",
+      "published_at": "2027-01-01T18:18:02Z",
+      "label": "background"
+    },
+    {
+      "id": "83acff133c69d67bda479d5a",
+      "title": "Islamic Extremists Prolong Armed Conflict in Yemen and Sudan - Fair Observer",
+      "source": "Fair Observer",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2FOT1EwMW9tRnJTTzd1bXRJWF9seFRrT1d3VUFFTC1Lb0dUQlhYQ0ZyaGNNeWs0ZGZKOFczMEpmMzMzZ0duSzNsaDh4NmUybXEwbVBJSUdmWHNpOWdVS09TTDJsS3Q2VzRyT29VMmVvTkp4RFEzOU12U2RQbzh0TDlLaTJReXJhZU9IajRaUzVDUDBmYWY0NEZsVWwzQW1lR1cxVS1fZUJudnljVEYtSDl2QnY?oc=5",
+      "published_at": "2027-01-01T17:59:25Z",
+      "label": "background"
+    },
+    {
+      "id": "5e147d028f30609b19c382cd",
+      "title": "Cuba says drones built at bombed military site were strictly for defense - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
+      "published_at": "2027-01-01T17:51:08Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "15115c45588501b856d458da",
+      "title": "US intelligence did not believe Cuban drones posed imminent threat before strike on Havana - Yahoo News UK",
+      "source": "Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVXNDdU8xSDdoclhBWjN4TFpNa2NqN0dRNXI3Q2FWaFNOQXRjeFNyUjEwYXV3cF9IWUwyMF9vMVlsZXNmOHVuMFVqV1R4VVVwd2gxVWZDRjN0OU9RYjNhM2JoOHl1cEJxa0d0RnptdHhlNTlZZ2VfWV80cWVaSDFER2d3?oc=5",
+      "published_at": "2027-01-01T17:46:22Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "2a100d3f50af99e12c5aecb1",
+      "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities - Axios",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVNXU3ZZWVpyWVRoNnd3SkI5d1RYNEJadW5BOTJTOGdUektzVUNGRWlNU09laS1oYXh4OTB3ZDE0YzI2SE5jWUwtd2x0aUxvNDhqSkJkbVc0TG9meEhTNXVzNnJLYjUtdVdTWF9kaC1jeWR0YVZEd1A4eHQ2ZHRhWV83WEU5Vl9qNnRvSkln?oc=5",
+      "published_at": "2027-01-01T16:43:05Z",
+      "label": "background"
+    },
+    {
+      "id": "89de2d548d472dce30f5f27e",
+      "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike - PBS",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORDJhU0pTWFVLX2lqOHZuRzY1M2oxVHVJb09waUxOTGVUbzFCUXotRW5qQzR4SjZjV2tad1dUekJUZFVUamwxa2d3MWlXOER5MGRMc1FFemw2VnpqcHZnRUFsUXpISXRSSGRKNEQ3VTdXaUJIb184N1VkR2FGQ3ZodTBsQlltckhYRWN0bVh2TERQVlBWSEZqTmEweFVIbWxGXzJOaVZvNUlvVEJtSENkRGpOaGxDdFZXc1E4SER4SWZ5QjlvOXR2UmkzVjJweXNNLVE?oc=5",
+      "published_at": "2027-01-01T16:31:27Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "7a2a2ee11e2bca24ce1480f6",
+      "title": "Trump cited Cuba’s drone programme to justify strike, but US intelligence saw no imminent threat - Firstpost",
+      "source": "Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdUliRVJfbTA5Tk5TYndLWE40ZTh2SGRZSnFFdkp2LVNaQ1Yya09HWlEwRHZ4YUNRWmNHaE50dVg5aFo2MlVVUFA0V29YdGVUUW9BX3UxdFZOSExCc0d4d2c5aHNiSlY4M0VxNGpTQWtkckV3M01hWno5bkxYbVJUcFVheFJScDBKTkJNdENwVUMwTVJ5TE4zZ1VjR2JBc29zLTFVSzdBSE5LdF9COHFwaGtaM0ppN1Vjd1NTVkVtZ3gyRGxZLUE5SWNSWk1yeDFFNnR6M1FPb2N3eC1hQi02cnVlUFJhY0liYXfSAe8BQVVfeXFMT0xDMEJzakYyVkV3VnJWLTBKSkpJeFdObjA2NkxGZVFxSExqbFUzWXlYanUtTHlqRUh6QU9ZZlB1Y1RPdHlXcVdVMElYMXZQb3RxZFR2Nk9oTHNVcTBZbWdtaDlQSDN4WGQ5OTg5NHR2X3ZyR2VXZ0oxX25NWXlhaXJ0MjVLSmtRT0VrWktMUm9RODZkTlNzc2N5dFdjNkRoTzI1dm5PWWFMRFd3eE1kMW9NZUlaTElBeExZMDhjb1hjZ3o2MzR6dzkzRFl3MzlYQlFlVzA3UHotdVA2SDVBcWh6UXJRTC02c01CdmlDcHc?oc=5",
+      "published_at": "2027-01-01T16:29:59Z",
+      "label": "background"
+    },
+    {
+      "id": "f10ffde34eca9bf6fc49f304",
+      "title": "Ukrainian F-16 spotted carrying British ASRAAM missile for the first time - Air Data News",
+      "source": "Air Data News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObFRGdGh0T3lUVThINm5UTDVwei1BdDNkbFhCaXBzRVZBMEFrY1dKdVZRb25pdVB5Z0dLZ3l5SHVReXlYZEs5TmNQalR0Qmo1YS1mM2kzMDZocDZ0LXA3RGdpaGVwRXFvME9zb3duLXplMGpwZTN0TEJnX2VOa1JsenJqWXFhb0xPcTVwN2pCMktBS2toVVFPS1NrQkoyWGN2T0d3dQ?oc=5",
+      "published_at": "2027-01-01T16:25:36Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "adc5e39ae69bf8a03da3c2db",
+      "title": "New Year Begins with Israeli Strikes as More Palestinians Killed - Tasnim",
+      "source": "Tasnim",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkV2UzNncVdBaGJSeEljTVlPbXpVN2VsWmx0aHIwd0c1UGhKWDg2ZDd2MmhJSGt6MTdzZkpkSUVJWjg1NTI1TnNILUtCdW5FQk1NbGp3V3hzazBnaUl6anlQbVBNRUFNdGVRcndUd1hpczJfcE40a3pxUWtYM1JlTzVQbWQ5amttN2hwWkhhTFB4MHpjVmpwNWIxUWVWdmVzdmcxZF9tLXVjNzZ4cVRJTl82cW9hZzVa0gG-AUFVX3lxTE9qQ2RXa1RCOWZBMlU4R3dzX3FtZm5kUHF4NjA5S08wX0lDaUJTdWRtVkFYSjlTTnIzcmxLQ1l4RlRqWl95V05nZHAzcGVlZ2c2WTB5ZHZaQWJ4NnlZSGdnMVJlMzV2Z29rRDBwa2U1dTdjSXZFWEc2bzJCMDJlQkstN2tRVi1fUXdIMGlFb3RjaGJnX1FQNUtXMmIxaGhUWG5renlwYUxWcWoxa1FMa2o5NHBVU3FrX2NCYnhnLXc?oc=5",
+      "published_at": "2027-01-01T16:24:38Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "01b3d017c6f698ecb1476089",
+      "title": "Russia stages 530 jet-powered drones as holiday ceasefire expires - UkrMedia News",
+      "source": "UkrMedia News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT0ZYMEh1YkNMeDVzWkVCdHA4ODJKemJBQ0I4Tk51Wm9UaF9IdVE5M0hYS1ZycEcyX3M1Zi1iemVYWkJBZm5YUF9sM3YwREZYM2tPTEx3Q1lnNnI5SFh1SUJ4QVVCRWZuYXYzQTVaQ0VkUWxrU0Y5Q2lMUUQxaHc2ZEhGRUVMdw?oc=5",
+      "published_at": "2027-01-01T16:02:36Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "306ed353e55c54e566e8122e",
+      "title": "Trump Confirms Mar-a-Lago Drone Warning as Officials Cite Sea Drones - DroneXL",
+      "source": "DroneXL",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORVE0cFkzZC1tM3NweG43c1Zvb190RmZ4alJMSEZ6YncyYlN6ZDdmbWNRLXUwaTVacEtvQlJ5Q1RGNDZIMFVyVDdFVm93MVY3WHNWNWh4dU1VSkxJeVJIbWI4TU9mbkJwcmJ3eHY1eXFZUVJhZGJEdHp3VmpRbUVjc1NURndsU0k4RS03M0ViX0o?oc=5",
+      "published_at": "2027-01-01T15:12:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "f5f6bfe114e3eb01d2681dbc",
+      "title": "What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZE9oV2RPZUwxV0lsM3JHaVZQSW5pV3J5ZGhtSFpSYklnN0dyMTZLUjNVWVdOakZiYXpSbjktWUczRlM3eGxTSlFrQnVCbkV0UjMzOFg1UnQ0WkYzejhkXzZkY1BfZFd2VGx3UWRkZU1UUEtpNnE0U0NNelMyRUsxVWFpRVM0dXNUdTdwR0NRRW1oSlJhOHZLUk0yV2xfd1VfT2VqclJrTW9Db0U0WFE?oc=5",
+      "published_at": "2027-01-01T14:55:53Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "603fbeffc67edec40d2d7da9",
+      "title": "Netherlands close to becoming party to Ukraine conflict - Russian envoy - www.irishsun.com",
+      "source": "www.irishsun.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXVkUnFmbDJCVWNTcE1wMFIzNm9nWEJPTTNSdnE3cENhdnNrb1Y4TGtLSmlMOXBXOEVrZEZoc21GOVhlNW8zLW1TczVrQVZEVUdaUTh0SmxFdmxzT0RsUGxpTHlTRGg5Z3JMRWJNcjRYZGRZQUdFMkRBOFJCUDViR29Kcmd5a2xMM0NURkJ6QUJzZzRKUTZLX2ZMLVpnT2N0QXQwWlBTeUtxbmtMQ1E?oc=5",
+      "published_at": "2027-01-01T13:57:00Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "f49c943a6222c00ae237759f",
+      "title": "Journalists mourn Al Jazeera colleague killed in Sudan drone strike - Daily Nation",
+      "source": "Daily Nation",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdlNlcnQxSXZYaU9qX19meTRUX3NOeTE2M2tOc005bGFOSU9LYXlKQzJPQ2xnaWxCZ0NhR2dyQWtnZ2d5dlNhOHdBSWkxTi0xcFc0N1l4ajJZTlowOFNEU1g0T1g4bzNqNTU3SHl1SDNDWktCZWhJRlJJMXRYUXZ2Q2daVW05ODcxUVdfSEMtbU5pSXVwTE85SQ?oc=5",
+      "published_at": "2027-01-01T13:45:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "f7142c7975f1dd9d7f891b06",
+      "title": "Russian drone strike kills 16-year-old soldier’s son in Kharkiv - Цензор.НЕТ",
+      "source": "Цензор.НЕТ",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHBjTU10eTN5VUtSbVZSUmZkeFFSZjg2THo3NHB4dXhSNHZZZTR1eUk4a2tNZU03NFcwdFg4ZVlqRWxQOGpiMTJzb0V3dEZrNFBYYXRsb2hUZW1GTEVJQjZkekpLcmVuVGFLQjVnRUI3ZWRBUkRSbWJSZUdCc0xCZ0l5bHFVdDdoZHpQd3RxOFBXdWVFSTlQUnNoM3h5bmtlNzM1UUJEX05sV2VmTUpHXzhYTHc3NFpvZ1JMOHlma05TVUUyR1E?oc=5",
+      "published_at": "2027-01-01T12:57:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "7e607a8a791126d9b78592c9",
+      "title": "Sudan-Ethiopia Tensions Rise After Deadly Drone Strike Near Border Fuels Fears of Wider War - International Business Times UK",
+      "source": "International Business Times UK",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQXQzRnpnaFE3Q1o4OU1CalkzbUJfQU8wMklvNGg0Vm9lekNiVU5jLXpwUFUyY3pWRFNJZjJrMUxNZHRUMDhHbzVjRlBQaWxxRkpSVVpCekhTbFV6b2tVZjlwWEY3SHhLODZQQmdJUU5iR3ItX1FNVjhqS0U4TDRhVGpzdTA?oc=5",
+      "published_at": "2027-01-01T12:56:04Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "51636e6f1227ff12803623b4",
+      "title": "Al Jazeera cameraman killed in drone strike in Sudan - Zambia Monitor",
+      "source": "Zambia Monitor",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWpzUkNqRkNTcW9qb2x1cnhHZ2RhbE9FNGZ4ZDdFeGhNYTA4cjhDYzhMTk9mejhXTWZhcVNneHdXakpZZjh5ZFNRMEdRVm9xb1RKamt2S0hZQUs2TFFvUXdLcmY0MmlNYlMxdHdmUTJNUGx5OHZtVTZvTjlEQ2JuQTVONXVZOGE4N0Rn?oc=5",
+      "published_at": "2027-01-01T11:57:16Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "2794ef467c7da67c7383cb38",
+      "title": "Drones, inflation and anxiety: Inside Russia as Ukraine war nears 5th anniversary - NBC News",
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1pxOG5FaDdwc1dJS1IyMDNkY3BTLWR5WVdFME00bDQyZjBzdl8yMzNyc3JtdVpFc3hxV3o3SkpRT2hPajhGRWxYYjY2RGp3cHRqZmtDYmpWUUN1c25ZWXdhSmFUZVZqQUI0OXFnY1owT0ZISVR4eGU4QVRZY3FybkxJclZDTEQ5RU5kdkhEeGNWUjhDMDBVM2VHQWNJczRvWGZiYXlUenRYdw?oc=5",
+      "published_at": "2027-01-01T10:15:34Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "5bb49e3061da8c36019ef5ba",
+      "title": "Attacks Bring War Home to the Saudi Capital, Stirring Fear and Resolve - The New York Times",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGl3cFhTMlhCZmR3SFdwUzJobjhRYmNKY2EwbzZEUVZfTExSeE00MWp3S3lmMHZhSUpjQTlSN0pLTnNYWF9FOTZzTkp6QzEtTDNuYnZUTV9NTWRkRHJpekkwUmlNSzhlWDE3bEpSSDhwVlhfMmVlV3JabG1SMVp2dElURHBTSTNoMlRYNWkwR3BHNDhkaWc?oc=5",
       "published_at": "2027-01-01T10:08:46Z",
+      "label": "background"
+    },
+    {
+      "id": "5ee679372ad2bcd474689412",
+      "title": "Adem Polat: S-400 Exit and Turkey's Next-Generation Air Power Strategy - ssbulten.com.tr",
+      "source": "ssbulten.com.tr",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGZuN0t4TEhfWjhVLVpoaHctYXNiak0xdUhmQ2x0cDFxZDMweHhiN3oyWmJxWl9ZdFBsQmt2MWtiejRfSnMxX0FlQlBCamx2SW1yRlZudmxRbHcxQmpsNEZiSGZZRWlaUHg3LVRBcm5YN0I2Z0k4LUhsMnk1ajlxbkpSSGcwZHZxbGhFSVdGTENXTk55cXZYZkJURFpnZHZfTFlpYUNFVVhIdUU0bGh2ZXlmaG9uUQ?oc=5",
+      "published_at": "2027-01-01T10:05:51Z",
       "label": "background"
     },
     {
@@ -75,14 +235,6 @@
       "label": "background"
     },
     {
-      "id": "2816bc6aceedb237ec391648",
-      "title": "New Year truce halts long-range strikes on Ukraine but not fighting at the front, and six civilians have died - Euromaidan Press",
-      "source": "Euromaidan Press",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQUlTak5Pb3lYZlNkeVNvVmtzTEh4czJzZ0RQTWwyTURPMkVCRjNhU1ptZ2JwNGtJanpYMVNtcXRiOUNfbmMzOE9VdnJLakxRd0xWa3dLZk5rS1c4UVJRSHVfaXpyeFhDbzV0bzB4R1lCMXRZSmhpR1VueDFLaXN6UTUzcThuVEE5TGtyUG9zTjFGZkE2WWtBSmJrNm5XdU5Vd1JLN0kyRVBTVUExdlV2WTc2YXVxMEtxMlg1WHpNRzJGZHpRck1SX2M1VTN0RzZ2TW1qNlNEaFBUclUyU3VubWdn?oc=5",
-      "published_at": "2027-01-01T09:01:39Z",
-      "label": "background"
-    },
-    {
       "id": "dc2c312f62f1b00962484ff8",
       "title": "Drone Attack Hits Hotel in Eastern Sudan as Tensions with Ethiopia Escalate - اسلام تايمز",
       "source": "اسلام تايمز",
@@ -91,27 +243,19 @@
       "label": "reported_fighting"
     },
     {
-      "id": "e88d1c0460f86c02011bcaf7",
-      "title": "Turkey’s CAATSA Gamble: Will Trump Prevail Over the New Democratic Congress? | PA Turkey on Patreon - Howl.Link",
-      "source": "Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sWk0yQm51NF9kM2xzby1pOVBwS2NzNTBXMXBBV0NlSlVQMUp5bVE4dDVpSkNZOTJfLTcw?oc=5",
-      "published_at": "2027-01-01T08:40:12Z",
-      "label": "background"
-    },
-    {
-      "id": "cbe4df4e4003a836b0fa11c4",
-      "title": "Gaza: Israeli Attacks Kill 13 Palestinians, Seven From One Family - ClashReport",
-      "source": "ClashReport",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZC00anlIV3I1MDJ6Q2RtVkVzcXhiYUdyLUJJU1dKa1hUcWRHbHczYjczd3RhcjRyaUZiUDI0SXBiT2Rub19RWmlyeVM1NFl5TDJiQjBkYmJuMElWLTZlUVhiZVg0RFV6TzVHUGp5WUlCWFdjS3dyRm12QWRGMlpRd190aXVQeXNUV3ZMMHNPUlhIU0NKS1pialUzeGJKOVZQMHhCeVctb0NFMkdwUmJHdnFUdmRCQQ?oc=5",
-      "published_at": "2027-01-01T08:06:00Z",
+      "id": "a3bf15572f2628b116466dac",
+      "title": "Russia violates New Year ceasefire, killing 16-year-old boy in drone strike on civilian car in Kharkiv - Georgia Today",
+      "source": "Georgia Today",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOVV0UkdkMnlIdTExM2E3eDRzbDh0bURWQncyaTFLc0c2Z09lMVFTNjdZMmNDRzB4dDdkTWg5ck5fa2hYa0FBTHFpX0xQQk9JMkwtRHFvTjF4Z2NGTlFHYVFYUS1JUlhwTkhWR2ZlZndTNmMxV0NuNHBKNExGcWtHcTFyal9lYVNrR3JlQUx1ZHdjc3V0blFsYWNoYm12NFRpeFlqSEhRSnpiN3o4dENPdkhkQjlINlRaRjNzWF9pZ05jMGd1?oc=5",
+      "published_at": "2027-01-01T08:05:05Z",
       "label": "reported_fighting"
     },
     {
-      "id": "88504bd0fc6ced28696c7796",
-      "title": "Parts of a Russian drone lie on the road near a car with the body of a person killed by a Russian drone strike in Kharkiv - The Lufkin Daily News",
-      "source": "The Lufkin Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNG1fVWFQSl9oeFBzbnAwSkYxVWl2a0F3U1Z3Rl85cFkwNDdtWkV6ZzR6UDlxRTN6dk9oaVljMFBwdjdhSzhqRnA1eDRiQUNSclRzem41TnFoTnNadFdsQk1RYkFPdllCTG42ZTE2NFVOX3BfWFlKNVZoVkpKUElZVjRXaGVSSXNqQS1hUENUdVlhZmMtZWxiZXdjNklBR1dHeEFNRGRwNHQtZXlTQmVGbDR4aS1UVW9rdHc2a3Vzc1RScGhoMzIzQlkyUzRfSnljelVHSUVYZU5fLVZ2ZE8yNTM5N29XTzNmZjFFeDJjb2U1QXRlYkE?oc=5",
-      "published_at": "2027-01-01T07:47:25Z",
+      "id": "cbe92c0c45ed00f1dc555ab2",
+      "title": "Missile War Monitor: Russian drone kills a child in Kharkiv as the New Year truce halts long-range strikes - IntelliNews",
+      "source": "IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZmZIcU1ITGYwU2dYWkxtTms5V3pFOTRCVlhudU5yLURuMVBhUFlGeUgtT2x0VktVRl9SLWl4REx5eDYzTTA2Y0Q2Z0xMLVVWSFNoSWwwX1Bqb2Z2c1FBM0VDQzNZeXVaY0ctY3dFNXZ3OTVJa09kU1JpcXc5c0UxLUQ2RURMcTBabVNOOHFab2dPb0RBREdrWEtpTjFqbGMwUTVDMVlGN3FmOHE4NHZpZUN1RURJUDZiYmxaMEtqOEdvVXREODhLOUZuRmpxQWc?oc=5",
+      "published_at": "2027-01-01T07:59:01Z",
       "label": "reported_fighting"
     },
     {
@@ -123,155 +267,11 @@
       "label": "reported_fighting"
     },
     {
-      "id": "ef3bbf1085fd1bc20b08dce7",
-      "title": "Moscow warned The Hague because of drone attacks on Voronezh and Crimea - EADaily",
-      "source": "EADaily",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjlkamluZ3NQalZhWHdqUnJsSkpuZy10Tm05VVJxNFoxanh3cmpQV3V6bDd5ZUxEMVc1eWNmTWhDbDZlcVVEdGp5RXRZSWNiam40dnNoNWtrUkwxSmg1LXlOSmU0RmxOV1ZtZTBpWGxQLUJ4WnZlVGc5SDdSRXlWb2xqanRKd0lxNU9Xd3ZGMW91NlRIVkhZbEJYVG9TSnFrQ0puTmxqczM4SDN2R2M40gGzAUFVX3lxTE9mLXNkRmFDQjduNVFjSU01VUI3eWIzdDFBaDVfQndnTGluOFlwcTNheFFUQ0YtaGs2Z0MyLUVkOVJLUm9tdXhUTUViUDI3OGsyRXBzdVMwUDl0NGVMY2RPQXh6UlFEbGZMdWVNbGN0Qjh3UFlZbUxCbWlheTNiU3I2RmdqYmZSZ2NVTUE0VVlaSjlHSjM2ZFRHZWlaSGlpNkpTSGdlZmt6U19QM2lpZ04xSzFR?oc=5",
-      "published_at": "2027-01-01T05:24:00Z",
-      "label": "background"
-    },
-    {
-      "id": "d7ea65904900cb29175ffb00",
-      "title": "Moog says its MR SLED mobile air defense system went from final design to firing range in under four months - Defence Industry Europe",
-      "source": "Defence Industry Europe",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV0kxNm1JenhTQkhScVltWUNPaktTcFhUcmxGS3lTeW4yZHpCNTBpV0xRNTh6S0t6NmxRdktkZVZUUV9FX2tWajROTG5sWEpZd0w1cDN1ZTRkTmlyMlhVaWxYNzBPV0c2UGhRVXg2ZE41NVJkSXpnS3FuSEtLUXFsT3ZtbkpGdnAzRHlaNkRWTXBEZFJQOFF6TkxYaGI3NjUzeWZEclN3Tkl6Y0dOQjJSS1ROYmNnMFdRcW12R1FiZHBUdjlWUWlFV1pzek4tVk9JclE?oc=5",
-      "published_at": "2027-01-01T00:41:21Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "a0f74037c661cdc2101d502f",
-      "title": "The Navy Must Address the AI Drone Swarm Gap | Proceedings Proceedings - January 2027 Vol. 153/1/1,487 - U.S. Naval Institute",
-      "source": "U.S. Naval Institute",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0dvQXJWSVk2MzJXNG5mTTl0RFAwbHJUU3kzNGRuSmp4VDhmd2k0LWozMVhJOEVCLXRvWXA2UFFUTGJqY0IxMkN6OVRrdVozRkJhUEc0MkdCWG9GUzNaY0dqc1lpV0ZGaGV0d2pDRkNzanlUbXc0a2lNR1BneWl4ZlRvbE55MC1fOGMxdjNmVllSbk8wbUo4?oc=5",
-      "published_at": "2026-12-31T23:59:01Z",
-      "label": "background"
-    },
-    {
-      "id": "2a2b8606aa6b3376373cf003",
-      "title": "​Turkey Gets Rid of russian S-400 Systems, Potentially Paving Way for F-35 Return - Defense Express",
-      "source": "Defense Express",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVUxd1o0ckU0blJSVkwxRXNZRjZWSEt4SkhIZHNYLXVaQ0xxczhiWUJkb2FCb0dYWUoyeE05cElwanBLWmJDTGdnemJRN1ZxRlN4TnNreXFnZEdvZDJ1OEZIcVhYQm5xN0lGc2wwaHFpVHNlZGhTVmNSMl9qbFN5aENhREFmYm1uZGQyM0FVVlE4dmJDVkZZZm00STgwa3I1bFJleFRIb3ZLRW01Y0lNSGJkaGZaVVhqUEVoMlRR?oc=5",
-      "published_at": "2026-12-31T22:42:03Z",
-      "label": "background"
-    },
-    {
-      "id": "ad49f6c641ce9450ef959d58",
-      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan - Modern Ghana",
-      "source": "Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rUlBfNEZoNzNrbGVvMlJoTFFNemVoc1ExSS1KNXduWWxuMHc0Tkw4Mm0xSGhSUDlkZmtlZVpyNGg1RlkzdEVKUEdmYkROUWxVNU1HNnVpekpDSmgwNXRtNnVmYkh4aVXSAVxBVV95cUxOWmVYLU90alV4TExhS0IwX0s3X3p4QXFxV0lMb0pCVVozYTZRbEd1ZGxCUlZJdVUtMnkzdzVsMUJubHhRaDBIQTQtSGh4SjNWVjVvYW5xRGtOeHRxbQ?oc=5",
-      "published_at": "2026-12-31T21:40:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "538cfff7c6ec54251fd66206",
-      "title": "US Strengthens East Med Partnership as Turkey Seeks Defense Rapprochement - tovima.com",
-      "source": "tovima.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTldFa0xwWlotY1Z1SlB0NGhzdTZOTkxJMlJEb2poQWdzYnU4WWRNYmJlWHBfWmZEeWJDZDV0WWUwZC1kQmNMQmdqVFF0Q181cWNuS1lySUp6S1VGSzVValVTcWFIS1BEd3Vwd0IyQlRWVFlJdW9EdTBURnQwanA3LThnZVRHMWhMVGV5MHFDS0hFTURLaFJtN0dOZE1LSlBoQ3ROcS1idkNCQQ?oc=5",
-      "published_at": "2026-12-31T21:32:15Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "a4757768a78a7a20cd19c87a",
-      "title": "Trump says Israel warned Cuba could target his Mar-a-Lago estate - Haaretz",
-      "source": "Haaretz",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcWR2bks3bFAyRFpWbjcyQUZrdXR5em94VV80WXhKU3ItR2RXUklMZUJZSzlpZkN4QW11Xy1ILTVpcGJvQS1oV096eVZUSi01UGMxc0J0YlRpTnktM3Q0TmhBWWRxVjZnamRYTnhndFpmTDFlTlBmZU5wOENYVlZ2a1REZngyVGRVcHVYeF9lUHJpU0Y0RDdMU0dWaW1CYWpLOU1nRUcxWDc4WVd0cDNaQ2V2UmdwR0haX2x2Q3YyTmRST3diZ2ZSa2ZaSGZFSmthTnBReUVTYmdPZVhTQVF3MTdVYVpNU0pxSEFV?oc=5",
-      "published_at": "2026-12-31T21:07:00Z",
-      "label": "background"
-    },
-    {
-      "id": "36937626f91aedb06c94e4a7",
-      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack - Al Jazeera",
+      "id": "88351829a2122ef60868d3c2",
+      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount - Al Jazeera",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONjdwQ2ZIT21xbDlJTVUzMDVVY09LOVRTeVQzYlNpVXFGb2tYVW1VM0hQT2xiam5HOUwzQ3hlbl80WmtmV1RiMTNQUklyTGc5VzVmRVRtMTlaZHB3OGdvSm42eEJrVnpSZGt0OHZNLXEyTElMd3JTNDJRQ2tuQWFnZWstdVpCdW5lNG42b3BDSENBcmY4dy0tMWZOaWVUaFgzdlNLNmJNQVAyeWxxM1RncERxSFJKd9IBuwFBVV95cUxOOTZzYWJOUzNwVk1va1h6eFVfclNRMWR3RTdNMXRZeGhubGZveVdTS1hpOVJZeC16Z0p6UnFEVmo3T2NkVTlsT0JVcVFyQVpNWUF1b0tMVzYtTzBTbkt6NDAzMUdZZGRkVFFscmxUWTV2QTY3VDQxWHB1N3JfY0o5WmxodnhleVFQalQwSVVlUTN3N2xWY0FrYkRqal9sTmUtM3RjNVZnSjgzNGFzRnlsX05XNEpnR1VqVUw4?oc=5",
-      "published_at": "2026-12-31T20:38:40Z",
-      "label": "background"
-    },
-    {
-      "id": "c9856be2fd7b5792cdebc037",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations - BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
-      "published_at": "2026-12-31T20:15:31Z",
-      "label": "background"
-    },
-    {
-      "id": "03dbd681c9afc0a5dce93b4e",
-      "title": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago - NBC News",
-      "source": "NBC News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXRKTTRpVFFYdzlRb25ha29Jd1ZTRGQ5ZVdJUUxFQ0ZrNndoWUJqNVpFblpYblVLeDRwVXh3Z0pkVkJzWHZYakU3ZzJ0ejFvU3ZWWGpyVEZYM2NYQVRMRVlQRjZiRGZDM2hFZ2JRNDl5cEcyTlA2YzFGTnVUbVZtMEVSR3ZZbzhhYU5mSnNid21hNVQ3NFBTcDJJMzNSWEE?oc=5",
-      "published_at": "2026-12-31T19:11:43Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "a9e6be5588c939a1e62fbdf7",
-      "title": "After intense negotiations with the U.S. and Russia, Türkiye begins transferring its S-400 air defense systems to Indonesia - Zona Militar",
-      "source": "Zona Militar",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQS3pqemk5RUdIMmIyU2x3bUl2SG5hNmV6UXFtcDBMMFdUR05YMTRfWnlTaHgxYXVEby1NQW9UUHl5aDBBQlllUGwtZG8zVzBCdW5RUUJxbmpYWjRmT01QZlJwa0Y1ZTU0cVRKcDY2RkRySlFENGpxUm1SLXZRb0tBdDYwY1czd0JKcDdzWFZMZFBjeEhFVHJZM3NOb0ZHVWpHYzktN3U2Szl5NERCRWhMX3ZBb3ZtMzZBYkNWMm1TQ0x1cTRaOXVzRGxkQlRaM0twVFlwVWJHY2g3N1FWN09CZGUyS1YyZmRoU2RJbXRScE1XbnpjNUQ3dA?oc=5",
-      "published_at": "2026-12-31T19:05:00Z",
-      "label": "background"
-    },
-    {
-      "id": "247aeb23e7ae3cadd5c647b5",
-      "title": "International Oil Prices Surge Nearly 6% on Fears of Renewed US-Iran Conflict…Trump Says \"No Decision Yet\" - BigGo Finance",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54bjNJVEtFZEVxRW5jckJHdTdBcUdtRDNrbWk0cTNTNWNpTnFsRGpSdWdtRFQ5c0xGX2NkY1hFOXJ5Q0lZbGtjc0RKeEhCQTU4cDg5QXpPLUp3UzJRVDJYaWMydE51UTF6a3VvOERnaEVTTDhxVXc?oc=5",
-      "published_at": "2026-12-31T18:35:00Z",
-      "label": "background"
-    },
-    {
-      "id": "49e5f33ce934d31ab791acc6",
-      "title": "Russian Drone Strike Kills Child in Kharkiv: Ukraine - Al Arabiya English",
-      "source": "Al Arabiya English",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnR3amdpTkpPTmFHcmQ1cnNWZjNiblpNLWFfb29rU0VOd3J3UHVRS3RFbW1raU8yNV9qLXE0VThwbW5VdVhkM0lXTEVNM01NSjNGYjNRRTdIZUV6WG1kMEJSTlVMUmpSbjBPSndKM01TeG95Mi1uNFdCMjF0emdkQ0hSR2Vxb1V6Z081Qy1fejluNXJMeUtNaFJ4VlBETF85SDIwT2p4RdIBrAFBVV95cUxQODcyRFdkVG8tU0N5QUM0WkN4X09qNWZlMDdULUViU1A0TjVfYzVjUVR5LWxzV2I3ZzdhOTRaZWI5bzlGbjVnYWFDU2Q5a1RZTDJLTXp4WW9EcDhoZzQ5di13RFpzY21WTUtzZ05YYkY5dVppWEw0QWNSR3ZHeGxiWXQzcFQ5QmZkeUFTYjQ3OU9PcGlSRGRjVlliVmpXc3ZUTUJqdFFRZU5iOW5P?oc=5",
-      "published_at": "2026-12-31T18:17:07Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "c30cee49c6c298f403df62e0",
-      "title": "Surface-To-Air Missile Defense Systems Will Remain On Palm Beach Past Sunday - Newsradio WFLA Orlando",
-      "source": "Newsradio WFLA Orlando",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLVZQMTcwTjBoUGpuYkE0NmVjZzFIbGkwdTJrZ0hBSWVVdW1ZQ0JTbGswWGhkem45Q05xQ2I5MU04N0NFUklqVWFXU2dPVUtMdUU5ZVpHQ2U3RVl3WnRNend3d0U0VHl2NE9lMGZaOUpDOVB2VmZsOTFkb1o5TGRnX0VUTHB2WkVkc25xWUc1ZFVMSWQzRE1SSkNYVlU4T0dNMi1ObTZmWV9OUTI2cU1HbkFCcXNxT2ljTWZTOEg0VHhJSlM0dktob1ppdTBMN0F2bENRMDJMOUpBUWdsNlRSVnhZRQ?oc=5",
-      "published_at": "2026-12-31T18:13:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "c22a714de575b91ede67f7a4",
-      "title": "Sudan: RSF condemns drone attack that killed Al Jazeera cameraman Al-Tayeb Hassan in Gedaref and calls for an investigation to establish responsibility for this crime - RSF",
-      "source": "RSF",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTGRaWnR2QTRsUDg5VnAzZEladjZwZUVPZG90dGhBeWNYV3lDeWpDUHVuWE1NODF5WHUtY0tIdnFuVXM5MGtfZThBaGpITkdVQTFqcmQ2X0FTcy1uNEpLMFV1VjdGcVNjOGZQa0hBaHpUVkREVEoxRi1FXzJJbGRjZ3ZiM1hvclBIRUdtWDZRR0FhRWxFZ21mdHI2QUFSV1dhdjFESWFlR1NxTTY0MllxT0ZR?oc=5",
-      "published_at": "2026-12-31T17:03:57Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "ad5983d254f6a75353e7d0d6",
-      "title": "Russian Drone Strike Kills Child In Kharkiv, Mayor Says: 66 outlets compared - NewsCord",
-      "source": "NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3lVNnNHd0dkU082MVV0WU1DZElPdklNN2lZYVM5N2N2Q1lJX0hYWlh2OGdTTjVNT1JlS2pOVkxSN2dUWWlNcFQ1d3VuNm5na2F1SkNncnNHekpyM1hhR0Jjb0t4bkhnZFYzZlRQanpjdl92SWlrS0VLWTV4Q2NwbnN5Mll4RWtsVEhDRV8yMXdnWHBsZlhXN3hUYzItRHF2YmlqZ3UyMWdjWXc3bWpoNmNmLWRzWEVLSEZfa2NXYlhmV0txNTI0?oc=5",
-      "published_at": "2026-12-31T16:39:35Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "14ccef1b0ec0902ad55d1c1f",
-      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike | #AJ shorts - Modern Ghana",
-      "source": "Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YUEJrbTFrQ3I1cTB5MnBXQXdqd3c3RzV0S0FfLVhHV2lOdGNFY3kwMWxBV3k1UnY4VURRb1NBVXd1Q2N2VmNXOENJWEJmVHNuU0pBejZGZGVQQld4bndrRkMxN2ZUUFnSAVxBVV95cUxOVFhyZGFMN0ZpeWRLUmcxVDRFRmd1Z3ppMGVSVU1yUk9WWlRjVFNYQlRIc1UxQTNMalNabnc3cl96VFV4aElubDJzZTZhN1JFd3ZWYklvWkNoVVNNUw?oc=5",
-      "published_at": "2026-12-31T16:30:00Z",
-      "label": "reported_fighting"
-    },
-    {
-      "id": "9cbb4a2bde9fa19323bf29e6",
-      "title": "Steele: Trump ‘brazenly lied’ about every military conflict - MS NOW",
-      "source": "MS NOW",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQW5QNlI2YnAtMjB4WG9wamdWMk5qb3c3WmZOOC1MRTBuTk1Tcml5V3FpZy1KYzEyUUVHWXNMRndXNU9FR2NJTGZISFFvb0hpMVlPVm9tVVlYaHpfWno3UUJLM3hyU1JkVkRjZWVvVzNvcG9yMGdpdlFMeUZ2Y1Nna0NaZUxOOG1pelJUTkxBVlQ1Q1lLQTliY0NZMGo1YUhuc0JRdw?oc=5",
-      "published_at": "2026-12-31T16:22:18Z",
-      "label": "background"
-    },
-    {
-      "id": "01f9f6f90522fc38f917dcd1",
-      "title": "U.S. Signals ‘Renewed Cooperation’ On Turkish F-35s After S-400 Transfer - The Aviationist",
-      "source": "The Aviationist",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zOVF2dDBSVDRfR3VLbWZoeURHUzJ1WXQ2d3JKSTZzbFpURS1vM0VwVVc5cExObGtNejJKR05abWM4T0dwOFdKRm9NdTFJdjNGbnNtMnhzdHlSY3ZHbXFzTmduekluakdPTU5Da1R3?oc=5",
-      "published_at": "2026-12-31T15:19:00Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWjR6TlloRE5HWVdNRi1JckFLRlB2bzQ1OXBIcUJpRTMxenRjNXExWGlaNXZ1NGpBblU3M1ZKd1RhQk9JRFpWOGlFWmFndlpYU1VOU0tyUmF2Z1c3NFhnUHV4XzMyQ1NQbFNFTkpheU1tVUlVaURvUzlyZ19INGpPMEw5NWFLRjVia0JuaHAtZFI3OUtvVXZJQkRwUzJtTHZLS2VzVGRBb2RROG82QnlSQdIBtgFBVV95cUxOSFY5RVY0eElIbDhBRDV4NlhqLVFuT2I2V0pIcVNjUWcycDlNWVBqT3h2OVFwbGU3NFBVTm1GQWNYeEVlaDBVQV9Ib3RhV2dCZXdPWW9NVUl6YUxDLUl2TGtwY2lfcDhlV0ZQdEkxNjNrUlhYMkVWQnhNSUU5UTl3bXlpQzUzRDZEeVZFZmxqX0xjcnB4ZUg1TFZ3R1VMWjU2TXFMeGdRVXRuQ0pWQzROOVpOeHd0dw?oc=5",
+      "published_at": "2027-01-01T07:15:05Z",
       "label": "background"
     }
   ],

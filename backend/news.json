@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T22:24:34.111862Z",
+  "timestamp": "2027-01-01T03:23:15.793764Z",
   "feed_status": "ok",
   "feeds": [
     {
@@ -10,7 +10,7 @@
     {
       "query": "https://news.google.com/rss/search?q=defense+systems&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "items": 100
+      "items": 92
     },
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
@@ -18,22 +18,54 @@
       "items": 100
     }
   ],
-  "archive_count": 5324,
+  "archive_count": 5329,
   "window_hours": 24,
-  "story_count": 97,
+  "story_count": 85,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 38,
-    "threats_buildup": 27,
-    "reported_fighting": 32
+    "background": 33,
+    "threats_buildup": 26,
+    "reported_fighting": 26
   },
   "class_shares": {
-    "background": 0.3918,
-    "threats_buildup": 0.2784,
-    "reported_fighting": 0.3299
+    "background": 0.3882,
+    "threats_buildup": 0.3059,
+    "reported_fighting": 0.3059
   },
   "articles": [
+    {
+      "id": "d7ea65904900cb29175ffb00",
+      "title": "Moog says its MR SLED mobile air defense system went from final design to firing range in under four months - Defence Industry Europe",
+      "source": "Defence Industry Europe",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV0kxNm1JenhTQkhScVltWUNPaktTcFhUcmxGS3lTeW4yZHpCNTBpV0xRNTh6S0t6NmxRdktkZVZUUV9FX2tWajROTG5sWEpZd0w1cDN1ZTRkTmlyMlhVaWxYNzBPV0c2UGhRVXg2ZE41NVJkSXpnS3FuSEtLUXFsT3ZtbkpGdnAzRHlaNkRWTXBEZFJQOFF6TkxYaGI3NjUzeWZEclN3Tkl6Y0dOQjJSS1ROYmNnMFdRcW12R1FiZHBUdjlWUWlFV1pzek4tVk9JclE?oc=5",
+      "published_at": "2027-01-01T00:41:21Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "db04a3daa724f100fa520c08",
+      "title": "Before U.S. attacked, CIA determined Cuban drones incapable of hitting U.S. mainland, source says - MS NOW",
+      "source": "MS NOW",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNmI5aWxxMnF0VDBVTGxvbzJhRXU3TGVTRFhSdWxxWjlqYUtqSncyd0NrSmE0alYwcVlBbDFIcE9uTTZCdXNqd2VzSXNxR1llRm1DU3pmS3dtd3dxb3dhbGoycW9OcWFwWTNyYm1NUWZseWxPekJlakU1TWllZHMyQkhVQjFfenFvelJsNGIwaFdCV2xhQkFjSWtiaDVQZXNjdmNQbUpjQQ?oc=5",
+      "published_at": "2027-01-01T00:01:13Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "a0f74037c661cdc2101d502f",
+      "title": "The Navy Must Address the AI Drone Swarm Gap | Proceedings Proceedings - January 2027 Vol. 153/1/1,487 - U.S. Naval Institute",
+      "source": "U.S. Naval Institute",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0dvQXJWSVk2MzJXNG5mTTl0RFAwbHJUU3kzNGRuSmp4VDhmd2k0LWozMVhJOEVCLXRvWXA2UFFUTGJqY0IxMkN6OVRrdVozRkJhUEc0MkdCWG9GUzNaY0dqc1lpV0ZGaGV0d2pDRkNzanlUbXc0a2lNR1BneWl4ZlRvbE55MC1fOGMxdjNmVllSbk8wbUo4?oc=5",
+      "published_at": "2026-12-31T23:59:01Z",
+      "label": "background"
+    },
+    {
+      "id": "2a2b8606aa6b3376373cf003",
+      "title": "​Turkey Gets Rid of russian S-400 Systems, Potentially Paving Way for F-35 Return - Defense Express",
+      "source": "Defense Express",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVUxd1o0ckU0blJSVkwxRXNZRjZWSEt4SkhIZHNYLXVaQ0xxczhiWUJkb2FCb0dYWUoyeE05cElwanBLWmJDTGdnemJRN1ZxRlN4TnNreXFnZEdvZDJ1OEZIcVhYQm5xN0lGc2wwaHFpVHNlZGhTVmNSMl9qbFN5aENhREFmYm1uZGQyM0FVVlE4dmJDVkZZZm00STgwa3I1bFJleFRIb3ZLRW01Y0lNSGJkaGZaVVhqUEVoMlRR?oc=5",
+      "published_at": "2026-12-31T22:42:03Z",
+      "label": "background"
+    },
     {
       "id": "ad49f6c641ce9450ef959d58",
       "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan - Modern Ghana",
@@ -67,28 +99,12 @@
       "label": "background"
     },
     {
-      "id": "e96f3633492f83ad3cb7aa89",
-      "title": "Sudan Doctors Network Blames RSF for Drone Strike That Killed Al Jazeera Cameraman: 27 outlets compared - NewsCord",
-      "source": "NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcWdURzhkd3lmc2Y4NFFHUjRTMFJ1ZFk2QW1lUVloV2w5bUZyb1ZlSURDSXAwMXRGSFBHV1ZiV2Z2X3Z6dld4WXRKZU1SenkxYTVUOHRRaGFTdEpyYlduQjl4dDIwOXBCdC14XzhzTmdVYjFWd09qN002MHJVYmkzVnE1bVVsbWVBZ3NubS1UQ19VZ0tnWlJjVTQ0VVEydWV1SGVFVFdyak5ULTl3bFN0Y3lPaGZWWkdxOERJ?oc=5",
-      "published_at": "2026-12-31T20:32:25Z",
-      "label": "reported_fighting"
-    },
-    {
       "id": "9fa8fbb0ec882db5f8357a43",
       "title": "US Pushes to Introduce Anti-Drone Lasers at Nuclear Facilities - news.sbs.co.kr",
       "source": "news.sbs.co.kr",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNUWlDUktxVktRbGs2QmR5aTNjN0g1R2RTaC1ic2RvLVNXOTljMDM1M2plM1JpNVplaHZZbmVvdUhfY2ZQZlJWZU05T2E4d1Z3N2JvTDdxbW5LY3g1WHgxWmVLMnRqYWstZ1hHWENn?oc=5",
       "published_at": "2026-12-31T19:50:38Z",
       "label": "background"
-    },
-    {
-      "id": "7b1c480acd033229ac8d5237",
-      "title": "Russia Breaks New Year Truce Nearly 4,000 Times Despite Halting Missile Strikes - Kyiv Post",
-      "source": "Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iNDR0a1piZjZrcFpLNnh5Z3Bka19jVjRxdjZBTHFTNlQ5OXJMM3pycWJocmtaV2NyM2R0ODhBczAtSncxZUJkX1NWaw?oc=5",
-      "published_at": "2026-12-31T19:49:47Z",
-      "label": "threats_buildup"
     },
     {
       "id": "a9d7bc2ad00aa17cbbf0980b",
@@ -195,14 +211,6 @@
       "label": "reported_fighting"
     },
     {
-      "id": "125b4144a62da1bf953b33af",
-      "title": "Turkey Expects US to Lift Sanctions After Removal of Russian S-400 Missile Systems - Modern Diplomacy",
-      "source": "Modern Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRWlSVEtnWjBYU2ZycTJFSkJHdWVpLWlCc3JaSmxNVmtTTkxiWVpOSUFDSWVUNGM0bzNiSUNsRFZoVWVXeGpNRWpIak1aVDFmaTFzTnZSWjRpX0tsbkVaUllNUGVfRzBpUmh1TGp4dnYxVXpfajZJeFFRYkVtbDN4eFA2OTBIN0thbTE3M3N2REZQdmY5STl0NFRtN3ZRN1FLM1IyLWh6VEJnTEJ2SEdpcU1leERXbnEwWWRodVJ3?oc=5",
-      "published_at": "2026-12-31T16:25:00Z",
-      "label": "background"
-    },
-    {
       "id": "a200af3598c987c996491c5c",
       "title": "Turkey Says S-400s Left, Urges US to Lift Sanctions: 73 outlets compared - NewsCord",
       "source": "NewsCord",
@@ -265,14 +273,6 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYnFqckp1NHdwd1Rael9IZmpRVERtbTcybGFyNmFsT3dCNnZsaldfV3hJdW1uaVRkZHB0YUxnbGVhbHpESmtDUXVOcmRDUFFYTkQtTUdyOUZtakNybUZXTTRZNzFsejk2S3c2U2d6V0l6WGxrR0FiV0YwVjdlZllFNExUOEhYZG1QRkpweklxSzFaYWZLRHpQWjAtdGczOGQzaHRSUTYzRTJZQnRqb2U5NjRTOEpBVHg2QmI1cHhNUQ?oc=5",
       "published_at": "2026-12-31T15:09:40Z",
       "label": "background"
-    },
-    {
-      "id": "33f2aacade27cf408f5e186e",
-      "title": "Drone strike on Sudan hotel kills Al Jazeera cameraman Eltayib Hassan - MLQ.ai",
-      "source": "MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN1ZVb2FKdWEwVmRObHlhbGp1MmhnOUpEajJXNjNaMHRkejEzVVRFaDVGRk9ycGE4V3RWU19jWV9MQUYxUHVJS1hHNWRvR0hVZ2luZTdkY2wzNEY0Rl9tYk1BTDB1MVFaeHV4aWpvdEZ2X3dSS05KWm9DVVM1Y0ZKamtRM0JvMVFxY2UxajBUa2x1b0VJ?oc=5",
-      "published_at": "2026-12-31T15:02:48Z",
-      "label": "reported_fighting"
     }
   ],
   "test_macro_f1": 0.6219205630970337

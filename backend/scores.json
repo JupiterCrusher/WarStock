@@ -55400,5 +55400,13 @@
     "raw_score": 7.36,
     "news_feed_status": "ok",
     "score_version": "keyword-v2-dedup"
+  },
+  {
+    "timestamp": "2027-01-01T11:57:26.211668Z",
+    "stock_score": 0.0,
+    "news_score": 0.374,
+    "raw_score": 7.48,
+    "news_feed_status": "ok",
+    "score_version": "keyword-v2-dedup"
   }
 ]

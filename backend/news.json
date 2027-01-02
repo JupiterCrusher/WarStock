@@ -1,6 +1,6 @@
 {
-  "timestamp": "2027-01-02T14:55:58.280230Z",
-  "feed_status": "partial",
+  "timestamp": "2027-01-02T19:46:53.793305Z",
+  "feed_status": "ok",
   "feeds": [
     {
       "query": "https://news.google.com/rss/search?q=military+conflict&hl=en-US&gl=US&ceid=US:en",
@@ -14,265 +14,265 @@
     },
     {
       "query": "https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=drone+strike&hl=en-US&gl=US&ceid=US:en"
+      "ok": true,
+      "items": 104
     }
   ],
-  "archive_count": 5474,
+  "archive_count": 5555,
   "window_hours": 24,
-  "story_count": 49,
+  "story_count": 111,
   "model_state": "active",
   "model_version": "2026-11-23T191421-784397Z",
   "class_counts": {
-    "background": 30,
-    "threats_buildup": 12,
-    "reported_fighting": 7
+    "background": 50,
+    "threats_buildup": 21,
+    "reported_fighting": 40
   },
   "class_shares": {
-    "background": 0.6122,
-    "threats_buildup": 0.2449,
-    "reported_fighting": 0.1429
+    "background": 0.4505,
+    "threats_buildup": 0.1892,
+    "reported_fighting": 0.3604
   },
   "articles": [
     {
-      "id": "511b05325a6529cbf2d1384a",
-      "title": "Southern Cyprus activates air defense systems after explosions in Limassol - Report.az",
-      "source": "Report.az",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdUNuRGhtUWM4LUNQNTNzZ2psSVZ3bkwxR0NRWlhhcmQ4TnZMT2NNSW5HTHB5cC1UNkYwdlZkLWV4Z0syUFhWWUxSZElXTFo3QWh4bXUyZ0JZSHFPd0FJYS1JSkdRT0wwRVpxOUk1eEE4YU9xSjVOLXFuVGY0c2lzSHRNRzRYM0tYWFdncVFvblh4TDI5NG5TRXJWOV9VRF9qcWlYdlZ3d0ZFTVRSbkdEOA?oc=5",
-      "published_at": "2027-01-02T13:29:45Z",
+      "id": "bc0cdde45843f11d8300ffe8",
+      "title": "U.S. Resumes Strikes on Iran - U.S. Department of War (.gov)",
+      "source": "U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQnNOaFRPRkN2TU1jZ0F3bjBpN3lWb3JuTTRzdG1mWXU5MFdmSHEzeEV6akp0Um9OWURESldMM2tDb3Z1eFY0c0toWW5RR0ZIN09YZEFESkRDSVFQaHlMaG51eWdDdVRqRlBjSnJ2ZmRqeElkTHFaX1BHVnBIajNGQVNnZDMzNXl2TDlhNm9RZVdWTWc?oc=5",
+      "published_at": "2027-01-02T19:29:12Z",
       "label": "reported_fighting"
     },
     {
-      "id": "d62b7e5373597fe94115c4f1",
-      "title": "Global aviation disrupted as Mid-East conflict resumes - Free Malaysia Today",
-      "source": "Free Malaysia Today",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWG5LTFlJWkltWmxWSlhaZVkwREU2dzBEYzVaTGhCUlNLWW9jb1RKNXBkMDdOMDJyRFdqLS13SjBQQkFTTWw2X2M2ZnNiWmtMUGJLNE9GWWM1Ml91WUVUd21JMGxqY1ZjdUN3cjFZY0RWbHVNTjFxQzZGZDdlT3BqdzBvbFRsblctZ2lxSkJ0ZE1qWk5rMkthaVU2bS1taUs2dE5yZGprakRxb2hnTzg4N0hjdmFCZw?oc=5",
-      "published_at": "2027-01-02T13:29:00Z",
-      "label": "background"
-    },
-    {
-      "id": "21617725a04f13338d1e3e2c",
-      "title": "Iranian Missiles Strike Tel Aviv Area, Damaging Residential Building - International Business Times",
-      "source": "International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxckcxdGozU2lDaFcwLWZGdkx4bE1FNjk5VlAydkh2U2RUMGYwbGhld0N1ODVVZ3ZpeDBhZDRxYTViSnFJaEUtZDJxVE5LY0ZRN3ZhVmZDa21oVDhydnBRb1AxTmJrbUF2X29JYl93?oc=5",
-      "published_at": "2027-01-02T13:28:37Z",
+      "id": "b79e80d57dd8854d59025d39",
+      "title": "Trump says Iran's supreme leader was killed in new strikes that marked a return to major operations - PBS",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWHpzT3JCaTRMU0YzanhMTzZGMVozVnJtYm9FTEwxQl9wRkFDNVJqaEhKNnJ5U3J0em9YbWxiM2stMl9SRmRoZ2kzOGtfV2RHamVVcngyQm1WYlJ3aDBUQkstWkRfcGpPNHVxX2JPR0MyVXdraW1sQ2kwUVRfMG1QRVUxd3JWcm5QRnV4MnRxWEpyWUhPVkNOTXMyY2t6ek1rMUFEdmFCdi1XNVpCcXVPSWdPaEtzN0dhQkduNGkyWVFlSmNpOVE?oc=5",
+      "published_at": "2027-01-02T19:17:00Z",
       "label": "reported_fighting"
     },
     {
-      "id": "02657e08e8dc957d6158835a",
-      "title": "European airlines suspend flights to several Middle Eastern destinations amid tensions - Middle East Monitor",
-      "source": "Middle East Monitor",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeE0wQkdRd1FaY3VwZG9xU2twQlhwRlp6aUtUZ3ZTa3JBal9ZTmtVSWNLMERkR2ZhcDJ1WnhUU0MtMzdLR3Q2VElYbHRKZG9seFZYd0FnNUhEQWg4dFh0dnA3akYwVjBBTjFqWXV4VjFCOXFxTy0tbC1Qbl92ZHVhWGhTRlhSQU1fOEtHZE1GRmFxZlJYMkxhYWtXMVFBbzF6LVh0N080YXNIVzVPUS1wQ2hFRmpyVmNLQldWR1dVcHk4SFNsLWNQTl9R0gHPAUFVX3lxTFBPZjkwSmV1TmtpRFA5TllmeXlNOEdSNUkzMXJlYVJTcFlBWk8tWVRjeUxlMW40TnI1bjkwc3lOWjFjXzNUWDNkV1VlLTFfU2tXX0t4Q2tRVUw0aVBJUFJVcGlzd1dtWnBjcm1BeVpoNGw4WXhGYnlubHRrbHpPSmJ6ZGRZXzJVbFZxLXE3c1hDa2VqZHR5cGtSc3YyeC1VVk1hUmRBSGh0NXNmSlFNamtHbWdvM2VBSFpldnBzNG4yQnRINmNEeWlLTzVkNld3QQ?oc=5",
-      "published_at": "2027-01-02T13:05:37Z",
-      "label": "background"
-    },
-    {
-      "id": "b86931117b791fbb2e78253f",
-      "title": "Southern Cyprus Air Defenses Activate Amid Explosions in Limassol - ClashReport",
-      "source": "ClashReport",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWZOTy1ib1JDRk02TmJPNUIzRGktUklXZDVLek5IQUI5aUFzV1VMclZTNEhoSDEzaEM5OW5ZVGVfcEhxanB3c0tTcjJHUXFBMzUwcmZ4cjk1eDdFck1fajlhVTYyOUk3ekhjQmktTXM4R3IwTGtObUdsSm1Pa0RDT2JHWW8taEhBUXpza3FiNUhrc1F3d0VjRkZhVE5fS2RWZTRiSWJRUXoxejVZZ05XaGg4NGdNZzMxUi1yYVRLSQ?oc=5",
-      "published_at": "2027-01-02T12:51:00Z",
+      "id": "47208e193d7adaac5485a1c9",
+      "title": "Azerbaijan reports drone attack from Iran, says five drones neutralised - NikVesti",
+      "source": "NikVesti",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUxqVmVPNXlfSWd1Rm9uZlJpLUNnZ0lScWtpbmVYMHE1ZE8xcEpuQl93ZkY5ajFCV3JRaE95YTh2OTItVEIwNGtKQXMwNWtkMW5zWVM2VUlmSXNNY1dEVFZmSU9rcjJiQzhta213aFA3Mmg3ME4yX0dBVjhldGRicEd0UWIxZmhGbjFhOVRFUjZ6aWQ3M3g5cC1wc1pPSXhLMlhRUDNPd3NtWGVRN252QjFlRdIBuAFBVV95cUxOTl85TjE4X0xpcFR5YjUyTkVEVGhKOTBtX21MSWJHTHZvbklGb19NbGJRc3NTVnFrb3o1bDlLRkVHWEh4RVJoMmN2TUdCOTFYMmRybmZjQ1RYMTdHbldnR2pDZ0RPWXhjYU5UNG9mTGhHV1NJeEFKOG1lOTZLT2VMTnlmVTctSTQzUUt2cE8yNTVaZEFsUXNuLU95QXQ5T1lKdTVVMnN0TTc4TDJGdXBtR1dJRklYNzVX?oc=5",
+      "published_at": "2027-01-02T18:25:55Z",
       "label": "reported_fighting"
     },
     {
-      "id": "b185721770f337822fe8437e",
-      "title": "US and UK Expand Middle East Travel Warnings as Iran Conflict Escalates - Peradaban.id",
-      "source": "Peradaban.id",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfc0F2YklLZEZCZDQ2VHFGY1BfdzZHa0YwUG5haHBoVFBPaDE3d0xTcUlid3MzdFQtSFRGc1hoYUk0Wk1HVDBoTVpZSjYtemxDNWNOZ0g1RTR1WW41UWY2dEhUYVJTdXlrZXVvLWZsdUk2SUU?oc=5",
-      "published_at": "2027-01-02T12:49:32Z",
+      "id": "f59855260eb4555e35507520",
+      "title": "Iran Launches Missile And Drone Attacks Across Gulf After US-Israeli Strikes: 20 outlets compared - NewsCord",
+      "source": "NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWlRhb3pEcUZyNGc0bnF6YjdiSkZOekF6V1JlVDRjRUM1SUZaSERDTm1LWDBjSmt5WFM3Uko0Ul83bnNCeUs4bjhmSVQzR0dXdWE4Nlgxa1ZnazlHUVFiYUluNGJENmFXUDY4cjdqR0lIUFZzZTBzRXNRaGlRSFJKb29nSV9vTWl6UVg5NGN3cUNjZXRfOHpFbkRXWUVYNHYxWjhZVEJGTlNfMzFubHU4MUNyQUQtSTZQVFhIdVdVYkFtazlIMnhRQS1qbEVXa3lXMlRkM1RTNWFhZWYycjVVS3JrQmU?oc=5",
+      "published_at": "2027-01-02T18:21:14Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "1dc1700002f724a7da8a6c4a",
+      "title": "Non-kinetic strikes to the MOAB: How the US reopened fighting with Iran - Breaking Defense",
+      "source": "Breaking Defense",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOHNuQUlNYVZKbjJSdldjeW9Xdkd1STVYdnREV2dKOWpnZElfcWEyaWluTExLNGhSSURtdmxWYTI3SnZVUldEbFE4ZWpqWGRnQW1KOVN1Q1E4SGJsM1E1LUR5SURST3FKNGRzUlQ2M2JFMkVLTTlSMjVSa19kUDVzbWZUWWhDOVpxUTlxSnNiZEZPZzRrTFJ0NzVQUHVwQXhNYlc3dzlBMkJwdms?oc=5",
+      "published_at": "2027-01-02T18:20:52Z",
       "label": "background"
     },
     {
-      "id": "453189f5acd96cc0d9f1b44e",
-      "title": "Defense Forces soldiers reduced enemy’s troop strength by another 693 occupiers over past 24 hours and destroyed 16 russian artillery systems - AFU General Staff - Ukranews",
-      "source": "Ukranews",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWFJ5MGQzWDRHWEllWWFlRmV2R0pNbGNkSHd6c3dSeFVwbTR5TkY4MDdvNmxqMEJVUGhEdVdvWENEOFlrT01qdmVMcFl2QjF4OEtTMURxRnRZdU5vWnJ2dFh5cHBtQ3BpeGN5Rlg0VDhJOG9XWmVZR0k1X1RhSV9pMmpQQndFME5BU2w2Yi1PazJnekY5QS0zeUZpVE9IcWFFb3VSUWcwbTE3NC1PLXpHYUx0d180aDFpbUVsLXA1T3RBVFNqTDhFd29pVERhZnF2YXfSAdcBQVVfeXFMTnc2NlVob3dDcWlIbi1GLV9hU2NhcG5FeDU3YVFFR2l5ZHlJWDVIRGstVHR3UE1jS3lrZUcyYzg5WjcxbUF5UzAxb19FcThMamdMRS1DT0cyRXZmaVpxU2g5ZzBreFkzbXkxSU5UV25GNUxRX1otNExOYkJ5d1FPTjlPU3JucjlmaUVCQnJfTE9QeHBFVnF3VVFjZVh2a29hcWoyNnhJUHAzUFJhdzZNWC1KbjN2S2FtNTJMb0oyMU9xQjN4Mi1GZ2I1cjBmeER2TlVrSXJ0em8?oc=5",
-      "published_at": "2027-01-02T12:21:39Z",
+      "id": "c7aad4eceb9e4d6dc6a4da03",
+      "title": "US-Iran news today: President Donald Trump says Iran Supreme Leader Ayatollah Mojtaba Khamenei killed in new round of strikes - ABC7 Bay Area",
+      "source": "ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUEY5elJFdktJUkFoUExPTXA1TkpQc2tPTGZ1LWE0dGJYaFJkem9QaTdUb20zclZHcl8xNkRHRjZCdDBhbk82WnNCQ2RUeUhYbjlYcTVIS2IwQWh1SjJZRlZSUTBzMTM1MjdTajR2WHNvRGVERjdYcWRxRllxWnhvczBBdnhqVnJxbkd4Ri1vUmZJRm53MWdSS2NhOXppX252RlFHVUEzSi1XdVpJQy1XYlVjRmVmRlpC0gG-AUFVX3lxTE4zNVV5TkQ0dVF0Nm1wdW8ycUdrY3FzY0FsUF9tbXdJNDdKYm5LTzZadHlaWVJHaFhUNGZVVEE1Z0h5TXhZb3h2elRmM3g0dUxxZ2d1V0lna29FT0oyVi1wekJkQ3Z2ZWF0UUNodHNSZHgtLVozT1B0aUVaTVF2WmlmbkM2VGZfOG95S1BxLW5DWFBuNTAwNXlwb1pWWWhROTBOOEpJLTk2eEU0UlBtb2tjUS1ScEJRRVNqRFMxc2c?oc=5",
+      "published_at": "2027-01-02T18:11:15Z",
+      "label": "background"
+    },
+    {
+      "id": "d848f5b1b24c9957b26952d3",
+      "title": "Video shows moment drone strikes US embassy building in Baghdad - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91MjdXNlZkendoUDFkVXdCZnpwbUdXU21GNlVSbEdrbDlnVXlMZkpLbVppbHVEWmltM29TUEJBb24xMUxUR2ZteFRtaTJjLWpDbFBQaWh6eVk3YzhuYVJaSkRKeFJvb0U?oc=5",
+      "published_at": "2027-01-02T18:11:15Z",
       "label": "reported_fighting"
     },
     {
-      "id": "0a5b547876229e1322a76575",
-      "title": "Deadly attack in iraq's karbala province highlights rising us-iran tensions and prolonged conflict in west asia - India Today - India Today",
-      "source": "India Today",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdHBzdU5hOHZITVdvTEFyalFOYVdzaGR0S29DV2c5S2ozSndBeGp3RTdUVmRka3RVbmV6UGFyYWV0QVh6ZDd2Nm1kNGFoR0YzU2Y4T2Qzd1VieURoZVlJYjFRLU9ORHlMRjBiajJBcDM5SWRZME5NNzNHRlZ3NHJ3TUdzVDhzdkVHbUlaMFFobGZha09oQllvUGFSTGFuNUZLbmdSNzl4TmZucG9ITUhrOE9QY2tJblN1b0hjSzNHaG85TnpUSTN4WldyT2NaYk3SAc8BQVVfeXFMTXRwc3VOYTh2SE1Xb0xBcmpRTmFXc2hkdEtvQ1dnOUtqM0p3QXhqd0U3VFZkZGt0VW5lelBhcmFldEFYemQ3djZtZDRhaEdGM1NmOE9kM3dVYnlEaGVZSWIxUS1PTkR5TEYwYmoyQXAzOUlkWTBOTTczR0ZWdzRyd01Hc1Q4c3ZFR21JWjBRaGxmYWtPaEJZb1BhUkxhbjVGS25nUjc5eE5mbnBvSE1IazhPUGNrSW5TdW9IY0szR2hvOU56VEkzeFpXck9jWmJN?oc=5",
-      "published_at": "2027-01-02T12:01:37Z",
+      "id": "d46a650585323c6ba912a2c0",
+      "title": "‘First shots fired’ in new U.S. military campaign against Iran were from cyber and space capabilities, Gen. Caine says - DefenseScoop",
+      "source": "DefenseScoop",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WLWx3ZXZDc3otQl9SbEs0OWxBU2JXYkRfbWJnMkhFeE1WTTFQUXdIN1JTOWxlQzR6QnpBaGtMZkpsRmNldFY4NkhGX2lZV0M2T09sQ0dudTd2TlJWckljeFZfMnU3ZUJXRmpzdXp3QmNOQVAxeU5B?oc=5",
+      "published_at": "2027-01-02T18:07:03Z",
       "label": "background"
     },
     {
-      "id": "aef533bb0615912471d59478",
-      "title": "US, Israel launch major new military strikes on Iran - ABC7 New York",
-      "source": "ABC7 New York",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVFhUM2hYRXVYLUw1elQtb0s0VGNubkR1ZDF2Rm5WUWhHbmdIdUhId3BqQ3Vsb2xOcVVhUV90YWdCOFFHZFF5NEtZa3lTNTNhSTBQX0lfM3ptX2RpRXM5MmlzT3dTU19YNGp2SzV6MXR3d3pKWGlmbFpKZjFic1ZlUTNGOXJIYXNxckHSAY8BQVVfeXFMT2d1YkM2Unl4dXo4Z0J2V3BFY1NYd0tLQVYyMU1VbFpHLWZ0UXFLMGVpaUY0YzYtSXRYdjE5VlE4RWs1VjJyMmttUEpZdXlCSDlyOGFFWWNLWHdFOUVFcGZNOXVVMVgwNzAwNjEwcC1GcGFpdjd4ZUdkaENSS1JYaWVqaUJqZGlJd252aDBreW8?oc=5",
-      "published_at": "2027-01-02T11:36:57Z",
+      "id": "fbfccda3d7fb3867a38dcf20",
+      "title": "Turkish academic says S-400 purchase and removal were part of a calculated strategy - ssbulten.com.tr",
+      "source": "ssbulten.com.tr",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORWZ2eTk4TjJ0aG5KM2U5UDhSemQ5bE8wcEM0UnpudGlQLTV6bE9TODdJbFZRX1FhRU01X25GQVpoVm1pQU0wTURQZkRGa3JWSEFiX3UwMDNKMzNIVWtlaFc1RFlGRENrRGhyamJucmlia080ZkZvUUN3eGV6ZXA2UGVsRndzUHQ5X1B5Y2N6MmpfV1hZTDdXZTk0MFo4czUtSFBVM09DaEMyelFSU2RwMDlXdWk1Sl9HQmIzOEZ5Z3dxNXMyZTBJSXNn?oc=5",
+      "published_at": "2027-01-02T18:01:28Z",
       "label": "background"
     },
     {
-      "id": "f9c735738ad6890b85a92d77",
-      "title": "US-Iran news today: Nearly 100 people killed, 389 hurt, in US and Israeli strikes in Iran, Iran's health ministry says - ABC7 Chicago",
+      "id": "3e8d2b931d1ad405810b0845",
+      "title": "What Iran's Drone Attacks on Doha Mean for Americans, Residents and Gulf Shipping - Around Prague",
+      "source": "Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZjNVclpTUnI4X2drNFkzMjZKUFdQZW9Pc09KRHpNclNLanc4QjIxdE02WFRON1RQTk5LQm5nRHhnU29DXzdyOFpHLWE4Y3lsNGM1T2lwVmhMVDV4MlFKeFFsSU1mZHpRWGwyTXV4ZGxIZ1hlR2lyZEFPaV9UaWU2Zm4zV0xWb1J4OThkVlU4YWJfdzZTOUN5ZXl3ODNlR2hzbFkzaW5jbmdFa2libzZad0ExNFJjdUJXRWc?oc=5",
+      "published_at": "2027-01-02T17:48:55Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "d89d5fb2739f0bdb3d4cf00e",
+      "title": "Qatar condemns Iranian drone strike on Doha school - The Hill",
+      "source": "The Hill",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNajFrQlQxbUdNOXVZUWh0MUN0dzhjeDBzQVhfRFgwalQxYkpHenQ2Uk03cDgwemFPejg0Y3A4Y3pPYktDcEllOFlrZW1BNGZ2VHQwc0FWRHJLTUhLZGpkTVNvdVpyTVBUWFY1bW1va2NscGJJZERCVk55MkU3cnVFY09PWjdfcmJmWWpsQUxR0gGTAUFVX3lxTE9tNFhSX1huWnUwaWg0QnhQQ3UtWUlnZXRFRHlscnFHQ2FyTHk4LVRVd3lUUTk0bnVRdUpJR2JGQldCWnRkc2luLWZDZ3Rkem1TNWQ1bjRYYnlqdjAxTzh0amUwMmd5TmozNk5LQ09vQVZXSUZidFJzUjNqOFQyVzNlZHAxLWNUMGx5LXZSeUZYWXp0Zw?oc=5",
+      "published_at": "2027-01-02T17:35:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "6f216ff05950b951dc2f6a2b",
+      "title": "Defense Sector Backlogs And Geopolitical Demand Could Triple Investment In Lockheed Martin (NYSE: LMT), RTX (NYSE: RTX) And Northrop Grumman (NYSE: NOC) By 2035 - Foreign Policy Journal",
+      "source": "Foreign Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOR0QwdXBfaFhEWWE5bmVGTzlTMzBZT29EeGVBSFJtQWZDaTBrUUQ3bk5OLThSMHVFd1Y0TWt3YmZjdkRJaUtnOVhCLTRINE0wQTEtVUM0bEpreVdCZFAxbEIzTjdybEx1bzlBYzVKckpXcW1faTZWVXlhOEE2aDdKSTR5eEYyU3lNblQ2UnBWTkhTSEUtZmJnWU0wMHBuYlEwQklZR1RGUFpIWGhwaGFycExqUlV6QzdnQVpyVkx5M0VIX25kOGthS21qclh6dEJZY3U4M1VxTHZXaGV5cGVRS0VKM1g5cFVJV1lUcmpoM1JkS2lqdDFtdWE5WUk0S2pvdnFjU0lkVEFTQkM5YlBuU1hhT0pteDNyaUdpOFNJb1owVHZhZmc?oc=5",
+      "published_at": "2027-01-02T17:29:00Z",
+      "label": "background"
+    },
+    {
+      "id": "b9e249db1f6bd5b7e98345b3",
+      "title": "President Condemns Further Escalation of Military Conflict in Middle East - TASR",
+      "source": "TASR",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb2FoelBVTURSM0xPVXU0SENzeWZHQUp0TmtfdjFYSGRZdWcwZVBOY0I4Y1dGdW80OF9sWW1nUUczLVpYNTdUclQwVFpRbnJHRWs5Z0oteHVvcUtPWFgxX25sb2xtSTIwVWJmZ1o1cG1VZEswU3A3cGtabm1KNFhNUFJ6eVpadHFXUWNyVHFUOVFZMTZieDFSbE1oWTZxR2c?oc=5",
+      "published_at": "2027-01-02T17:11:49Z",
+      "label": "background"
+    },
+    {
+      "id": "07008aa6a67c5d12350ade23",
+      "title": "Tactics of Massive Air Assault, or Why 2026 Should Be Remembered for Ukraine's Defense Forces’ Middle Strike - Мілітарний",
+      "source": "Мілітарний",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ2NxcDNuNFU0MERFRnY4MG9vZk91YmxrZEdvcmIxdS1BdmhJSml0dXlkMTFFMDJ1cmtubFpSVk9IdlhMeTBsZmY2X3U5U0sxWTc0WjlENVRDMFU5Wl9XcmFxQUNVbDV3WjF0WU5mX2RJS3k1MWxDN1hpckZHUnVCUEJfMEt1OXRjMTJvd2ZoZTZtQ01IWjlLSzBnNGJkWEFuX29HdUpoZGFnN1FtcDJIbFI5Tm1mT09tQS1Uc0Nnbm5pNzZkeXNuRXZTTlF4Rl82b0haTw?oc=5",
+      "published_at": "2027-01-02T17:09:52Z",
+      "label": "threats_buildup"
+    },
+    {
+      "id": "149dd2eeffc6bdfe2927a4a0",
+      "title": "IDF assesses Iran will have to rebuild Natanz nuclear facility - Israel Hayom",
+      "source": "Israel Hayom",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWkRQQThCeEdaODlhemI3clVNTmh5NTBIcjMzWk1lVTFGSEZRbl90TnBRczhkeWdzLTc5Q2dLRGNwZ1NCejhrdHMzTzZxbFFIZ1l2bTVZZXhVTFBQQzl6cG10ZERUbjMzTWJXVzNTLTlxMF82ZDVXZDNBZVlHLTRIQkFDeUhsUEN2TnhJTm5rNVRleFlTVjVqd1BVZURwcDdTRjR2dg?oc=5",
+      "published_at": "2027-01-02T17:06:35Z",
+      "label": "background"
+    },
+    {
+      "id": "f327161644d11e549d1e5b1f",
+      "title": "US officials say this attack on Iran has no modern comparison. Here are the weapons being used. - Business Insider",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CWmhRVXQ5TmtmMzhVc0t2VU9BR0dPbXRFTWYtZ1Fxd3Nqb2Q5c2x6eUlqeUhqaXVTQjlMTURIdzR4Um9nNTlmZlVKS01Eb0ROQl9QdXZmZnJEUFMyOUlyZnVZRHV0cHZmS0g0T00zOUNVaGNLYTdtMFln?oc=5",
+      "published_at": "2027-01-02T17:03:00Z",
+      "label": "background"
+    },
+    {
+      "id": "7b77f98f91ff65f1ccb4e5bb",
+      "title": "Two citizens martyred in an occupation drone strike south of Gaza City - جريدة القدس",
+      "source": "جريدة القدس",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNenljUWQ0cmplZWVULUpRWGg2Qk5OYXdUUHNJdW5kcjRKV0pmY0NfZVBpUTZyUGozc3FabVp1dmNzUVBiUnM5a0h4YUFvbVFSVGdER2ZkSll2NnVxSF9pc1ZkaGRBUmlyM3VrS3hrVUtsV25PaHNiNFBSZzV4bFRsazhGbHdCdXFGVG5sTVE4MFBVRkhsU2pZRXh0MmtCWl9IdGNGZzB1eHo?oc=5",
+      "published_at": "2027-01-02T16:45:02Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "4166a17da91eab9bd72e82d1",
+      "title": "Inside Israel's war spreadsheet: The cost of a night fighting Iran - Haaretz",
+      "source": "Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZDhUdGFFT19GN0NrR3VENFNwOFBaWnEtd29aYktHcVFXZ2dQVFRadUVxWlhyM1JUaFpNNTJkaGZSNlNBcWhLd0dNbnRPbkU0R3h0NG11T3lNS21BRW0xRlY3ZTlsYmc1bGRmZGMyRjR5dF9landMZGFKWXJUTUpBZFhmSzczTEhHTUwyY0Z2ejB4ekpwbHhZMEYtM3kyeW1vZVZkUWVpOXhNZ3BpeC11dlhGdmEzR2RQSDVVODd1V2Q5aE94a0N6anRsQ0J1dF94VVFSalBiTWpHelJicjktcFFIbUJMM0VZM2tiZTdseUhZWjdBUXlpRU1LV0k5TzA4bkF4eGFKTUpzMmJHR0xDYk5n?oc=5",
+      "published_at": "2027-01-02T16:43:00Z",
+      "label": "background"
+    },
+    {
+      "id": "5f0758cb4527b7b0a3048025",
+      "title": "Qatar Says Iran Drone Attack Damaged Awsaj Academy in Doha: 5 outlets compared - NewsCord",
+      "source": "NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMF82c0JWRDRZTXFQclg0X2lMd0NLM3Rzb055b0t6ZzZhYkoyVTdudElRMzU3VlBSNl9YVTE2emV4QVZJbnN4VW5wSWhyT2wwZTlHQ0FoOTFSNTZuZFJ2X2FPNkFYSUpzekF3cTJ1SDNIRDU0NnhKSlllRTFKeFpjNDhieV9TVjBaYTFhQXVpVHRMdXR0b1Q2Z1FCc2hUU3BmYlJVNU1Tcnp3M0RORzVSUTNyYnp1WkJVRW5KWEoySnB3c0E?oc=5",
+      "published_at": "2027-01-02T16:37:19Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "ec63cfb04129811dc1ee3080",
+      "title": "Video appears to show drone strike on US embassy in Baghdad - Defense News",
+      "source": "Defense News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaENOSF9RMHZnd2g0QThacGllOElzcHpzSExDUzN5MU1OY2prMHdoZTFtdXRzX2dDNnJTS1ZZTGhKWVdwbWRDT0tvMWN6ZVZ2NzdsSDNqV1hCQmlkWFB1bERZVXRRYTFQM292dE5UbjhzTHE3b21ZYl9vY3QtSWNGYjZJVE5oemRMS0NGVk9zenFscWNWaldzZ0xDWEZWdW9pVVd4NFdIRms?oc=5",
+      "published_at": "2027-01-02T16:28:28Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "41a0dd13926a2468ea2ec784",
+      "title": "Iraq becomes battlefield as airstrikes, drone attacks strike Erbil, Baghdad - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jN21KdXM4aFBKT0V5ekM3XzZCQndIc2dmQzRBRDFiaXMwTERtVFhPdHdHSURFeFBsMXdmci1SMzlMcGxfNWZLU3IyM3lwYTNVeUdZV1pYaUR0RDV6bW1nS3A2MUtxdElFZXc?oc=5",
+      "published_at": "2027-01-02T16:16:36Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "cf6f4b0c03fa2a9b5005e7ab",
+      "title": "Watch US Targets Iranian Defense Systems, Infrastructure In New Attacks - Bloomberg",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFZHX0tqZDFoaGJOTXBWN2dXd0ZZNGp1VlB3bGJYWDd3UUdrUjA1aTFWZEt5TWsxZVNGdm05ZEV3czIwTk12d2k4MVVmdEREMDhTZGxubTZFemJadlNtZGN0TEtsR0QzOEswR0xkZHNVQmJRLWRxMWZySWhIZzhpaVRyOHJXemh3QnRJR2NCUU5WaXZmbm14WFQtR1JyXzNGZXhRWDhTOA?oc=5",
+      "published_at": "2027-01-02T16:15:29Z",
+      "label": "background"
+    },
+    {
+      "id": "83de05f7828be57d23c91949",
+      "title": "US strikes over 1,000 targets in Iran during Operation True Alliance, Caine says - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52REZKNlk5YWwwRFhVc0dQQnpPTDVZTmJEbnFPTERTX2xSak00X1F3QWZ5blEyejR6VFpWQmdvSFRITGZuZ3hybVI4ak92QkhRZmZxOHlyV3lUMHNTSDJfd3V3ZjB2SWZmQ3c?oc=5",
+      "published_at": "2027-01-02T16:11:56Z",
+      "label": "background"
+    },
+    {
+      "id": "c8476cc3d4203c1037cba633",
+      "title": "Press Releases: January 2: Live Updates Iran-Israel War 2027 - את\"צ",
+      "source": "את\"צ",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUjN5NjFOYUJtS0NsakpaNm53Y3pzb3pCbVY1YVpjY3ZQVjlxcEE3TWYya2VNclpLMjhiT2Z0TC1DbTM2c2U0YjY0V2NOUDVFWTdoX3hFVk5YZmlBVVRtaWRUcUZHWDBBRmtiUFVqeDU5ZUJkaVY4VnFjVWwySDU3UGdPNERwbWxPOWFSQkE1VEh6MnpGSmNBVmxvX3R0aEg2UDFGbGxISEhSZjVpOU5zeXkzSkNGbFpndXE2NXZKSFZpZ2VBalBVNExlWmQ?oc=5",
+      "published_at": "2027-01-02T15:52:15Z",
+      "label": "background"
+    },
+    {
+      "id": "f79bd60eb9da3681774b7a78",
+      "title": "Hegseth Confirms Drone Strikes on Iran but Won't Say Which Drones - DroneXL",
+      "source": "DroneXL",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUldaZ2gyb0R1OXJhR2dqTXRvQmxwTkFUam5STnZCajItOTdhYS14SUVnTE5CVElDbG9fX2dadzNRenVqcklHbmRvMXA4eHo4VjBLMVRzSmJCbW1rc212VFVjeHVxa3owNXMyak5SMDFUa1ZDQmtmTXFwSk1QX0FiamVrSi1TcGJoU1ZyeFFjNDhNSTZfeGRHUVln?oc=5",
+      "published_at": "2027-01-02T15:48:00Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "d2605f2234303258c1b0d8a6",
+      "title": "Iranian missile debris falls in Idlib after interceptions | Middle East News - Yeni Safak English",
+      "source": "Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcjRrV0czUnBsRV9sOV91dmIzb2lxWkVZN0FDUmhoMEdhWkRpNjdBMllEcVBTZFlpbFlHWUFRZzh3SnNuYW1TX2FUUllKZjJjS0o4dV9mUzV5RHFYaG0wV2F3V3ZLbGJXVEdaVGxiOG5sRmhfLURZXy1hSHM4TWlmYnNZWnJRTEhWMnoteERGWG1GX29WektJZnA5cm0?oc=5",
+      "published_at": "2027-01-02T15:46:28Z",
+      "label": "reported_fighting"
+    },
+    {
+      "id": "0f77900cba975ed2accae904",
+      "title": "US-Iran news today: US, Israel target leaders in Iran strikes as Tehran's retaliation kills at least 16 across the Gulf - ABC7 Chicago",
       "source": "ABC7 Chicago",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSjVLV01xaGtEZ0IyZUx2OUtvUDRFSUllWGFiWGI5bE5qN0RWNDJReE4wdHJWNi1VV1drVjV4UnZ2V2MyRWdibHdqa1dkN3NKOUtqQWsyZEwxejFpUWg3T0ppZHQxVzJmRGRfTFU3UXJNZVloSE5pSFF4X3M3QlBtVk9oOUNuMFdfcFRCZlZsTEt3UmxPd1BVOWFhMC1rZmpWQW02VmJfdmJKSndDMW1ROEhacFRiMm92aXU1Z9IBwgFBVV95cUxPRVJrOWh6TXVXYVBVLWlhMmlGbl9NSjZqdXZYLTctTkRFLURtUzNVVHU0bERGWWJ0SEpReXJ3VWUza01KOVlraXNYMG5xOUJlaHdkZFFZQlJQLVhvenFJbzhWMFBBMEhCOGdfTnVZT2FwbVdSZTVpQk9wTGtBdGxwWHlzUVBUVExBTHJpVHlOdDdxXy16WkQzNjRiZUZ5ZjVtdVBXZ05ka2lxVWM4TVlqQmc1SDNTcDAzdy1qWVdPZGV3QQ?oc=5",
-      "published_at": "2027-01-02T11:35:26Z",
+      "published_at": "2027-01-02T15:40:33Z",
       "label": "background"
     },
     {
-      "id": "a94c5a80699a286673ccc048",
-      "title": "QatarEnergy Halts Port Operations Amidst Regional Military Conflict - Ratopati",
-      "source": "Ratopati",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX3hUeUhnYWNnelZHcUxLRWIwOHFXUzZ5Z1VJWTFvbDdkRi10WGlkQjdmTnF0d09BaVdQRWYxMW1mV3l2LWVBRFo1U2lOLXNkb3RMV3gxbWV6TWh4SFIySU13N1FnSlRhZ3htRnl2ajc0amdJbXI0cE4taE1WRnFKTk5QYVlDQXRVQ01BTEZ0dE0wQVEzUVdfWXN1RVktYnJBYzhfeVBqRk5HVFRSR1hYc3hGc294c0E?oc=5",
-      "published_at": "2027-01-02T11:32:11Z",
-      "label": "background"
-    },
-    {
-      "id": "3fe2f1de0dd8ddf7ce56bc9d",
-      "title": "Iran Fires Repeated Missile Barrages at Israel as US and Israeli Forces Strike Hundreds of Targets - Calcalist Tech",
-      "source": "Calcalist Tech",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBENkFOZWRPLW9wbVpsc2NtRDItLTJhZHZrT1ZITUJQSmo4cVZsaDNLeUFyVURpMHJBUnVYOFU2Q0ZNTjJYRnYybmtfenkxbkRhN0tmbFBtbGo4dGlpa2tjRzMzczBrQThK?oc=5",
-      "published_at": "2027-01-02T10:02:00Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "b18dc8005b9abef8c74804c1",
-      "title": "Reports Claim US Used ‘Mother Of All Bombs’ Against Iran Amid Escalating Military Conflict - - thepublicworld.com",
-      "source": "thepublicworld.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qeEo5UUpBbEw0eGRrZVB0UndFdkRhTURYZ1dRTVh1bng3WkdGNEZPM01ocGNRdzlDNWRLWUdfWFcybHFjNVgwbFNKVVBTWXFBdjg3bA?oc=5",
-      "published_at": "2027-01-02T09:17:18Z",
-      "label": "background"
-    },
-    {
-      "id": "620327b96b4ed743ed68277d",
-      "title": "Defrin confirms strike targeting Mojtaba Khamenei, says IDF will provide update on outcome - The Jerusalem Post",
-      "source": "The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5ajRXN2hWWHh5cXA2ek9FeEk2ZXIxZ0R6ZTZQZHdTTk1xUmJmWmdIUjY5MFhud0JBZG42T2RSd1BDYlFVWl8xbjNMSF9TSmxiR1pGVjZpQUZ5cGxsUGV2Q2VtUkN2YUowc0xKRUlR?oc=5",
-      "published_at": "2027-01-02T09:01:50Z",
+      "id": "e4c9a31a224c0e503c03a576",
+      "title": "Watch: Moment US embassy hit by huge drone attack in Baghdad - The Independent",
+      "source": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQzBGYnFpQ2xOUDNkZmNIUW93bTB0eVIwX1FaaFBzbHB3ZkFGNU5RVUVKX1VMVmNCSUN1dnRKNlk0Z1dtNTFvNVZBdEJRQTlTUXl2c0dnakdCNE5VUTVpZUZzeGlmVVdLZFktZnBWMy1BUS1VR01uNzVmN0FRMl9MN3lhV0hRT042ZVVLN1ZIMkVSVkNK?oc=5",
+      "published_at": "2027-01-02T15:40:00Z",
       "label": "reported_fighting"
     },
     {
-      "id": "879950e033c19dc6fdefc3a3",
-      "title": "Press Releases: Live Updates Iran-Israel War 2027: January 2 - את\"צ",
-      "source": "את\"צ",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3NzYThIdm1Rd1p1bjRjMHFObEEzTWJuREsza04xUHAza3R0cHhUaXYtRnlNMlJ0aTB3UldPWXg1d0NOb2lOX3lpQldhMFdQRi1YUmRIUW5TVnRGNzVyYnBMSnByM2V3Wkl3ZVRjZ3N6N1pxVzFMTXBjTlFJV2FsYkVuMDFHSW8xMkxzdFFWeXdkTlh4cGMtYjljRm1rRlNQUWNXd0lIZ2xoQ2Q5NjJaaTB0bGFjWXVRb3pwODVtc3JubVlmUjFabmN2TGQ?oc=5",
-      "published_at": "2027-01-02T08:41:20Z",
-      "label": "background"
-    },
-    {
-      "id": "520d10e45dd6cd567a8a0abe",
-      "title": "Iran Conflict Sends Bitcoin Tumbling Below $47,000 - Cointribune",
-      "source": "Cointribune",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOWt2eDR3Q0ZETURkLVRtTGRlUUNoOUNaRlY5UGt5bUFVSW5PNWlMb3puTTQ4ak5lYVREYjZCcmx0LURfSGVKb3A1Sm9oWWNnaHFUcFBaak9sZWJEMEtGSzB6eXBnZHZrekRwdmhKWUhlaVlLZlZCVkl0anRodXZwUGxpdmF2c0U?oc=5",
-      "published_at": "2027-01-02T08:35:00Z",
-      "label": "background"
-    },
-    {
-      "id": "ba94b6ae628b03fd839aa37c",
-      "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk5BUTJfMDVpZWRmcVh3dFRIeFE5UU1TUXh2eFljR0pWbkxZMEdXTjdzbFAzajNUSllwYjA1V2VuUDNhaGZTSXI0VEM0eklUdjkzS1RSTHVhU2hRMFA2VXR1Nl94Zm1HeDJyZXNTUGZJQUd3STAxRU9ycmhGZ29JdGV6b1hGQTVUbVgwaEJUaVpRS2twby01U2ljTFdQNHppX0w0WXdlbHNqcFFsZnJVUWNCTHBycXk1Y2VuOQ?oc=5",
-      "published_at": "2027-01-02T08:27:25Z",
-      "label": "background"
-    },
-    {
-      "id": "ae8971dded21fb27689c17fe",
-      "title": "Iran Claims to Have Destroyed 3 US THAAD Missile Defense Systems in Middle East - Caspian Post",
-      "source": "Caspian Post",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa1UzYndmVU02MS15Nk1xRDExVzFGQzJEUnVjZm5PaVBTUmRFeHduRi05aWlrMFNwOE8wRUJhT3dTVEIzM2hkTmFxc1ZWeWJ4blEyRXdMZ1I0M2cxLUF3YjRKckVWOExsVF9NbU1Zc0Z4LXlLTXVNUklQMTJrNWRzUDg5cWgtYjlJVjVVbmwyUTJQMzVrQV91QWh4S1VPZm5zcjJfRGpEWjJ1UjMt?oc=5",
-      "published_at": "2027-01-02T08:08:14Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "d08ddce53896a8d92569df5e",
-      "title": "Iran targets at least 7 countries in retaliation for renewed US-Israeli strikes - Middle East Monitor",
-      "source": "Middle East Monitor",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3o2SzZ5a0htaGN3MXZLQUlONjE0dUM3Sk5XYWk1bFJHZ3ZqWUswUTVGUzRJN2tESWo3ay1xanhKVkpCZDJQdWU1Q2dsaEJoVENqdTc5Zkd5dzZ2cVJjeWJUeDVraTM0RkdubS0xdks2RFoyLWRtdDdiT1FmWHcyWVY2WmxZSFlCR3ZXVXpCQXdlS1NCT0YtYmFTR0hISDlGOHBuNmNkbHpoU3FsV1ZEa0JJbmZZbjA2X3pIN09OVlTSAcYBQVVfeXFMT3RuMFJxd19nVEczWXNPT0lURjR6RGgwZ05Xd1ZpYkZpeUh1ZklzSDNTOU82OTZfVUdWRXBFY3NpTXFBRWFhQVlPa0RzRDFSRTM0djdUQ1dSNVRkR1BVQjRSalIyd2QtLTlvLUFtUDhNOGpDV1k3SThGTHdfWTlMOUtKa240c2NGY1U5ZkZNRkVyVENpU0RGanZrNmY5cXNzaDhQYzNseUtGVUttbFhLLUxHc2hWYS1TLUt6WVVzMEVKbG8yTldR?oc=5",
-      "published_at": "2027-01-02T07:59:05Z",
+      "id": "2519825a7c5c03b04c713fec",
+      "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha - Yahoo",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTlZmVVVMcGlSQ1lCOGxsOXA0Y2Z6cFRzeWkydnl5QTJTY0lwc0xoSm94N0FuX29vSUwwenhCZDYxTURqQ3ZfZ0Q1c2ZmaFJRWklQSHRtWF84c2Vic1NGM2Z3c3pVSF92S1Y3YkpKdlVTNDFrQ2hJU0Uxbk9ZWDFqZEF3cGdzZmpjSnh0ZnZIWmZ6SjQ5dnY0?oc=5",
+      "published_at": "2027-01-02T15:14:25Z",
       "label": "reported_fighting"
     },
     {
-      "id": "55526a72119d209e423d089f",
-      "title": "IDF says dozens of fighter jets struck Iranian missile launch sites, air defenses - The Times of Israel",
-      "source": "The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ0FaTngxUUU3cS1DaFFIdndQR0pTM090MVlXNW43VU4yWDhkLVpGcl81SU9wWF94UDFHbFZlal9feFB0c1puM1pUdUlMblRES1YyUnZmcEx2S196ZUwxcC16ajVOSWtVLWhnT1pGYVkwV1hBR19RRjc3UnI3Z2M3MUM5eGRzTTRtYWtfSEVSWkhHQWVkaWZnNzBCYU51OFlqcUN5Xy12RGFLQ2d0eUJ4TkYtVDMzOFo1UEZfelM4c3VZel9Q?oc=5",
-      "published_at": "2027-01-02T07:41:39Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "ae571556cf57346ffa438f47",
-      "title": "The Romanian Embassy has issued an alert for citizens in the Emirates and Bahrain after the military conflict in Iran resumed - Informat.ro",
-      "source": "Informat.ro",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnRTMnpLUGg1ZmxRZTM1bEUtMXJpaUo0ZEVQYUhvYlJNWXg4SGVHajYyOXNnRmtFdWc4SmRxXzNoOVhJTUxMRms4MVJsbFR6cEhsQ3VZQ3N6QTFUNFF6M0JjSHBiT2RDNG1yT003bVlJdjhXcTYxYVVQUFdoQkJnR0xCQ3J0cmxWbDludHFkX2Q1Znhxckh2U1hQd1UxUWJG?oc=5",
-      "published_at": "2027-01-02T07:39:21Z",
+      "id": "041574e82d3ad984f05722ee",
+      "title": "LIVE: Trump, military officials speak following U.S.-Israel joint air strikes on Iran - WMTW",
+      "source": "WMTW",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc05GUjhDaU5yVHNYRDlwamZaZEdKcmphUmt3OGtRUzVVMC1MUUV0MGlJcWhldzZ2UlhpY2o5Umh3eDVmczRqTmZGYU45WG1vV2d5YkluMHlFRy1aNXRLTkRKQ2t5dFZtcktHNDBNU0ZpOFhlbFF3NE9xbzNqdWdlNHZ1MWVhR3pVX1gzQkdLWnZiWGN3QXVza1BNc1lnZDJIbjNQTDhjQm9wbl9ka1FUZEEtX1M4aTZRZUhaMWFCWDZ4X3J0S0lUbQ?oc=5",
+      "published_at": "2027-01-02T15:07:00Z",
       "label": "background"
-    },
-    {
-      "id": "192395abce8851b5155238af",
-      "title": "Iran targets six Arab countries, widening conflict beyond Israel - Saudi Gazette",
-      "source": "Saudi Gazette",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaVowcjlhaTFRZmFzdm5WbUEyZzluYmRwMzZLYXItZmIxa0VWSlMxSFB1U0VKRjZmUlY3b1ZZakQwcjhOZ2hpV1lBU3pNVGltTEl5NDdkN0UySnZIb1lVOGRudkh3RVJKSExYTmhrX05NU3QtWmphd1RNVld5eE5EUVRJbmxWaEMxcjlwVXdmUUVfYy10ZWtCQ25VNS1KaGhOVTR3VG03YWpHTUU2VXJsUk1tT2Q?oc=5",
-      "published_at": "2027-01-02T07:07:00Z",
-      "label": "background"
-    },
-    {
-      "id": "b53b14785e6efd61cff77288",
-      "title": "Missiles from Iran toward Israel seen over Tel Aviv | Middle East News - Yeni Safak English",
-      "source": "Yeni Safak English",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdmppQXMyakFJNlhScWRYY0RaMGlKVklyZlIxUXRCbzY5VHVpRkFoc0I5VWhaeDFfaVg2eUtBLWFIRWpmYUlfcTJHZGNTajJROGc4SXZXUHFMY3NlSUl6bURYbGFKMVQ0RmhBNEt5VGdCaVVmdEh3YUUwT2ItR0F3a1BkTFRsT0lDZ1hXN21xa3U5cDVK?oc=5",
-      "published_at": "2027-01-02T06:48:33Z",
-      "label": "background"
-    },
-    {
-      "id": "ae69822c4bf28732e696c3b4",
-      "title": "Iran targets US military bases, THAAD systems across region - Howl.link",
-      "source": "Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBxb3FDbFpZU0Fwcmk4bTk0dVJRNWtMMHFYTUtjT0ZqWnlIbzIwVnRBUjRha3o2ejV5Z2hN?oc=5",
-      "published_at": "2027-01-02T06:43:14Z",
-      "label": "background"
-    },
-    {
-      "id": "6956cfd26918e83f4e539e37",
-      "title": "ROKETSAN Surpasses $1 Billion Export Threshold in 2026, Reaches More Than 40 Countries - BigGo Finance",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ySU0wa2ZOaHFxMXhRVTlXZ1M2b2VSZUtSb0FZaFNoemVoUUJUZ1ZFNWZJd2lldzBKNkRmOHJTU3lPbGxDMVJwand4S3lVWjZGRWRfal9wdnNtZjYtYUxwWXVmSy1sQkxFQk1qR3EyXy1EX0x3R2c?oc=5",
-      "published_at": "2027-01-02T06:35:00Z",
-      "label": "background"
-    },
-    {
-      "id": "6c9f6a54b01f7b85f0d72da9",
-      "title": "What we know about US and Israel's latest strikes on Iran - BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZWp6R19CR2NQbG5JbmdIdG01YjZHT196cDRFRjFEMVdKSHV3YzRNZW1SZng5MFFDSEpXU25vMVQwbk5ya1otVFExSmxrQkhiX2hGaElTbkZQNHM?oc=5",
-      "published_at": "2027-01-02T06:21:36Z",
-      "label": "background"
-    },
-    {
-      "id": "e2303f9e26ecd1b55470f8e1",
-      "title": "Powerful explosions rock Tel Aviv as Iran fires dozens of missiles - Türkiye Today",
-      "source": "Türkiye Today",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZkFmQU5YSkIydzFJNFM5UWtJZEh3cnAwbENGc3A2Z1ZMMDU4M2lfa2dCX3I4QXFTYWFXRnRhMzB1YTlvRncyMVBfNUZBZzRhMldyaGRzYlk1Sm1oWGtDb3U5anB2ZS1uRjRvbFVmbDg1LUYtR3BRczkwcHNkenExbjc4ZGJBZU95eE5FMEQtM1drNmZFUG0xVUNTMzJGSTgxUVo5OWt4Mmx1Z3RDZ0RJ?oc=5",
-      "published_at": "2027-01-02T06:02:23Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "139f01ebf16511881f29d32e",
-      "title": "Israel Launches New Airstrikes on Iran, Targeting Missile Systems - Ratopati",
-      "source": "Ratopati",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOHZLSnhaS1ljLWtkX09xY1NTV0NCeE83cEhJNXBRLVJ4T2RsNjM5Y0hGTnlxV1UyZVpwZlJmS1JQTS1XYXk5dW1TR0Q5dnE1TlhyamFQa3N6T1Rmb2F1MnZ6X2tfMHhvaVhSQk95UGljcm9JczFqRnRXUGMwaXpFTWRQZFhNTW9tU2RtTlVtR3JQUmFCMHJ3R25sWVljWkpjVENoNGp5U2dQZG9QMEdlbTRManB2Ym1Qa1d1RXY1YUxuZw?oc=5",
-      "published_at": "2027-01-02T05:48:45Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "f597998115822b7408f3fd12",
-      "title": "Israeli Air Force strikes Iran's missile arsenals and air defense systems - Report.az",
-      "source": "Report.az",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2hGUlpKX3RpVFltMmRDTVlVVHp6c1VQaU8xSG55Y1NmU1NJZm9ON2VkU3JXMXVDamptSjlvdXZqVkdUeDZ1bG00dGdETlNURGZhR09NYUVjUUhxRkNnVTIxV1ZkbkgyaEJ4aFpnT3puNWFUeENPSVpwQklEeDFXOG1tN0lwdXhOTzBDWUkxU3JZOENIcG9FSXlKWkMwNlk3UWpRMUR1R0dYM2ppQUFB?oc=5",
-      "published_at": "2027-01-02T05:47:44Z",
-      "label": "threats_buildup"
-    },
-    {
-      "id": "a4f38d7fc40d009d8caa2809",
-      "title": "Avenger Air Defense Systems Deployed Near Mar-a-Lago and West Palm Beach Airport - Avi-Go",
-      "source": "Avi-Go",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4NFcwQXBvM3lTRU1adGpnYnBONWhORU9hXzM0Ylo5MTJNWkRrN3dWMWNjSy1wT3hZbk1tbE5iamtVUUh5N0t2UlFBamt4WkxqcE4ybU1ldEdQa0c1eXNsdE4yN3p0cHNBQ3AzZVh4UHo5Y3c?oc=5",
-      "published_at": "2027-01-02T05:25:47Z",
-      "label": "threats_buildup"
     }
   ],
   "test_macro_f1": 0.6219205630970337
